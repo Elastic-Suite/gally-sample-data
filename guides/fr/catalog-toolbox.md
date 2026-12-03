@@ -60,6 +60,35 @@ règle.
 | `forcemax` | `toolbox_fr` | trois sections de suggestions, la marque et ses produits | un nom de marque |
 | "protect my eyes while drilling" | `toolbox_en` | 0 depuis la barre de recherche ; la page vectorielle renvoie des lunettes-masque, une visière, des lunettes de sécurité | aucun texte produit ne contient "eyes" ni tous les mots |
 
+## Recommandations dans la boutique
+
+État de départ, avant les étapes 2.11-2.12 de la démo, mesuré en direct sur `toolbox_fr` le
+2026-12-03. Les liens ouvrent la boutique française (`toolbox_fr`) ; les mêmes SKU donnent les
+mêmes produits dans `toolbox_en` et `toolbox_de`. En français, les bandeaux s'appellent "Vous
+aimerez aussi" (fiche produit) et "Complète bien votre panier" (panier) ; en anglais "You May Also
+Like" et "Goes well with your cart".
+
+La fiche produit demande les produits associés et se rabat sur la vente croisée, jusqu'à 6. Le
+panier demande la vente croisée de chaque produit qu'il contient et fusionne les listes, jusqu'à 8.
+La montée en gamme n'est jamais demandée.
+
+Chaque règle relie un SKU source à une liste fixe de SKU. 247 produits sur 525 affichent un bandeau
+sur leur fiche, 190 dans le panier.
+
+| Où | Ouvrir ou ajouter | Ce qui s'affiche | Pourquoi |
+|---|---|---|---|
+| Fiche produit | [Perceuse-visseuse sans fil ForceMax 18V 50 Nm](https://demo.gally.dev/example/toolbox_fr/product/TBX-ELP-PV-001) (`TBX-ELP-PV-001`) | produits associés, 3 autres perceuses : ForceMax 18V Brushless 82 Nm, ForceMax 12V 30 Nm, TurboTec 18V 55 Nm | règle de produits associés de `TBX-ELP-PV-001` ; sa vente croisée attend le panier |
+| Fiche produit, repli | [Perceuse à percussion filaire 1010W mandrin 16 mm Pro](https://demo.gally.dev/example/toolbox_fr/product/TBX-ELP-PV-010) (`TBX-ELP-PV-010`) | vente croisée, 4 : Coffret 25 forets HSS métal 1-13 mm, Foret étagé HSS 4-32 mm, Lunettes de protection teintées solaires BricoSafe, Casque antibruit électronique 24 dB BricoSafe | aucune règle de produits associés, donc la fiche se rabat sur la vente croisée de `TBX-ELP-PV-010` |
+| Panier | ajouter la perceuse `TBX-ELP-PV-001` | vente croisée, 6 : Batterie ForceMax 18V 2.0 Ah, Batterie ForceMax 18V 4.0 Ah, Chargeur ForceMax 12V standard, Coffret 19 forets HSS métal 1-10 mm, Coffret 7 forets béton SDS+ 5-12 mm, des lunettes de protection | règle de vente croisée de `TBX-ELP-PV-001` |
+| Panier, deux produits | ajouter la perceuse et la perceuse à percussion `TBX-ELP-PV-010` | 8 : les 6 de la perceuse, puis Coffret 25 forets HSS métal 1-13 mm et Foret étagé HSS 4-32 mm | les deux règles de vente croisée, fusionnées et coupées à 8 : les 2 derniers de la perceuse à percussion tombent |
+
+- **Aucune recommandation :** [Mètre ruban 5 m](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-ME-001) (`TBX-OAM-ME-001`) n'a aucune règle, donc ni sa fiche ni un panier qui le contient
+  n'affichent de bandeau. C'est le "avant" de l'étape 2.11 de la démo.
+- **Montée en gamme :** affichée nulle part - la boutique ne la demande jamais. Les 67 règles
+  existent (la perceuse `TBX-ELP-PV-001` en a 2 : ses versions en kit avec batteries) mais ne se
+  voient que dans le back-office. Cinq produits n'ont qu'une règle de montée en gamme et n'affichent
+  rien, comme la prise connectée `TBX-ELE-DM-001`.
+
 ## Merchandising configuré
 
 - **Boosts**

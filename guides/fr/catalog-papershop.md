@@ -72,6 +72,35 @@ Ids, facettes et nombres mesurés en direct sur `papershop_fr`.
 | "siège de bureau" | `papershop_fr` | 0 depuis la barre de recherche ; page vectorielle : des chaises de bureau | recherche par sens |
 | "Füllfederhalter" | `papershop_de` | 0 depuis la barre de recherche ; page vectorielle : tous les stylos plume | la boutique dit "Füllhalter" |
 
+## Recommandations dans la boutique
+
+État de départ, avant les étapes 2.11-2.12 de la démo, mesuré en direct sur `papershop_fr` le
+2026-12-03. Les liens ouvrent la boutique française (`papershop_fr`) ; les mêmes SKU donnent les
+mêmes produits dans `papershop_en` et `papershop_de`. En français, les bandeaux s'appellent "Vous
+aimerez aussi" (fiche produit) et "Complète bien votre panier" (panier) ; en anglais "You May Also
+Like" et "Goes well with your cart".
+
+La fiche produit demande les produits associés et se rabat sur la vente croisée, jusqu'à 6. Le
+panier demande la vente croisée de chaque produit qu'il contient et fusionne les listes, jusqu'à 8.
+La montée en gamme n'est jamais demandée.
+
+Chaque règle relie un SKU source à une liste fixe de SKU, et porte le nom de son type et de sa
+source, par exemple "Cross-sell - LLV-LIV-CLA-001". 42 produits sur 250 en ont une, 14 par rayon.
+
+| Où | Ouvrir ou ajouter | Ce qui s'affiche | Pourquoi |
+|---|---|---|---|
+| Fiche produit | [Orgueil et Préjugés](https://demo.gally.dev/example/papershop_fr/product/LLV-LIV-CLA-001) (`LLV-LIV-CLA-001`) | vente croisée, 4 : Carnet de croquis Rémige, Ramette de papier Écluse, Trieur Passerelle, Fauteuil de lecture Pigeonnier | aucune règle de produits associés dans cette boutique, donc la fiche se rabat sur la vente croisée de `LLV-LIV-CLA-001` |
+| Panier | ajouter le même livre | vente croisée, les mêmes 4 | règle de vente croisée de `LLV-LIV-CLA-001` |
+| Panier, deux produits | ajouter le livre et [Notre-Dame de Paris](https://demo.gally.dev/example/papershop_fr/product/LLV-LIV-CLA-009) (`LLV-LIV-CLA-009`) | 8 : les 4 ci-dessus, puis Cahier piqué Colombage, Bureau assis-debout Charnière, Lampe de bureau Bruyère, Liseuse Chaume | les règles de vente croisée des deux livres, fusionnées et coupées à 8 |
+
+- **Aucune recommandation :** [Stylo plume Encrier](https://demo.gally.dev/example/papershop_fr/product/LLV-PAP-PLU-001) (`LLV-PAP-PLU-001`) n'a aucune règle, donc ni sa fiche ni un panier qui le contient
+  n'affichent de bandeau. C'est le "avant" de l'étape 2.12 de la démo.
+- **Montée en gamme :** affichée nulle part - la boutique ne la demande jamais. Les 24 règles
+  existent (Orgueil et Préjugés en a 4 : De grandes espérances, Une vie, Les Fleurs du mal, Alice au
+  pays des merveilles) mais ne se voient que dans le back-office.
+- Après l'étape 2.11 de la démo, la fiche d'un classique affiche les classiques associés à la place
+  de sa vente croisée ; le panier ne change pas.
+
 ## Merchandising configuré
 
 - **Boosts**

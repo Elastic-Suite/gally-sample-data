@@ -431,1272 +431,1530 @@ Gally\Category\Entity\Category:
         parentId: cat_tbx_1
         level: 2
         path: cat_tbx_1/cat_tbx_85
+    cat_tbx_86:
+        id: cat_tbx_86
+        parentId: cat_tbx_1
+        level: 2
+        path: cat_tbx_1/cat_tbx_86
 
 Gally\Category\Entity\Category\Configuration:
     config_cat_tbx_1_toolbox_fr:
         category: '@cat_tbx_1'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Toolbox Bricolage'
     config_cat_tbx_1_toolbox_en:
         category: '@cat_tbx_1'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Toolbox DIY'
     config_cat_tbx_1_toolbox_de:
         category: '@cat_tbx_1'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Toolbox Heimwerken'
     config_cat_tbx_2_toolbox_fr:
         category: '@cat_tbx_2'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Outillage à main'
     config_cat_tbx_2_toolbox_en:
         category: '@cat_tbx_2'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Hand Tools'
     config_cat_tbx_2_toolbox_de:
         category: '@cat_tbx_2'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Handwerkzeuge'
     config_cat_tbx_3_toolbox_fr:
         category: '@cat_tbx_3'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Tournevis'
     config_cat_tbx_3_toolbox_en:
         category: '@cat_tbx_3'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Screwdrivers'
     config_cat_tbx_3_toolbox_de:
         category: '@cat_tbx_3'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Schraubendreher'
     config_cat_tbx_4_toolbox_fr:
         category: '@cat_tbx_4'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Clés'
     config_cat_tbx_4_toolbox_en:
         category: '@cat_tbx_4'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Wrenches'
     config_cat_tbx_4_toolbox_de:
         category: '@cat_tbx_4'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Schraubenschlüssel'
     config_cat_tbx_5_toolbox_fr:
         category: '@cat_tbx_5'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Pinces'
     config_cat_tbx_5_toolbox_en:
         category: '@cat_tbx_5'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Pliers'
     config_cat_tbx_5_toolbox_de:
         category: '@cat_tbx_5'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Zangen'
     config_cat_tbx_6_toolbox_fr:
         category: '@cat_tbx_6'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Marteaux'
     config_cat_tbx_6_toolbox_en:
         category: '@cat_tbx_6'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Hammers'
     config_cat_tbx_6_toolbox_de:
         category: '@cat_tbx_6'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Hämmer'
     config_cat_tbx_7_toolbox_fr:
         category: '@cat_tbx_7'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Scies à main'
     config_cat_tbx_7_toolbox_en:
         category: '@cat_tbx_7'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Hand Saws'
     config_cat_tbx_7_toolbox_de:
         category: '@cat_tbx_7'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Handsägen'
     config_cat_tbx_8_toolbox_fr:
         category: '@cat_tbx_8'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Mesure & Traçage'
     config_cat_tbx_8_toolbox_en:
         category: '@cat_tbx_8'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Measuring & Marking'
     config_cat_tbx_8_toolbox_de:
         category: '@cat_tbx_8'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Messen & Anzeichnen'
     config_cat_tbx_9_toolbox_fr:
         category: '@cat_tbx_9'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Limes & Râpes'
     config_cat_tbx_9_toolbox_en:
         category: '@cat_tbx_9'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Files & Rasps'
     config_cat_tbx_9_toolbox_de:
         category: '@cat_tbx_9'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Feilen & Raspeln'
     config_cat_tbx_10_toolbox_fr:
         category: '@cat_tbx_10'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Outillage électroportatif'
     config_cat_tbx_10_toolbox_en:
         category: '@cat_tbx_10'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Power Tools'
     config_cat_tbx_10_toolbox_de:
         category: '@cat_tbx_10'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Elektrowerkzeuge'
     config_cat_tbx_11_toolbox_fr:
         category: '@cat_tbx_11'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Perceuses & Visseuses'
     config_cat_tbx_11_toolbox_en:
         category: '@cat_tbx_11'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Drills & Drivers'
     config_cat_tbx_11_toolbox_de:
         category: '@cat_tbx_11'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Bohrschrauber'
     config_cat_tbx_12_toolbox_fr:
         category: '@cat_tbx_12'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Visseuses à chocs'
     config_cat_tbx_12_toolbox_en:
         category: '@cat_tbx_12'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Impact Drivers'
     config_cat_tbx_12_toolbox_de:
         category: '@cat_tbx_12'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Schlagschrauber'
     config_cat_tbx_13_toolbox_fr:
         category: '@cat_tbx_13'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Perforateurs'
     config_cat_tbx_13_toolbox_en:
         category: '@cat_tbx_13'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Rotary Hammers'
     config_cat_tbx_13_toolbox_de:
         category: '@cat_tbx_13'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Bohrhämmer'
     config_cat_tbx_14_toolbox_fr:
         category: '@cat_tbx_14'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Meuleuses'
     config_cat_tbx_14_toolbox_en:
         category: '@cat_tbx_14'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Angle Grinders'
     config_cat_tbx_14_toolbox_de:
         category: '@cat_tbx_14'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Winkelschleifer'
     config_cat_tbx_15_toolbox_fr:
         category: '@cat_tbx_15'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Scies électriques'
     config_cat_tbx_15_toolbox_en:
         category: '@cat_tbx_15'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Power Saws'
     config_cat_tbx_15_toolbox_de:
         category: '@cat_tbx_15'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Elektrische Sägen'
     config_cat_tbx_16_toolbox_fr:
         category: '@cat_tbx_16'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Ponceuses'
     config_cat_tbx_16_toolbox_en:
         category: '@cat_tbx_16'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Sanders'
     config_cat_tbx_16_toolbox_de:
         category: '@cat_tbx_16'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Schleifmaschinen'
     config_cat_tbx_17_toolbox_fr:
         category: '@cat_tbx_17'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Défonceuses & Rabots'
     config_cat_tbx_17_toolbox_en:
         category: '@cat_tbx_17'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Routers & Planers'
     config_cat_tbx_17_toolbox_de:
         category: '@cat_tbx_17'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Oberfräsen & Hobel'
     config_cat_tbx_18_toolbox_fr:
         category: '@cat_tbx_18'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Multi-outils & Décapeurs'
     config_cat_tbx_18_toolbox_en:
         category: '@cat_tbx_18'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Multi-tools & Heat Guns'
     config_cat_tbx_18_toolbox_de:
         category: '@cat_tbx_18'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Multifunktionswerkzeuge & Heißluftpistolen'
     config_cat_tbx_19_toolbox_fr:
         category: '@cat_tbx_19'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Batteries & Chargeurs'
     config_cat_tbx_19_toolbox_en:
         category: '@cat_tbx_19'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Batteries & Chargers'
     config_cat_tbx_19_toolbox_de:
         category: '@cat_tbx_19'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Akkus & Ladegeräte'
     config_cat_tbx_20_toolbox_fr:
         category: '@cat_tbx_20'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Batteries 12V'
     config_cat_tbx_20_toolbox_en:
         category: '@cat_tbx_20'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: '12V Batteries'
     config_cat_tbx_20_toolbox_de:
         category: '@cat_tbx_20'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: '12V-Akkus'
     config_cat_tbx_21_toolbox_fr:
         category: '@cat_tbx_21'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Batteries 18V'
     config_cat_tbx_21_toolbox_en:
         category: '@cat_tbx_21'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: '18V Batteries'
     config_cat_tbx_21_toolbox_de:
         category: '@cat_tbx_21'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: '18V-Akkus'
     config_cat_tbx_22_toolbox_fr:
         category: '@cat_tbx_22'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Batteries 36V'
     config_cat_tbx_22_toolbox_en:
         category: '@cat_tbx_22'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: '36V Batteries'
     config_cat_tbx_22_toolbox_de:
         category: '@cat_tbx_22'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: '36V-Akkus'
     config_cat_tbx_23_toolbox_fr:
         category: '@cat_tbx_23'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Chargeurs'
     config_cat_tbx_23_toolbox_en:
         category: '@cat_tbx_23'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Chargers'
     config_cat_tbx_23_toolbox_de:
         category: '@cat_tbx_23'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Ladegeräte'
     config_cat_tbx_24_toolbox_fr:
         category: '@cat_tbx_24'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Accessoires & Consommables'
     config_cat_tbx_24_toolbox_en:
         category: '@cat_tbx_24'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Accessories & Consumables'
     config_cat_tbx_24_toolbox_de:
         category: '@cat_tbx_24'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Zubehör & Verbrauchsmaterial'
     config_cat_tbx_25_toolbox_fr:
         category: '@cat_tbx_25'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Forets'
     config_cat_tbx_25_toolbox_en:
         category: '@cat_tbx_25'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Drill Bits'
     config_cat_tbx_25_toolbox_de:
         category: '@cat_tbx_25'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Bohrer'
     config_cat_tbx_26_toolbox_fr:
         category: '@cat_tbx_26'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Lames de scie'
     config_cat_tbx_26_toolbox_en:
         category: '@cat_tbx_26'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Saw Blades'
     config_cat_tbx_26_toolbox_de:
         category: '@cat_tbx_26'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Sägeblätter'
     config_cat_tbx_27_toolbox_fr:
         category: '@cat_tbx_27'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Disques pour meuleuse'
     config_cat_tbx_27_toolbox_en:
         category: '@cat_tbx_27'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Grinder Discs'
     config_cat_tbx_27_toolbox_de:
         category: '@cat_tbx_27'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Trennscheiben'
     config_cat_tbx_28_toolbox_fr:
         category: '@cat_tbx_28'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Abrasifs & Ponçage'
     config_cat_tbx_28_toolbox_en:
         category: '@cat_tbx_28'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Abrasives & Sanding'
     config_cat_tbx_28_toolbox_de:
         category: '@cat_tbx_28'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Schleifmittel & Schleifen'
     config_cat_tbx_29_toolbox_fr:
         category: '@cat_tbx_29'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Embouts de vissage'
     config_cat_tbx_29_toolbox_en:
         category: '@cat_tbx_29'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Screwdriver Bits'
     config_cat_tbx_29_toolbox_de:
         category: '@cat_tbx_29'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Schrauberbits'
     config_cat_tbx_30_toolbox_fr:
         category: '@cat_tbx_30'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Couronnes & Trépans'
     config_cat_tbx_30_toolbox_en:
         category: '@cat_tbx_30'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Hole Saws & Core Bits'
     config_cat_tbx_30_toolbox_de:
         category: '@cat_tbx_30'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Lochsägen & Bohrkronen'
     config_cat_tbx_31_toolbox_fr:
         category: '@cat_tbx_31'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Peinture & Décoration'
     config_cat_tbx_31_toolbox_en:
         category: '@cat_tbx_31'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Paint & Decoration'
     config_cat_tbx_31_toolbox_de:
         category: '@cat_tbx_31'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Farben & Dekoration'
     config_cat_tbx_32_toolbox_fr:
         category: '@cat_tbx_32'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Peintures murales'
     config_cat_tbx_32_toolbox_en:
         category: '@cat_tbx_32'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Wall Paints'
     config_cat_tbx_32_toolbox_de:
         category: '@cat_tbx_32'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Wandfarben'
     config_cat_tbx_33_toolbox_fr:
         category: '@cat_tbx_33'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Peintures bois & métal'
     config_cat_tbx_33_toolbox_en:
         category: '@cat_tbx_33'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Wood & Metal Paints'
     config_cat_tbx_33_toolbox_de:
         category: '@cat_tbx_33'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Holz- & Metallfarben'
     config_cat_tbx_34_toolbox_fr:
         category: '@cat_tbx_34'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Peintures extérieures'
     config_cat_tbx_34_toolbox_en:
         category: '@cat_tbx_34'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Exterior Paints'
     config_cat_tbx_34_toolbox_de:
         category: '@cat_tbx_34'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Außenfarben'
     config_cat_tbx_35_toolbox_fr:
         category: '@cat_tbx_35'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Vernis & Lasures'
     config_cat_tbx_35_toolbox_en:
         category: '@cat_tbx_35'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Varnishes & Wood Stains'
     config_cat_tbx_35_toolbox_de:
         category: '@cat_tbx_35'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Lacke & Lasuren'
     config_cat_tbx_36_toolbox_fr:
         category: '@cat_tbx_36'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Enduits & Préparation'
     config_cat_tbx_36_toolbox_en:
         category: '@cat_tbx_36'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Fillers & Preparation'
     config_cat_tbx_36_toolbox_de:
         category: '@cat_tbx_36'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Spachtel & Vorbereitung'
     config_cat_tbx_37_toolbox_fr:
         category: '@cat_tbx_37'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Pinceaux & Rouleaux'
     config_cat_tbx_37_toolbox_en:
         category: '@cat_tbx_37'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Brushes & Rollers'
     config_cat_tbx_37_toolbox_de:
         category: '@cat_tbx_37'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Pinsel & Rollen'
     config_cat_tbx_38_toolbox_fr:
         category: '@cat_tbx_38'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Bâches & Masquage'
     config_cat_tbx_38_toolbox_en:
         category: '@cat_tbx_38'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Tarps & Masking'
     config_cat_tbx_38_toolbox_de:
         category: '@cat_tbx_38'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Planen & Abdeckung'
     config_cat_tbx_39_toolbox_fr:
         category: '@cat_tbx_39'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Plomberie'
     config_cat_tbx_39_toolbox_en:
         category: '@cat_tbx_39'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Plumbing'
     config_cat_tbx_39_toolbox_de:
         category: '@cat_tbx_39'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Sanitärinstallation'
     config_cat_tbx_40_toolbox_fr:
         category: '@cat_tbx_40'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Tubes & Raccords cuivre'
     config_cat_tbx_40_toolbox_en:
         category: '@cat_tbx_40'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Copper Pipes & Fittings'
     config_cat_tbx_40_toolbox_de:
         category: '@cat_tbx_40'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Kupferrohre & Fittings'
     config_cat_tbx_41_toolbox_fr:
         category: '@cat_tbx_41'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'PER & Multicouche'
     config_cat_tbx_41_toolbox_en:
         category: '@cat_tbx_41'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'PEX & Multilayer Pipe'
     config_cat_tbx_41_toolbox_de:
         category: '@cat_tbx_41'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'PEX- & Mehrschichtrohre'
     config_cat_tbx_42_toolbox_fr:
         category: '@cat_tbx_42'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'PVC Évacuation'
     config_cat_tbx_42_toolbox_en:
         category: '@cat_tbx_42'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'PVC Drainage'
     config_cat_tbx_42_toolbox_de:
         category: '@cat_tbx_42'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'PVC-Abwasser'
     config_cat_tbx_43_toolbox_fr:
         category: '@cat_tbx_43'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Robinetterie'
     config_cat_tbx_43_toolbox_en:
         category: '@cat_tbx_43'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Taps & Fittings'
     config_cat_tbx_43_toolbox_de:
         category: '@cat_tbx_43'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Armaturen'
     config_cat_tbx_44_toolbox_fr:
         category: '@cat_tbx_44'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Joints & Étanchéité'
     config_cat_tbx_44_toolbox_en:
         category: '@cat_tbx_44'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Seals & Sealant'
     config_cat_tbx_44_toolbox_de:
         category: '@cat_tbx_44'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Dichtungen & Abdichtung'
     config_cat_tbx_45_toolbox_fr:
         category: '@cat_tbx_45'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Outillage plomberie'
     config_cat_tbx_45_toolbox_en:
         category: '@cat_tbx_45'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Plumbing Tools'
     config_cat_tbx_45_toolbox_de:
         category: '@cat_tbx_45'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Klempnerwerkzeug'
     config_cat_tbx_46_toolbox_fr:
         category: '@cat_tbx_46'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Chauffage & Sanitaire'
     config_cat_tbx_46_toolbox_en:
         category: '@cat_tbx_46'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Heating & Sanitary'
     config_cat_tbx_46_toolbox_de:
         category: '@cat_tbx_46'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Heizung & Sanitär'
     config_cat_tbx_47_toolbox_fr:
         category: '@cat_tbx_47'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Électricité'
     config_cat_tbx_47_toolbox_en:
         category: '@cat_tbx_47'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Electrical'
     config_cat_tbx_47_toolbox_de:
         category: '@cat_tbx_47'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Elektrik'
     config_cat_tbx_48_toolbox_fr:
         category: '@cat_tbx_48'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Tableaux & Disjoncteurs'
     config_cat_tbx_48_toolbox_en:
         category: '@cat_tbx_48'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Panels & Circuit Breakers'
     config_cat_tbx_48_toolbox_de:
         category: '@cat_tbx_48'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Verteiler & Sicherungen'
     config_cat_tbx_49_toolbox_fr:
         category: '@cat_tbx_49'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Appareillage'
     config_cat_tbx_49_toolbox_en:
         category: '@cat_tbx_49'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Wiring Devices'
     config_cat_tbx_49_toolbox_de:
         category: '@cat_tbx_49'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Schalter & Steckdosen'
     config_cat_tbx_50_toolbox_fr:
         category: '@cat_tbx_50'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Câbles & Gaines'
     config_cat_tbx_50_toolbox_en:
         category: '@cat_tbx_50'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Cables & Conduits'
     config_cat_tbx_50_toolbox_de:
         category: '@cat_tbx_50'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Kabel & Leerrohre'
     config_cat_tbx_51_toolbox_fr:
         category: '@cat_tbx_51'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Éclairage'
     config_cat_tbx_51_toolbox_en:
         category: '@cat_tbx_51'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Lighting'
     config_cat_tbx_51_toolbox_de:
         category: '@cat_tbx_51'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Beleuchtung'
     config_cat_tbx_52_toolbox_fr:
         category: '@cat_tbx_52'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Outillage électricien'
     config_cat_tbx_52_toolbox_en:
         category: '@cat_tbx_52'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Electrician Tools'
     config_cat_tbx_52_toolbox_de:
         category: '@cat_tbx_52'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Elektrikerwerkzeug'
     config_cat_tbx_53_toolbox_fr:
         category: '@cat_tbx_53'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Domotique'
     config_cat_tbx_53_toolbox_en:
         category: '@cat_tbx_53'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Home Automation'
     config_cat_tbx_53_toolbox_de:
         category: '@cat_tbx_53'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Smart Home'
     config_cat_tbx_54_toolbox_fr:
         category: '@cat_tbx_54'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Quincaillerie'
     config_cat_tbx_54_toolbox_en:
         category: '@cat_tbx_54'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Hardware'
     config_cat_tbx_54_toolbox_de:
         category: '@cat_tbx_54'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Beschläge'
     config_cat_tbx_55_toolbox_fr:
         category: '@cat_tbx_55'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Visserie'
     config_cat_tbx_55_toolbox_en:
         category: '@cat_tbx_55'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Screws'
     config_cat_tbx_55_toolbox_de:
         category: '@cat_tbx_55'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Schrauben'
     config_cat_tbx_56_toolbox_fr:
         category: '@cat_tbx_56'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Chevilles & Fixations'
     config_cat_tbx_56_toolbox_en:
         category: '@cat_tbx_56'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Wall Plugs & Fixings'
     config_cat_tbx_56_toolbox_de:
         category: '@cat_tbx_56'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Dübel & Befestigungen'
     config_cat_tbx_57_toolbox_fr:
         category: '@cat_tbx_57'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Serrurerie'
     config_cat_tbx_57_toolbox_en:
         category: '@cat_tbx_57'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Locksmithing'
     config_cat_tbx_57_toolbox_de:
         category: '@cat_tbx_57'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Schlosserei'
     config_cat_tbx_58_toolbox_fr:
         category: '@cat_tbx_58'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Colles & Adhésifs'
     config_cat_tbx_58_toolbox_en:
         category: '@cat_tbx_58'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Glues & Adhesives'
     config_cat_tbx_58_toolbox_de:
         category: '@cat_tbx_58'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Kleber & Klebebänder'
     config_cat_tbx_59_toolbox_fr:
         category: '@cat_tbx_59'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Abrasifs & Nettoyants'
     config_cat_tbx_59_toolbox_en:
         category: '@cat_tbx_59'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Abrasives & Cleaners'
     config_cat_tbx_59_toolbox_de:
         category: '@cat_tbx_59'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Schleifmittel & Reiniger'
     config_cat_tbx_60_toolbox_fr:
         category: '@cat_tbx_60'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Rangement & Organisation'
     config_cat_tbx_60_toolbox_en:
         category: '@cat_tbx_60'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Storage & Organisation'
     config_cat_tbx_60_toolbox_de:
         category: '@cat_tbx_60'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Aufbewahrung & Organisation'
     config_cat_tbx_61_toolbox_fr:
         category: '@cat_tbx_61'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Jardin & Extérieur'
     config_cat_tbx_61_toolbox_en:
         category: '@cat_tbx_61'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Garden & Outdoor'
     config_cat_tbx_61_toolbox_de:
         category: '@cat_tbx_61'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Garten & Außenbereich'
     config_cat_tbx_62_toolbox_fr:
         category: '@cat_tbx_62'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Outils manuels de jardin'
     config_cat_tbx_62_toolbox_en:
         category: '@cat_tbx_62'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Manual Garden Tools'
     config_cat_tbx_62_toolbox_de:
         category: '@cat_tbx_62'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Handgeführte Gartengeräte'
     config_cat_tbx_63_toolbox_fr:
         category: '@cat_tbx_63'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Outils électriques de jardin'
     config_cat_tbx_63_toolbox_en:
         category: '@cat_tbx_63'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Powered Garden Tools'
     config_cat_tbx_63_toolbox_de:
         category: '@cat_tbx_63'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Elektrische Gartengeräte'
     config_cat_tbx_64_toolbox_fr:
         category: '@cat_tbx_64'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Arrosage'
     config_cat_tbx_64_toolbox_en:
         category: '@cat_tbx_64'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Watering'
     config_cat_tbx_64_toolbox_de:
         category: '@cat_tbx_64'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Bewässerung'
     config_cat_tbx_65_toolbox_fr:
         category: '@cat_tbx_65'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Clôtures & Grillages'
     config_cat_tbx_65_toolbox_en:
         category: '@cat_tbx_65'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Fencing & Wire Mesh'
     config_cat_tbx_65_toolbox_de:
         category: '@cat_tbx_65'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Zäune & Drahtgeflecht'
     config_cat_tbx_66_toolbox_fr:
         category: '@cat_tbx_66'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Terrasse & Aménagement'
     config_cat_tbx_66_toolbox_en:
         category: '@cat_tbx_66'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Decking & Landscaping'
     config_cat_tbx_66_toolbox_de:
         category: '@cat_tbx_66'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Terrasse & Gestaltung'
     config_cat_tbx_67_toolbox_fr:
         category: '@cat_tbx_67'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Serre & Culture'
     config_cat_tbx_67_toolbox_en:
         category: '@cat_tbx_67'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Greenhouse & Growing'
     config_cat_tbx_67_toolbox_de:
         category: '@cat_tbx_67'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Gewächshaus & Anzucht'
     config_cat_tbx_68_toolbox_fr:
         category: '@cat_tbx_68'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Sécurité & EPI'
     config_cat_tbx_68_toolbox_en:
         category: '@cat_tbx_68'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Safety & PPE'
     config_cat_tbx_68_toolbox_de:
         category: '@cat_tbx_68'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Sicherheit & PSA'
     config_cat_tbx_69_toolbox_fr:
         category: '@cat_tbx_69'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Protection des yeux'
     config_cat_tbx_69_toolbox_en:
         category: '@cat_tbx_69'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Eye Protection'
     config_cat_tbx_69_toolbox_de:
         category: '@cat_tbx_69'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Augenschutz'
     config_cat_tbx_70_toolbox_fr:
         category: '@cat_tbx_70'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Protection auditive'
     config_cat_tbx_70_toolbox_en:
         category: '@cat_tbx_70'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Hearing Protection'
     config_cat_tbx_70_toolbox_de:
         category: '@cat_tbx_70'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Gehörschutz'
     config_cat_tbx_71_toolbox_fr:
         category: '@cat_tbx_71'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Protection de la tête'
     config_cat_tbx_71_toolbox_en:
         category: '@cat_tbx_71'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Head Protection'
     config_cat_tbx_71_toolbox_de:
         category: '@cat_tbx_71'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Kopfschutz'
     config_cat_tbx_72_toolbox_fr:
         category: '@cat_tbx_72'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Protection des mains'
     config_cat_tbx_72_toolbox_en:
         category: '@cat_tbx_72'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Hand Protection'
     config_cat_tbx_72_toolbox_de:
         category: '@cat_tbx_72'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Handschutz'
     config_cat_tbx_73_toolbox_fr:
         category: '@cat_tbx_73'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Protection respiratoire'
     config_cat_tbx_73_toolbox_en:
         category: '@cat_tbx_73'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Respiratory Protection'
     config_cat_tbx_73_toolbox_de:
         category: '@cat_tbx_73'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Atemschutz'
     config_cat_tbx_74_toolbox_fr:
         category: '@cat_tbx_74'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Protection du corps'
     config_cat_tbx_74_toolbox_en:
         category: '@cat_tbx_74'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Body Protection'
     config_cat_tbx_74_toolbox_de:
         category: '@cat_tbx_74'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Körperschutz'
     config_cat_tbx_75_toolbox_fr:
         category: '@cat_tbx_75'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Signalisation & Sécurité'
     config_cat_tbx_75_toolbox_en:
         category: '@cat_tbx_75'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Signage & Safety'
     config_cat_tbx_75_toolbox_de:
         category: '@cat_tbx_75'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Kennzeichnung & Sicherheit'
     config_cat_tbx_76_toolbox_fr:
         category: '@cat_tbx_76'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Machines d''atelier'
     config_cat_tbx_76_toolbox_en:
         category: '@cat_tbx_76'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Workshop Machines'
     config_cat_tbx_76_toolbox_de:
         category: '@cat_tbx_76'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Werkstattmaschinen'
     config_cat_tbx_77_toolbox_fr:
         category: '@cat_tbx_77'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Perceuses à colonne'
     config_cat_tbx_77_toolbox_en:
         category: '@cat_tbx_77'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Pillar Drills'
     config_cat_tbx_77_toolbox_de:
         category: '@cat_tbx_77'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Säulenbohrmaschinen'
     config_cat_tbx_78_toolbox_fr:
         category: '@cat_tbx_78'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Scies stationnaires'
     config_cat_tbx_78_toolbox_en:
         category: '@cat_tbx_78'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Stationary Saws'
     config_cat_tbx_78_toolbox_de:
         category: '@cat_tbx_78'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Stationäre Sägen'
     config_cat_tbx_79_toolbox_fr:
         category: '@cat_tbx_79'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Tours à bois'
     config_cat_tbx_79_toolbox_en:
         category: '@cat_tbx_79'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Wood Lathes'
     config_cat_tbx_79_toolbox_de:
         category: '@cat_tbx_79'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Holzdrehmaschinen'
     config_cat_tbx_80_toolbox_fr:
         category: '@cat_tbx_80'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Tours à métaux & Fraiseuses'
     config_cat_tbx_80_toolbox_en:
         category: '@cat_tbx_80'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Metal Lathes & Milling Machines'
     config_cat_tbx_80_toolbox_de:
         category: '@cat_tbx_80'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Metalldrehmaschinen & Fräsmaschinen'
     config_cat_tbx_81_toolbox_fr:
         category: '@cat_tbx_81'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Soudure'
     config_cat_tbx_81_toolbox_en:
         category: '@cat_tbx_81'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Welding'
     config_cat_tbx_81_toolbox_de:
         category: '@cat_tbx_81'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Schweißen'
     config_cat_tbx_82_toolbox_fr:
         category: '@cat_tbx_82'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Compresseurs'
     config_cat_tbx_82_toolbox_en:
         category: '@cat_tbx_82'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Compressors'
     config_cat_tbx_82_toolbox_de:
         category: '@cat_tbx_82'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Kompressoren'
     config_cat_tbx_83_toolbox_fr:
         category: '@cat_tbx_83'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Nettoyage & Aspiration'
     config_cat_tbx_83_toolbox_en:
         category: '@cat_tbx_83'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Cleaning & Vacuuming'
     config_cat_tbx_83_toolbox_de:
         category: '@cat_tbx_83'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Reinigung & Absaugung'
     config_cat_tbx_84_toolbox_fr:
         category: '@cat_tbx_84'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Accessoires d''atelier'
     config_cat_tbx_84_toolbox_en:
         category: '@cat_tbx_84'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: 'Workshop Accessories'
     config_cat_tbx_84_toolbox_de:
         category: '@cat_tbx_84'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: 'Werkstattzubehör'
     config_cat_tbx_85_toolbox_fr:
         category: '@cat_tbx_85'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
         name: 'Univers 18V sans fil'
         isVirtual: true
         virtualRule: <strval('{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"tbx_cordless","operator":"eq","attribute_type":"boolean","value":true},{"type":"attribute","field":"tbx_battery_voltage","operator":"eq","attribute_type":"select","value":"18v"}]}')>
@@ -1704,6 +1962,7 @@ Gally\Category\Entity\Category\Configuration:
         category: '@cat_tbx_85'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
         name: '18V cordless range'
         isVirtual: true
         virtualRule: <strval('{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"tbx_cordless","operator":"eq","attribute_type":"boolean","value":true},{"type":"attribute","field":"tbx_battery_voltage","operator":"eq","attribute_type":"select","value":"18v"}]}')>
@@ -1711,6 +1970,25 @@ Gally\Category\Entity\Category\Configuration:
         category: '@cat_tbx_85'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
         name: '18V Akku-Welt'
         isVirtual: true
         virtualRule: <strval('{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"tbx_cordless","operator":"eq","attribute_type":"boolean","value":true},{"type":"attribute","field":"tbx_battery_voltage","operator":"eq","attribute_type":"select","value":"18v"}]}')>
+    config_cat_tbx_86_toolbox_fr:
+        category: '@cat_tbx_86'
+        catalog: '@toolbox'
+        localizedCatalog: '@toolbox_fr'
+        useNameInProductSearch: false
+        name: 'Outils sans fil'
+    config_cat_tbx_86_toolbox_en:
+        category: '@cat_tbx_86'
+        catalog: '@toolbox'
+        localizedCatalog: '@toolbox_en'
+        useNameInProductSearch: false
+        name: 'Cordless tools'
+    config_cat_tbx_86_toolbox_de:
+        category: '@cat_tbx_86'
+        catalog: '@toolbox'
+        localizedCatalog: '@toolbox_de'
+        useNameInProductSearch: false
+        name: 'Akku-Werkzeuge'

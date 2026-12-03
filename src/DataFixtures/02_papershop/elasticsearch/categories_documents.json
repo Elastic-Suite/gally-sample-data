@@ -7,7 +7,7 @@
         "path": "cat_llv_1",
         "level": "1",
         "position": "1",
-        "children_count": "4",
+        "children_count": "5",
         "is_active": true,
         "is_displayed_in_autocomplete": true,
         "name": [
@@ -861,6 +861,22 @@
         "url_key": [
           "serre-livres-porte-revues"
         ]
+      },
+      {
+        "id": "cat_llv_55",
+        "parentId": "cat_llv_1",
+        "path": "cat_llv_1/cat_llv_55",
+        "level": "2",
+        "position": "5",
+        "children_count": "0",
+        "is_active": true,
+        "is_displayed_in_autocomplete": true,
+        "name": [
+          "Fabriqué en France"
+        ],
+        "url_key": [
+          "fabrique-en-france"
+        ]
       }
     ]
   },
@@ -872,7 +888,7 @@
         "path": "cat_llv_1",
         "level": "1",
         "position": "1",
-        "children_count": "4",
+        "children_count": "5",
         "is_active": true,
         "is_displayed_in_autocomplete": true,
         "name": [
@@ -1726,6 +1742,22 @@
         "url_key": [
           "bookends-magazine-racks"
         ]
+      },
+      {
+        "id": "cat_llv_55",
+        "parentId": "cat_llv_1",
+        "path": "cat_llv_1/cat_llv_55",
+        "level": "2",
+        "position": "5",
+        "children_count": "0",
+        "is_active": true,
+        "is_displayed_in_autocomplete": true,
+        "name": [
+          "Made in France"
+        ],
+        "url_key": [
+          "made-in-france"
+        ]
       }
     ]
   },
@@ -1737,7 +1769,7 @@
         "path": "cat_llv_1",
         "level": "1",
         "position": "1",
-        "children_count": "4",
+        "children_count": "5",
         "is_active": true,
         "is_displayed_in_autocomplete": true,
         "name": [
@@ -2590,6 +2622,22 @@
         ],
         "url_key": [
           "buchstuetzen-zeitschriftenstander"
+        ]
+      },
+      {
+        "id": "cat_llv_55",
+        "parentId": "cat_llv_1",
+        "path": "cat_llv_1/cat_llv_55",
+        "level": "2",
+        "position": "5",
+        "children_count": "0",
+        "is_active": true,
+        "is_displayed_in_autocomplete": true,
+        "name": [
+          "Hergestellt in Frankreich"
+        ],
+        "url_key": [
+          "hergestellt-in-frankreich"
         ]
       }
     ]
