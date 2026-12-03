@@ -65,6 +65,35 @@ Nombre de produits tiré des fixtures ; facettes mesurées en direct sur `fashio
 | "something to wear to the beach" | `fashion_en` | 0 depuis la barre de recherche ; page vectorielle : un poncho de plage, un short de bain | recherche par sens |
 | "tenue de soirée" | `fashion_fr` | 0 depuis la barre de recherche ; page vectorielle : deux robes du soir dans les quatre premiers | les phrases courtes en français marchent |
 
+## Recommandations dans la boutique
+
+État de départ, avant les étapes 2.11-2.12 de la démo, mesuré en direct sur `fashion_fr` le
+2026-12-03. Les liens ouvrent la boutique française (`fashion_fr`) ; les mêmes SKU donnent les
+mêmes produits, traduits, dans `fashion_en` et `fashion_de`. En français, les bandeaux s'appellent
+"Vous aimerez aussi" (fiche produit) et "Complète bien votre panier" (panier) ; en anglais "You May
+Also Like" et "Goes well with your cart".
+
+La fiche produit demande les produits associés et se rabat sur la vente croisée, jusqu'à 6. Le
+panier demande la vente croisée de chaque produit qu'il contient et fusionne les listes, jusqu'à 8.
+La montée en gamme n'est jamais demandée.
+
+Chaque règle relie un SKU source à une liste fixe de SKU. 69 produits sur 433 affichent un bandeau
+sur leur fiche, 49 dans le panier.
+
+| Où | Ouvrir ou ajouter | Ce qui s'affiche | Pourquoi |
+|---|---|---|---|
+| Fiche produit | [Blouse en soie col lavallière Éléonore](https://demo.gally.dev/example/fashion_fr/product/FIO-FTP-BL-001) (`FIO-FTP-BL-001`) | produits associés, 3 : Top fluide imprimé floral Printemps, Blouse à volants col montant Victoire (en rupture, affichée quand même), Top à épaules dénudées Capri | règle de produits associés de `FIO-FTP-BL-001` ; sa vente croisée attend le panier |
+| Fiche produit, repli | [Top fluide imprimé floral Printemps](https://demo.gally.dev/example/fashion_fr/product/FIO-FTP-BL-002) (`FIO-FTP-BL-002`) | vente croisée, 4 : Jean skinny taille haute Power Stretch, Sandale à talon cuir Eleganza, Foulard carré en soie 90x90 Floral, Collier sautoir à pendentif géométrique Statement | aucune règle de produits associés, donc la fiche se rabat sur la vente croisée de `FIO-FTP-BL-002` |
+| Panier | ajouter la blouse `FIO-FTP-BL-001` | vente croisée, 4 : Pantalon cigarette 7/8 en crêpe Bureau, Jupe crayon en crêpe Bureau Chic, Escarpin classique cuir noir Diva 85, Sac bandoulière matelassé chaîne dorée Luxe | règle de vente croisée de `FIO-FTP-BL-001` - pas les 3 tops de sa fiche |
+| Panier, deux produits | ajouter la blouse et le top `FIO-FTP-BL-002` | 8 : les 4 de la blouse, puis les 4 du top | les deux règles de vente croisée, fusionnées et coupées à 8 |
+
+- **Aucune recommandation :** [Collant opaque 80 deniers Everyday](https://demo.gally.dev/example/fashion_fr/product/FIO-LIN-CC-001) (`FIO-LIN-CC-001`) n'a aucune règle, donc ni sa fiche ni un panier qui le contient
+  n'affichent de bandeau. C'est le "avant" de l'étape 2.11 de la démo.
+- **Montée en gamme :** affichée nulle part - la boutique ne la demande jamais. 54 des 61 règles
+  portent sur des produits sans autre règle, qui n'affichent donc rien : `FIO-FTP-TS-002` (T-shirt
+  col V coton pima) a une montée en gamme vers la blouse Éléonore et le chemisier Hélène, visible
+  seulement dans le back-office.
+
 ## Merchandising configuré
 
 - **Boosts**

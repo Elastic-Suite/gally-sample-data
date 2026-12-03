@@ -71,6 +71,33 @@ Ids, facets and counts measured live on `papershop_fr`.
 | "siège de bureau" | `papershop_fr` | 0 from the search box; vector page: office chairs | search by meaning |
 | "Füllfederhalter" | `papershop_de` | 0 from the search box; vector page: every fountain pen | the shop says "Füllhalter" |
 
+## Recommendations in the shop
+
+Starting state, before demo steps 2.11-2.12, measured live on `papershop_fr` on 2026-12-03. The
+links open the French shop (`papershop_fr`); the same SKUs give the same products in `papershop_en`
+and `papershop_de`. In French the strips are titled "Vous aimerez aussi" (product page) and
+"Complète bien votre panier" (cart); in English "You May Also Like" and "Goes well with your cart".
+
+The product page asks for related products and falls back to cross-sell, up to 6. The cart asks
+for the cross-sell of every product in it and merges the lists, up to 8. Upsell is never asked for.
+
+Every rule links one source SKU to a fixed list of SKUs, and is named after its type and source,
+such as "Cross-sell - LLV-LIV-CLA-001". 42 of 250 products have one, 14 per department.
+
+| Where | Open or add | What shows | Why |
+|---|---|---|---|
+| Product page | [Orgueil et Préjugés](https://demo.gally.dev/example/papershop_fr/product/LLV-LIV-CLA-001) (`LLV-LIV-CLA-001`) | cross-sell, 4: Carnet de croquis Rémige, Ramette de papier Écluse, Trieur Passerelle, Fauteuil de lecture Pigeonnier | no related rule in this shop, so the page falls back to the cross-sell rule of `LLV-LIV-CLA-001` |
+| Cart | add the same book | cross-sell, the same 4 | cross-sell rule of `LLV-LIV-CLA-001` |
+| Cart, two products | add the book and [Notre-Dame de Paris](https://demo.gally.dev/example/papershop_fr/product/LLV-LIV-CLA-009) (`LLV-LIV-CLA-009`) | 8: the 4 above, then Cahier piqué Colombage, Bureau assis-debout Charnière, Lampe de bureau Bruyère, Liseuse Chaume | the cross-sell rules of both books, merged and cut at 8 |
+
+- **No recommendation:** [Stylo plume Encrier](https://demo.gally.dev/example/papershop_fr/product/LLV-PAP-PLU-001) (`LLV-PAP-PLU-001`) has no rule, so neither its page nor a cart holding it shows a strip.
+  It is the "before" of demo step 2.12.
+- **Upsell:** not shown anywhere - the shop never asks for it. The 24 upsell rules exist (Orgueil et
+  Préjugés has 4: De grandes espérances, Une vie, Les Fleurs du mal, Alice au pays des merveilles)
+  but are visible only in the back office.
+- After demo step 2.11, a classic's product page shows the related classics instead of its
+  cross-sell; the cart does not change.
+
 ## Merchandising configured
 
 - **Boosts**

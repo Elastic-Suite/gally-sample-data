@@ -2,8 +2,9 @@
 
 # Sample shops - demo guides and data sheets
 
-- **Running a demo?** Pick the shop's guide in the table below. Each one is step by step: what
-  Gally does on its own, then back office actions and what each one changes in the shop.
+- **Running a demo?** Pick the shop's guide in the table below. Each one is step by step: a tour of
+  the back office, back office actions and what each one changes in the shop, then what Gally
+  does on its own.
 
 | Shop | Demo guide | Demo in |
 |---|---|---|

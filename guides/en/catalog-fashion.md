@@ -65,6 +65,33 @@ Product counts from the fixtures; facets measured live on `fashion_en`.
 | "something to wear to the beach" | `fashion_en` | 0 from the search box; vector page: a beach poncho, swim shorts | search by meaning |
 | "tenue de soirée" | `fashion_fr` | 0 from the search box; vector page: two evening dresses in the top four | French short phrases work |
 
+## Recommendations in the shop
+
+Starting state, before demo steps 2.11-2.12, measured live on `fashion_fr` on 2026-12-03. The links
+open the French shop (`fashion_fr`); the same SKUs give the same products, translated, in
+`fashion_en` and `fashion_de`. In French the strips are titled "Vous aimerez aussi" (product page)
+and "Complète bien votre panier" (cart); in English "You May Also Like" and "Goes well with your
+cart".
+
+The product page asks for related products and falls back to cross-sell, up to 6. The cart asks
+for the cross-sell of every product in it and merges the lists, up to 8. Upsell is never asked for.
+
+Every rule links one source SKU to a fixed list of SKUs. 69 of 433 products show a strip on their
+page, 49 in the cart.
+
+| Where | Open or add | What shows | Why |
+|---|---|---|---|
+| Product page | [Blouse en soie col lavallière Éléonore](https://demo.gally.dev/example/fashion_fr/product/FIO-FTP-BL-001) (`FIO-FTP-BL-001`) | related, 3: Top fluide imprimé floral Printemps, Blouse à volants col montant Victoire (out of stock, still shown), Top à épaules dénudées Capri | related-product rule of `FIO-FTP-BL-001`; its cross-sell waits for the cart |
+| Product page, fallback | [Top fluide imprimé floral Printemps](https://demo.gally.dev/example/fashion_fr/product/FIO-FTP-BL-002) (`FIO-FTP-BL-002`) | cross-sell, 4: Jean skinny taille haute Power Stretch, Sandale à talon cuir Eleganza, Foulard carré en soie 90x90 Floral, Collier sautoir à pendentif géométrique Statement | no related rule, so the page falls back to the cross-sell rule of `FIO-FTP-BL-002` |
+| Cart | add the blouse `FIO-FTP-BL-001` | cross-sell, 4: Pantalon cigarette 7/8 en crêpe Bureau, Jupe crayon en crêpe Bureau Chic, Escarpin classique cuir noir Diva 85, Sac bandoulière matelassé chaîne dorée Luxe | cross-sell rule of `FIO-FTP-BL-001` - not the 3 tops of its product page |
+| Cart, two products | add the blouse and the top `FIO-FTP-BL-002` | 8: the blouse's 4, then the top's 4 | both cross-sell rules, merged and cut at 8 |
+
+- **No recommendation:** [Collant opaque 80 deniers Everyday](https://demo.gally.dev/example/fashion_fr/product/FIO-LIN-CC-001) (`FIO-LIN-CC-001`) has no rule, so neither its page nor a cart holding it shows a strip.
+  It is the "before" of demo step 2.11.
+- **Upsell:** not shown anywhere - the shop never asks for it. 54 of the 61 upsell rules are on
+  products with no other rule, which therefore show nothing: `FIO-FTP-TS-002` (T-shirt col V coton
+  pima) has an upsell to the blouse Éléonore and the chemisier Hélène, visible only in the back office.
+
 ## Merchandising configured
 
 - **Boosts**

@@ -3,8 +3,8 @@
 # Boutiques d'exemple - guides de démo et fiches
 
 - **Vous animez une démo ?** Choisissez le guide de la boutique dans le tableau ci-dessous. Chacun
-  est pas à pas : ce que Gally fait tout seul, puis des actions dans le back office et ce que
-  chacune change dans la boutique.
+  est pas à pas : un tour du back office, des actions dans le back office et ce que chacune
+  change dans la boutique, puis ce que Gally fait tout seul.
 
 | Boutique | Guide de démo | Démo en |
 |---|---|---|

@@ -7,7 +7,7 @@
         "path": "cat_tbx_1",
         "level": "1",
         "position": "1",
-        "children_count": "12",
+        "children_count": "13",
         "is_active": true,
         "is_displayed_in_autocomplete": true,
         "name": [
@@ -1357,6 +1357,22 @@
         "url_key": [
           "univers-18v-sans-fil"
         ]
+      },
+      {
+        "id": "cat_tbx_86",
+        "parentId": "cat_tbx_1",
+        "path": "cat_tbx_1\/cat_tbx_86",
+        "level": "2",
+        "position": "13",
+        "children_count": "0",
+        "is_active": true,
+        "is_displayed_in_autocomplete": true,
+        "name": [
+          "Outils sans fil"
+        ],
+        "url_key": [
+          "outils-sans-fil"
+        ]
       }
     ]
   },
@@ -1368,7 +1384,7 @@
         "path": "cat_tbx_1",
         "level": "1",
         "position": "1",
-        "children_count": "12",
+        "children_count": "13",
         "is_active": true,
         "is_displayed_in_autocomplete": true,
         "name": [
@@ -2718,6 +2734,22 @@
         "url_key": [
           "18v-cordless-range"
         ]
+      },
+      {
+        "id": "cat_tbx_86",
+        "parentId": "cat_tbx_1",
+        "path": "cat_tbx_1\/cat_tbx_86",
+        "level": "2",
+        "position": "13",
+        "children_count": "0",
+        "is_active": true,
+        "is_displayed_in_autocomplete": true,
+        "name": [
+          "Cordless tools"
+        ],
+        "url_key": [
+          "cordless-tools"
+        ]
       }
     ]
   },
@@ -2729,7 +2761,7 @@
         "path": "cat_tbx_1",
         "level": "1",
         "position": "1",
-        "children_count": "12",
+        "children_count": "13",
         "is_active": true,
         "is_displayed_in_autocomplete": true,
         "name": [
@@ -4078,6 +4110,22 @@
         ],
         "url_key": [
           "18v-akku-welt"
+        ]
+      },
+      {
+        "id": "cat_tbx_86",
+        "parentId": "cat_tbx_1",
+        "path": "cat_tbx_1\/cat_tbx_86",
+        "level": "2",
+        "position": "13",
+        "children_count": "0",
+        "is_active": true,
+        "is_displayed_in_autocomplete": true,
+        "name": [
+          "Akku-Werkzeuge"
+        ],
+        "url_key": [
+          "akku-werkzeuge"
         ]
       }
     ]

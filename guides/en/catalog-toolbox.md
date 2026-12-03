@@ -58,6 +58,32 @@ Product counts from the fixtures (`toolbox_fr`), except the rule-built one.
 | `forcemax` | `toolbox_fr` | three suggestion sections, brand and its products | a brand name |
 | "protect my eyes while drilling" | `toolbox_en` | 0 from the search box; vector search page returns safety goggles, a face visor, safety glasses | no product text contains "eyes" or all of the words |
 
+## Recommendations in the shop
+
+Starting state, before demo steps 2.11-2.12, measured live on `toolbox_fr` on 2026-12-03. The links
+open the French shop (`toolbox_fr`); the same SKUs give the same products in `toolbox_en` and
+`toolbox_de`. In French the strips are titled "Vous aimerez aussi" (product page) and "Complète bien
+votre panier" (cart); in English "You May Also Like" and "Goes well with your cart".
+
+The product page asks for related products and falls back to cross-sell, up to 6. The cart asks
+for the cross-sell of every product in it and merges the lists, up to 8. Upsell is never asked for.
+
+Every rule links one source SKU to a fixed list of SKUs. 247 of 525 products show a strip on their
+page, 190 in the cart.
+
+| Where | Open or add | What shows | Why |
+|---|---|---|---|
+| Product page | [Perceuse-visseuse sans fil ForceMax 18V 50 Nm](https://demo.gally.dev/example/toolbox_fr/product/TBX-ELP-PV-001) (`TBX-ELP-PV-001`) | related, 3 other drills: ForceMax 18V Brushless 82 Nm, ForceMax 12V 30 Nm, TurboTec 18V 55 Nm | related-product rule of `TBX-ELP-PV-001`; its cross-sell waits for the cart |
+| Product page, fallback | [Perceuse à percussion filaire 1010W mandrin 16 mm Pro](https://demo.gally.dev/example/toolbox_fr/product/TBX-ELP-PV-010) (`TBX-ELP-PV-010`) | cross-sell, 4: Coffret 25 forets HSS métal 1-13 mm, Foret étagé HSS 4-32 mm, Lunettes de protection teintées solaires BricoSafe, Casque antibruit électronique 24 dB BricoSafe | no related rule, so the page falls back to the cross-sell rule of `TBX-ELP-PV-010` |
+| Cart | add the drill `TBX-ELP-PV-001` | cross-sell, 6: Batterie ForceMax 18V 2.0 Ah, Batterie ForceMax 18V 4.0 Ah, Chargeur ForceMax 12V standard, Coffret 19 forets HSS métal 1-10 mm, Coffret 7 forets béton SDS+ 5-12 mm, safety glasses | cross-sell rule of `TBX-ELP-PV-001` |
+| Cart, two products | add the drill and the hammer drill `TBX-ELP-PV-010` | 8: the drill's 6, then Coffret 25 forets HSS métal 1-13 mm and Foret étagé HSS 4-32 mm | both cross-sell rules, merged and cut at 8: the last 2 of the hammer drill drop |
+
+- **No recommendation:** [Mètre ruban 5 m](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-ME-001) (`TBX-OAM-ME-001`) has no rule, so neither its page nor a cart holding it shows a strip.
+  It is the "before" of demo step 2.11.
+- **Upsell:** not shown anywhere - the shop never asks for it. The 67 upsell rules exist (the drill
+  `TBX-ELP-PV-001` has 2: its kit versions with batteries) but are visible only in the back office.
+  Five products have only an upsell rule and show nothing, such as the connected plug `TBX-ELE-DM-001`.
+
 ## Merchandising configured
 
 - **Boosts**
