@@ -562,9 +562,9 @@ and leaves when the flag goes.
    disabled. It is set to:
    - Localized catalog(s): Mode (fr), Fashion (en), Mode (de)
    - Applied to: **Related product**
-   - Source rule engine - which products get the recommendation: **Category** is equal
+   - **Displayed on**, Condition(s) - which products get the recommendation: **Category** is equal
      **Tights & Socks**, under Women > Lingerie & Homewear
-   - Target rule engine - what is recommended: the same condition, the same category.
+   - Rule-based recommendations, with **Activate** on. Condition(s) - what is recommended: the same condition, the same category.
 3. Turn on **Enable**. Save.
 4. **After:** reload the tights. The strip now shows six other tights and socks: Glamour lace-top
    hold-ups, Rétro polka-dot sheer tights, Highlands merino knee-highs, and more.
@@ -597,9 +597,9 @@ and leaves when the flag goes.
    Hats & Beanies: the name is in French, as in step 2.11. It is shipped disabled. It is set to:
    - Localized catalog(s): Mode (fr), Fashion (en), Mode (de)
    - Applied to: **Cross-sell**
-   - Source rule engine: **Category** is equal **Capes & Ponchos**, under Women > Coats &
+   - **Displayed on**, Condition(s): **Category** is equal **Capes & Ponchos**, under Women > Coats &
      Jackets. The one under Women: Men has a "Coats & Jackets" too.
-   - Target rule engine: **Category** is equal **Hats & Beanies**, under Accessories &
+   - Rule-based recommendations, with **Activate** on. Condition(s): **Category** is equal **Hats & Beanies**, under Accessories &
      Jewelry.
 3. Turn on **Enable**. Save.
 4. **After:** reload the cart. The strip "Complete the look" shows the seven hats: a fedora, a

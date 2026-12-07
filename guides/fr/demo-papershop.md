@@ -571,10 +571,10 @@ Pologne.
 2. **Back office :** [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20pap%202.11).
    Ouvrez **"Demo pap 2.11: related within Littérature classique"**. Elle est livrée désactivée. Elle est réglée ainsi :
    - Catalogue(s) localisé(s) : Papeterie (fr), Stationery (en), Schreibwaren (de)
-   - Applied to : **Related product**
-   - Règle source (**Source rule engine**) - quels produits reçoivent la recommandation :
+   - Appliqué à : **Related product**
+   - **Affiché sur**, Condition(s) - quels produits reçoivent la recommandation :
      **Catégorie** est égal **Papeterie > Livres > Romans & littérature > Littérature classique**
-   - Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
+   - Recommandations par règles : **Activer** coché. Condition(s) - ce qui est recommandé : la même condition, la même catégorie.
 3. Cochez **Actif**. Enregistrer.
 4. **Après :** rechargez le livre. Le bandeau montre six autres classiques : Les Misérables,
    Madame Bovary, Les Hauts de Hurlevent, De grandes espérances, Moby Dick, La Métamorphose.
@@ -608,9 +608,9 @@ Pologne.
 2. **Back office :** [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20pap%202.12).
    Ouvrez **"Demo pap 2.12: cross-sell Stylos plume to Encres & recharges"**. Elle est livrée désactivée. Elle est réglée ainsi :
    - Catalogue(s) localisé(s) : Papeterie (fr), Stationery (en), Schreibwaren (de)
-   - Applied to : **Cross-sell**
-   - Règle source (**Source rule engine**) : **Catégorie** est égal **Papeterie > Écriture & papier > Écriture > Stylos plume**
-   - Règle cible (**Target rule engine**) : **Catégorie** est égal **Papeterie > Écriture & papier > Écriture > Encres & recharges**
+   - Appliqué à : **Cross-sell**
+   - **Affiché sur**, Condition(s) : **Catégorie** est égal **Papeterie > Écriture & papier > Écriture > Stylos plume**
+   - Recommandations par règles : **Activer** coché. Condition(s) : **Catégorie** est égal **Papeterie > Écriture & papier > Écriture > Encres & recharges**
 3. Cochez **Actif**. Enregistrer.
 4. **Après :** rechargez le panier. Un bandeau "À glisser dans votre sac" montre les sept
    encres : Bleu Frimaire, Noir Ardoise, Sauge Clairière, et les autres. La huitième place garde un

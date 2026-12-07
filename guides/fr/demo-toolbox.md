@@ -580,10 +580,10 @@ suit aussi : PeintExpress en tête pour `peinture`, ForceMax pour `clé`.
 2. **Back office :** ouvrez [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20tbx%202.11). Ouvrez
    **"Demo tbx 2.11: related within Mesure & Traçage"**. Elle est livrée désactivée. Elle est réglée ainsi :
    - Catalogue(s) localisé(s) : Bricolage (fr), Hardware (en), Heimwerken (de)
-   - Applied to : **Related product**
-   - Règle source (**Source rule engine**) - quels produits reçoivent la recommandation :
+   - Appliqué à : **Related product**
+   - **Affiché sur**, Condition(s) - quels produits reçoivent la recommandation :
      **Catégorie** est égal **Bricolage > Outillage à main > Mesure & Traçage**.
-   - Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
+   - Recommandations par règles : **Activer** coché. Condition(s) - ce qui est recommandé : la même condition, la même catégorie.
 3. Mettez **Actif** sur oui. Enregistrez.
 4. **Après :** rechargez le mètre ruban. Le bandeau montre maintenant six autres outils de mesure : Mètre
    ruban 8 m, deux niveaux à bulle, un niveau laser, un télémètre laser, une équerre.
@@ -615,9 +615,9 @@ suit aussi : PeintExpress en tête pour `peinture`, ForceMax pour `clé`.
 2. **Back office :** ouvrez [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20tbx%202.12). Ouvrez
    **"Demo tbx 2.12: cross-sell Tournevis to Embouts de vissage"**. Elle est livrée désactivée. Elle est réglée ainsi :
    - Catalogue(s) localisé(s) : Bricolage (fr), Hardware (en), Heimwerken (de)
-   - Applied to : **Cross-sell**
-   - Règle source (**Source rule engine**) : **Catégorie** est égal **Bricolage > Outillage à main > Tournevis**.
-   - Règle cible (**Target rule engine**) : **Catégorie** est égal **Bricolage > Accessoires & Consommables > Embouts de vissage**.
+   - Appliqué à : **Cross-sell**
+   - **Affiché sur**, Condition(s) : **Catégorie** est égal **Bricolage > Outillage à main > Tournevis**.
+   - Recommandations par règles : **Activer** coché. Condition(s) : **Catégorie** est égal **Bricolage > Accessoires & Consommables > Embouts de vissage**.
 3. Mettez **Actif** sur oui. Enregistrez.
 4. **Après :** rechargez le panier. Un bandeau "N'oubliez pas" montre huit
    embouts et porte-embouts : Coffret 32 embouts, les lots PH2, PZ2, T20 et T25, un porte-embout, et d'autres.

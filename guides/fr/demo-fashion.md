@@ -579,10 +579,10 @@ lui-même, et en sort quand la marque disparaît.
 2. **Back office :** ouvrez [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20fsh%202.11).
    Ouvrez **"Demo fsh 2.11: related within Collants & Chaussettes"**. Elle est livrée désactivée. Elle est réglée ainsi :
    - Catalogue(s) localisé(s) : Mode (fr), Fashion (en), Mode (de)
-   - Applied to : **Related product**
-   - Règle source (**Source rule engine**) - quels produits reçoivent la recommandation :
+   - Appliqué à : **Related product**
+   - **Affiché sur**, Condition(s) - quels produits reçoivent la recommandation :
      **Catégorie** est égal **Mode > Femme > Lingerie & Homewear > Collants & Chaussettes**
-   - Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même
+   - Recommandations par règles : **Activer** coché. Condition(s) - ce qui est recommandé : la même condition, la même
      catégorie.
 3. Cochez **Actif**. Enregistrez.
 4. **Après :** rechargez le collant. Le bandeau montre maintenant six autres collants et chaussettes.
@@ -613,10 +613,10 @@ lui-même, et en sort quand la marque disparaît.
 2. **Back office :** ouvrez [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20fsh%202.12).
    Ouvrez **"Demo fsh 2.12: cross-sell Capes & Ponchos to Chapeaux & Bonnets"**. Elle est livrée désactivée. Elle est réglée ainsi :
    - Catalogue(s) localisé(s) : Mode (fr), Fashion (en), Mode (de)
-   - Applied to : **Cross-sell**
-   - Règle source (**Source rule engine**) : **Catégorie** est égal **Mode > Femme > Manteaux
+   - Appliqué à : **Cross-sell**
+   - **Affiché sur**, Condition(s) : **Catégorie** est égal **Mode > Femme > Manteaux
      & Vestes > Capes & Ponchos**. Celle sous Femme : Homme a aussi un "Manteaux & Vestes".
-   - Règle cible (**Target rule engine**) : **Catégorie** est égal **Mode > Accessoires &
+   - Recommandations par règles : **Activer** coché. Condition(s) : **Catégorie** est égal **Mode > Accessoires &
      Bijoux > Chapeaux & Bonnets**.
 3. Cochez **Actif**. Enregistrez.
 4. **Après :** rechargez le panier. Un bandeau de suggestion montre les sept chapeaux : un fedora,
