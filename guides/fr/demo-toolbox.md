@@ -583,7 +583,7 @@ suit aussi : PeintExpress en tête pour `peinture`, ForceMax pour `clé`.
    - Applied to : **Related product**
    - Règle source (**Source rule engine**) - quels produits reçoivent la recommandation :
      **Catégorie** est égal **Bricolage > Outillage à main > Mesure & Traçage**.
-   - Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
+   - Recommandations par règles, avec la règle cible activée (**Enable target rule**). Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
 3. Mettez **Actif** sur oui. Enregistrez.
 4. **Après :** rechargez le mètre ruban. Le bandeau montre maintenant six autres outils de mesure : Mètre
    ruban 8 m, deux niveaux à bulle, un niveau laser, un télémètre laser, une équerre.
@@ -617,7 +617,7 @@ suit aussi : PeintExpress en tête pour `peinture`, ForceMax pour `clé`.
    - Catalogue(s) localisé(s) : Bricolage (fr), Hardware (en), Heimwerken (de)
    - Applied to : **Cross-sell**
    - Règle source (**Source rule engine**) : **Catégorie** est égal **Bricolage > Outillage à main > Tournevis**.
-   - Règle cible (**Target rule engine**) : **Catégorie** est égal **Bricolage > Accessoires & Consommables > Embouts de vissage**.
+   - Recommandations par règles, avec la règle cible activée (**Enable target rule**). Règle cible (**Target rule engine**) : **Catégorie** est égal **Bricolage > Accessoires & Consommables > Embouts de vissage**.
 3. Mettez **Actif** sur oui. Enregistrez.
 4. **Après :** rechargez le panier. Un bandeau "N'oubliez pas" montre huit
    embouts et porte-embouts : Coffret 32 embouts, les lots PH2, PZ2, T20 et T25, un porte-embout, et d'autres.

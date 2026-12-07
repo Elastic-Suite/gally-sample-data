@@ -582,7 +582,7 @@ lui-même, et en sort quand la marque disparaît.
    - Applied to : **Related product**
    - Règle source (**Source rule engine**) - quels produits reçoivent la recommandation :
      **Catégorie** est égal **Mode > Femme > Lingerie & Homewear > Collants & Chaussettes**
-   - Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même
+   - Recommandations par règles, avec la règle cible activée (**Enable target rule**). Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même
      catégorie.
 3. Cochez **Actif**. Enregistrez.
 4. **Après :** rechargez le collant. Le bandeau montre maintenant six autres collants et chaussettes.
@@ -616,7 +616,7 @@ lui-même, et en sort quand la marque disparaît.
    - Applied to : **Cross-sell**
    - Règle source (**Source rule engine**) : **Catégorie** est égal **Mode > Femme > Manteaux
      & Vestes > Capes & Ponchos**. Celle sous Femme : Homme a aussi un "Manteaux & Vestes".
-   - Règle cible (**Target rule engine**) : **Catégorie** est égal **Mode > Accessoires &
+   - Recommandations par règles, avec la règle cible activée (**Enable target rule**). Règle cible (**Target rule engine**) : **Catégorie** est égal **Mode > Accessoires &
      Bijoux > Chapeaux & Bonnets**.
 3. Cochez **Actif**. Enregistrez.
 4. **Après :** rechargez le panier. Un bandeau de suggestion montre les sept chapeaux : un fedora,

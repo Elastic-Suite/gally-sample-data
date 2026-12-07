@@ -4,8 +4,9 @@ include:
 # A few rules on categories and price, not lists of products, so every product is covered, including
 # products added later, and a rule added live in the back office makes a visible difference. The
 # Recommender resolves sourceRule against the product shown and offers what targetRule matches,
-# minus that product. Lower priority runs first, and the results stack up to the count the shop
-# asks for. Targets keep in-stock products only. Derived from the former per-product lists: their
+# minus that product. The co-occurrence block, built from the tracking events, stays disabled. Lower
+# priority runs first, and the results stack up to the count the shop asks for. Target rules
+# keep in-stock products only. Derived from the former per-product lists: their
 # related and upsell stayed inside the product's family, their cross-sell followed the pairings below.
 # A rule cannot say "same brand as the product shown": a drill may be offered another brand's battery.
 
@@ -33,6 +34,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_11"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_11"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_12:
         isActive: true
@@ -43,6 +45,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_12"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_12"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_13:
         isActive: true
@@ -53,6 +56,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_13"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_13"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_14:
         isActive: true
@@ -63,6 +67,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_14"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_14"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_15:
         isActive: true
@@ -73,6 +78,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_15"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_15"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_16:
         isActive: true
@@ -83,6 +89,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_16"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_16"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_17:
         isActive: true
@@ -93,6 +100,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_17"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_17"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_18:
         isActive: true
@@ -103,6 +111,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_18"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_18"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_25:
         isActive: true
@@ -113,6 +122,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_25"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_25"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_28:
         isActive: true
@@ -123,6 +133,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_28"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_28"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_26:
         isActive: true
@@ -133,6 +144,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_26"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_26"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_27:
         isActive: true
@@ -143,6 +155,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_27"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_27"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_29:
         isActive: true
@@ -153,6 +166,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_29"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_29"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_30:
         isActive: true
@@ -163,6 +177,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_30"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_30"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_3:
         isActive: true
@@ -173,6 +188,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_3"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_3"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_4:
         isActive: true
@@ -183,6 +199,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_4"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_4"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_5:
         isActive: true
@@ -193,6 +210,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_5"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_5"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_6:
         isActive: true
@@ -203,6 +221,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_6"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_6"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_7:
         isActive: true
@@ -213,6 +232,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_7"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_7"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_cat_9:
         isActive: true
@@ -223,6 +243,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_9"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_9"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     # Related fallback, one per universe: other in-stock products of the same universe. Mesure &
     # Traçage has no active family rule on purpose: its rule, tbx_reco_demo_related, ships
@@ -236,6 +257,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_2"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_2"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_univ_10:
         isActive: true
@@ -246,6 +268,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_10"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_10"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_univ_19:
         isActive: true
@@ -256,6 +279,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_19"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_19"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_univ_24:
         isActive: true
@@ -266,6 +290,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_24"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_24"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_univ_31:
         isActive: true
@@ -276,6 +301,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_31"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_31"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_univ_39:
         isActive: true
@@ -286,6 +312,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_39"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_39"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_univ_47:
         isActive: true
@@ -296,6 +323,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_47"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_47"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_univ_54:
         isActive: true
@@ -306,6 +334,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_54"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_54"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_univ_61:
         isActive: true
@@ -316,6 +345,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_61"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_61"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_univ_68:
         isActive: true
@@ -326,6 +356,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_68"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_68"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_related_univ_76:
         isActive: true
@@ -336,6 +367,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_76"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_76"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     # Cross-sell, family to the families used with it: the pairings the former per-product lists
     # repeated. Tournevis has no active one on purpose: tbx_reco_demo_crosssell ships disabled for
@@ -350,6 +382,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_11"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_12"}]}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_25"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_29"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_21"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_23"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_69"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_crosssell_cat_13:
         isActive: true
@@ -360,6 +393,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_13"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_25"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_30"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_69"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_70"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_crosssell_cat_14:
         isActive: true
@@ -370,6 +404,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_14"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_27"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_69"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_72"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_70"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_crosssell_cat_15:
         isActive: true
@@ -380,6 +415,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_15"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_26"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_69"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_70"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_crosssell_cat_16:
         isActive: true
@@ -390,6 +426,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_16"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_18"}]}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_28"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_73"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_69"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_crosssell_cat_17:
         isActive: true
@@ -400,6 +437,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_17"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_78"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_77"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_79"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_80"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_81"}]}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_69"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_70"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_73"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_72"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_83"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_crosssell_cat_20:
         isActive: true
@@ -410,6 +448,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_20"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_21"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_22"}]}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_23"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_crosssell_cat_23:
         isActive: true
@@ -420,6 +459,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_23"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_20"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_21"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_22"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_crosssell_cat_32:
         isActive: true
@@ -430,6 +470,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_32"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_33"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_34"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_35"}]}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_37"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_38"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_36"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_crosssell_cat_40:
         isActive: true
@@ -440,6 +481,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_40"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_41"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_42"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_43"}]}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_45"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_44"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_crosssell_cat_48:
         isActive: true
@@ -450,6 +492,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_48"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_49"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_51"}]}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_50"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_52"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_crosssell_cat_55:
         isActive: true
@@ -460,6 +503,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_55"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_56"}]}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_11"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_29"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_25"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_crosssell_cat_63:
         isActive: true
@@ -470,6 +514,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_63"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_21"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_23"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_69"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     # Upsell, per universe, in two price tiers: a rule cannot say "pricier than the product shown",
     # only a fixed price. The cheaper products get the upper part of the universe, the middle ones
@@ -483,6 +528,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_2"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":15}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_2"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_2_top:
         isActive: true
@@ -493,6 +539,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_2"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":30}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_2"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":30},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_10:
         isActive: true
@@ -503,6 +550,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_10"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":110}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_10"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":110},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_10_top:
         isActive: true
@@ -513,6 +561,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_10"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":110},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":180}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_10"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":180},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_19:
         isActive: true
@@ -523,6 +572,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_19"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":55}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_19"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":55},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_19_top:
         isActive: true
@@ -533,6 +583,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_19"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":55},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":70}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_19"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":70},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_24:
         isActive: true
@@ -543,6 +594,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_24"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":15}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_24"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_24_top:
         isActive: true
@@ -553,6 +605,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_24"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":25}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_24"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":25},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_31:
         isActive: true
@@ -563,6 +616,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_31"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":17}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_31"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":17},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_31_top:
         isActive: true
@@ -573,6 +627,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_31"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":17},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":40}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_31"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":40},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_39:
         isActive: true
@@ -583,6 +638,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_39"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":17}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_39"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":17},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_39_top:
         isActive: true
@@ -593,6 +649,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_39"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":17},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":50}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_39"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":50},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_47:
         isActive: true
@@ -603,6 +660,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_47"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":25}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_47"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":25},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_47_top:
         isActive: true
@@ -613,6 +671,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_47"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":25},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":40}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_47"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":40},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_54:
         isActive: true
@@ -623,6 +682,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_54"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":15}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_54"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_54_top:
         isActive: true
@@ -633,6 +693,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_54"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":35}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_54"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":35},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_61:
         isActive: true
@@ -643,6 +704,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_61"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":35}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_61"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":35},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_61_top:
         isActive: true
@@ -653,6 +715,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_61"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":35},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":90}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_61"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":90},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_68:
         isActive: true
@@ -663,6 +726,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_68"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":15}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_68"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_68_top:
         isActive: true
@@ -673,6 +737,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_68"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":30}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_68"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":30},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_76:
         isActive: true
@@ -683,6 +748,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_76"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":100}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_76"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":100},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     toolbox_reco_upsell_univ_76_top:
         isActive: true
@@ -693,6 +759,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_76"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":100},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":300}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_76"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":300},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     # Shipped disabled for demo step 2.11: the presenter turns it on in the back office. Priority 0,
     # what a rule created in the back office gets, so it runs before the universe fallback.
@@ -705,6 +772,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_8"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_8"}]}'')>'
     # Shipped disabled for demo step 2.12: the presenter turns it on in the back office.
     tbx_reco_demo_crosssell:
@@ -716,4 +784,5 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_3"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_tbx_29"}]}'')>'

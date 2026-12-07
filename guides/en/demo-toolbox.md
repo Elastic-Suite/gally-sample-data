@@ -564,7 +564,7 @@ first for `paint`, ForceMax for `wrench`.
    - Applied to: **Related product**
    - Source rule engine - which products get the recommendation: **Category** is equal
      **Hardware > Hand Tools > Measuring & Marking**.
-   - Target rule engine - what is recommended: the same condition, the same category.
+   - Rule-based recommendations, with **Enable target rule** on. Target rule engine - what is recommended: the same condition, the same category.
 3. Turn on **Enable**. Save.
 4. **After:** reload the tape measure. The strip now shows six other measuring tools: Tape measure 8 m,
    two spirit levels, a laser level, a laser distance meter, a square.
@@ -599,7 +599,7 @@ first for `paint`, ForceMax for `wrench`.
    - Localized catalog(s): Bricolage (fr), Hardware (en), Heimwerken (de)
    - Applied to: **Cross-sell**
    - Source rule engine: **Category** is equal **Hardware > Hand Tools > Screwdrivers**.
-   - Target rule engine: **Category** is equal **Hardware > Accessories & Consumables > Screwdriver Bits**.
+   - Rule-based recommendations, with **Enable target rule** on. Target rule engine: **Category** is equal **Hardware > Accessories & Consumables > Screwdriver Bits**.
 3. Turn on **Enable**. Save.
 4. **After:** reload the cart. A "Don't forget" strip shows eight bit sets and holders: 32-piece
    screwdriver bit set, the PH2, PZ2, T20 and T25 packs, a bit holder, and others.

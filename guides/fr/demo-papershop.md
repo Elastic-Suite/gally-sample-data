@@ -574,7 +574,7 @@ Pologne.
    - Applied to : **Related product**
    - Règle source (**Source rule engine**) - quels produits reçoivent la recommandation :
      **Catégorie** est égal **Papeterie > Livres > Romans & littérature > Littérature classique**
-   - Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
+   - Recommandations par règles, avec la règle cible activée (**Enable target rule**). Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
 3. Cochez **Actif**. Enregistrer.
 4. **Après :** rechargez le livre. Le bandeau montre six autres classiques : Les Misérables,
    Madame Bovary, Les Hauts de Hurlevent, De grandes espérances, Moby Dick, La Métamorphose.
@@ -610,7 +610,7 @@ Pologne.
    - Catalogue(s) localisé(s) : Papeterie (fr), Stationery (en), Schreibwaren (de)
    - Applied to : **Cross-sell**
    - Règle source (**Source rule engine**) : **Catégorie** est égal **Papeterie > Écriture & papier > Écriture > Stylos plume**
-   - Règle cible (**Target rule engine**) : **Catégorie** est égal **Papeterie > Écriture & papier > Écriture > Encres & recharges**
+   - Recommandations par règles, avec la règle cible activée (**Enable target rule**). Règle cible (**Target rule engine**) : **Catégorie** est égal **Papeterie > Écriture & papier > Écriture > Encres & recharges**
 3. Cochez **Actif**. Enregistrer.
 4. **Après :** rechargez le panier. Un bandeau "À glisser dans votre sac" montre les sept
    encres : Bleu Frimaire, Noir Ardoise, Sauge Clairière, et les autres. La huitième place garde un

@@ -4,8 +4,9 @@ include:
 # A few rules, not lists of products, so a rule added live in the back office makes a visible
 # difference. Each recommender names categories and attributes, so it covers every product
 # in them, including products added later. The Recommender resolves sourceRule against the
-# product shown and offers what targetRule matches, minus that product. Lower priority runs first,
-# and the results stack up to the count the shop asks for. Targets keep in-stock products only.
+# product shown and offers what targetRule matches, minus that product. The co-occurrence
+# block, built from the tracking events, stays disabled. Lower priority runs first, and the results
+# stack up to the count the shop asks for. Target rules keep in-stock products only.
 # The cross-sell fallback is not a catch-all: the cart works through its products one at a time, so a rule that
 # matches everything would fill the strip from the first product and hide the others.
 # The demo guide's rules ship disabled: related for Littérature classique (step 2.11, the related
@@ -37,6 +38,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_22"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_22"}]}'')>'
     # Shipped disabled for demo step 2.12: the presenter turns it on.
     pap_reco_demo_crosssell:
@@ -48,6 +50,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_10"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_13"}]}'')>'
     papershop_reco_related_cat_pap_25:
         isActive: true
@@ -58,6 +61,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_25"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_25"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     papershop_reco_related_cat_pap_44:
         isActive: true
@@ -68,6 +72,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_44"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_44"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     papershop_reco_crosssell_cat_pap_20:
         isActive: true
@@ -78,6 +83,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_20"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_51"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_53"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     papershop_reco_crosssell_cat_pap_39:
         isActive: true
@@ -88,6 +94,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_39"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_43"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_50"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     papershop_reco_crosssell_cat_pap_3:
         isActive: true
@@ -98,6 +105,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_3"}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_11"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_12"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     papershop_reco_upsell_cat_pap_22:
         isActive: true
@@ -108,6 +116,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_22"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":10}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_22"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":10},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     papershop_reco_upsell_cat_pap_10:
         isActive: true
@@ -118,6 +127,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_10"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":44}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_10"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":44},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
 
     # Fallbacks, priority 100: they run after the rules above and fill the slots those leave, on
@@ -132,6 +142,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_related']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"new","operator":"eq","attribute_type":"boolean","value":true},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     # Upsell fallbacks, one pair per universe, so a book page offers books, not a desk. A rule cannot
     # say "pricier than the product shown", only a fixed price, so each universe has two tiers: the
@@ -147,6 +158,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_2"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":15}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_2"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     papershop_reco_upsell_fallback_stationery_top:
         isActive: true
@@ -157,6 +169,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_2"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":40}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_2"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":40},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     papershop_reco_upsell_fallback_books:
         isActive: true
@@ -167,6 +180,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_20"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":15}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_20"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     papershop_reco_upsell_fallback_books_top:
         isActive: true
@@ -177,6 +191,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_20"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":30}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_20"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":30},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     papershop_reco_upsell_fallback_furniture:
         isActive: true
@@ -187,6 +202,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_38"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":500}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_38"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":500},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     papershop_reco_upsell_fallback_furniture_top:
         isActive: true
@@ -197,6 +213,7 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_38"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":500},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":1000}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_38"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":1000},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
     # Cart fallback: eco-friendly products, for products that no specific cross-sell rule covers.
     # Livres, Bureaux & tables and Cahiers & carnets are left out of its source on purpose: the cart
@@ -211,4 +228,5 @@ Gally\Recommender\Entity\Recommender:
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_cross_sell']
         sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"all","value":"false","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_20"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_39"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_pap_3"}]}]}'')>'
+        enableTargetRule: true
         targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"pap_is_eco","operator":"eq","attribute_type":"boolean","value":true},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'

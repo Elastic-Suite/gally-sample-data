@@ -580,7 +580,7 @@ Style, et maintenant Brand. Gally choisit ceux qui vont avec la requête, et leu
    1. Cliquez **Ajouter une condition**, puis **Condition attribut**.
    2. Attribut : **Catégorie** (l'attribut catégorie). Opérateur : **est égal**.
    3. Dans l'arbre des catégories, choisissez **Default Category > Dresses**.
-5. Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
+5. Activez la règle cible (**Enable target rule**). Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
 6. Cliquez **Créer**.
 7. **Après :** rechargez la robe. Un bandeau montre six autres robes : Petra Sundress, Athena Tank,
    Alexia Maxi, Valentina Tank, Paulina Draped Tank, Flora Tank.
@@ -612,7 +612,7 @@ Style, et maintenant Brand. Gally choisit ceux qui vont avec la requête, et leu
    - Catalogue(s) localisé(s) : COM English Catalog
    - Applied to : **Cross-sell**
 4. Règle source (**Source rule engine**) : **Catégorie** est égal **Default Category > Bottoms > Skirts**.
-5. Règle cible (**Target rule engine**) : **Catégorie** est égal **Default Category > Accessories > Belts**.
+5. Activez la règle cible (**Enable target rule**). Règle cible (**Target rule engine**) : **Catégorie** est égal **Default Category > Accessories > Belts**.
 6. Cliquez **Créer**.
 7. **Après :** rechargez le panier. Un bandeau de suggestion montre les quatre ceintures : Stretch
    Belt With Leather Clasp, Thin Leather Braided Belt, Thick Leather Braided Belt, Laser Cut Stretch Belt.

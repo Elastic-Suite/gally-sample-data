@@ -549,7 +549,7 @@ Brand section, `dress` does not.
    1. Click **Add condition**, then **Attribute condition**.
    2. Attribute: **Catégorie** (the category attribute). Operator: **is equal**.
    3. In the category tree, pick **Default Category > Dresses**.
-5. Target rule engine - what is recommended: the same condition, the same category.
+5. Turn on **Enable target rule**. Target rule engine - what is recommended: the same condition, the same category.
 6. Click **Create**.
 7. **After:** reload the dress. A strip shows six other dresses: Petra Sundress, Athena Tank,
    Alexia Maxi, Valentina Tank, Paulina Draped Tank, Flora Tank.
@@ -579,7 +579,7 @@ Brand section, `dress` does not.
    - Localized catalog(s): COM English Catalog
    - Applied to: **Cross-sell**
 4. Source rule engine: **Catégorie** is equal **Default Category > Bottoms > Skirts**.
-5. Target rule engine: **Catégorie** is equal **Default Category > Accessories > Belts**.
+5. Turn on **Enable target rule**. Target rule engine: **Catégorie** is equal **Default Category > Accessories > Belts**.
 6. Click **Create**.
 7. **After:** reload the cart. A suggestion strip shows the four belts: Stretch Belt With Leather
    Clasp, Thin Leather Braided Belt, Thick Leather Braided Belt, Laser Cut Stretch Belt.

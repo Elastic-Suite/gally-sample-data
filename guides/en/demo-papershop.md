@@ -562,7 +562,7 @@ query, and their values: `exercise book` puts France first, `lamp` Italy.
    - Applied to: **Related product**
    - Source rule engine - which products get the recommendation: **Category** is equal
      **Stationery > Books > Fiction & literature > Classic literature**
-   - Target rule engine - what is recommended: the same condition, the same category.
+   - Rule-based recommendations, with **Enable target rule** on. Target rule engine - what is recommended: the same condition, the same category.
 3. Turn on **Enable**. Save.
 4. **After:** reload the book. The strip shows six other classics: Les Misérables, Madame Bovary,
    Wuthering Heights, Great Expectations, Moby-Dick, The Metamorphosis.
@@ -597,7 +597,7 @@ query, and their values: `exercise book` puts France first, `lamp` Italy.
    - Localized catalog(s): Papeterie (fr), Stationery (en), Schreibwaren (de)
    - Applied to: **Cross-sell**
    - Source rule engine: **Category** is equal **Stationery > Paper & writing > Writing instruments > Fountain pens**
-   - Target rule engine: **Category** is equal **Stationery > Paper & writing > Writing instruments > Inks & refills**
+   - Rule-based recommendations, with **Enable target rule** on. Target rule engine: **Category** is equal **Stationery > Paper & writing > Writing instruments > Inks & refills**
 3. Turn on **Enable**. Save.
 4. **After:** reload the cart. The "To slip into your bag" strip shows the seven inks: Fountain
    pen ink Bleu Frimaire, Noir Ardoise, Sauge Clairière, and the others. The eighth place keeps
