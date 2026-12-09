@@ -1,6 +1,6 @@
 Gally\Boost\Entity\Boost:
     boost1:
-        name: Boost "Tank dress"
+        name: 'Legacy - Tank products first, in Dresses and searches with dress'
         isActive: true
         fromDate: null
         toDate: null

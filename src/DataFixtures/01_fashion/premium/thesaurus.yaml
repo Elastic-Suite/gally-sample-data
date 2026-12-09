@@ -5,26 +5,40 @@ include:
 # sample catalog too.
 Gally\Thesaurus\Entity\Thesaurus:
     fio_thesaurus1:
-        name: 'Fashion #1 - Synonym (fr)'
+        name: 'fio (fr) - chandail = pull'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@fashion_fr']
     fio_thesaurus3:
-        name: 'Fashion #3 - Synonym (en)'
+        name: 'fio (en) - sweater = jumper'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@fashion_en']
     fio_thesaurus4:
-        name: 'Fashion #4 - Synonym (de)'
+        name: 'fio (de) - Portemonnaie = Geldbörse'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@fashion_de']
     fio_thesaurus2:
-        name: 'Fashion #2 - Expansion'
+        name: 'fio (fr) - veste also finds manteau, trench'
         isActive: true
+        type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_EXPANSION
+        scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
+        localizedCatalogs: ['@fashion_fr']
+    # Shipped disabled for demo step 2.1: the presenter turns it on.
+    fio_thesaurus_demo_syn:
+        name: 'Demo fio 2.1 (fr) - futal = pantalon'
+        isActive: false
+        type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
+        scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
+        localizedCatalogs: ['@fashion_fr']
+    # Shipped disabled for demo step 2.2: the presenter turns it on.
+    fio_thesaurus_demo_exp:
+        name: 'Demo fio 2.2 (fr) - réveillon also finds soirée, sequins, paillettes, fourreau, taffetas'
+        isActive: false
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_EXPANSION
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@fashion_fr']
@@ -36,6 +50,8 @@ Gally\Thesaurus\Entity\Thesaurus\Synonym:
         thesaurus: '@fio_thesaurus3'
     fio_synonym3:
         thesaurus: '@fio_thesaurus4'
+    fio_synonym_demo:
+        thesaurus: '@fio_thesaurus_demo_syn'
 
 # One thesaurus per shopfront, each joining two words of its own language: the word a visitor
 # types and the word the products use. "Chandail" is a regional word for a pull, "sweater" the
@@ -60,11 +76,20 @@ Gally\Thesaurus\Entity\Thesaurus\Synonym\Term:
     fio_synonym_term6:
         synonym: '@fio_synonym3'
         term: 'geldbörse'
+    fio_synonym_term_demo1:
+        synonym: '@fio_synonym_demo'
+        term: 'futal'
+    fio_synonym_term_demo2:
+        synonym: '@fio_synonym_demo'
+        term: 'pantalon'
 
 Gally\Thesaurus\Entity\Thesaurus\Expansion:
     fio_expansion1:
         thesaurus: '@fio_thesaurus2'
         referenceTerm: 'veste'
+    fio_expansion_demo:
+        thesaurus: '@fio_thesaurus_demo_exp'
+        referenceTerm: 'réveillon'
 
 # One way only: "veste" also reaches coats and trenches, "trench" stays on trenches.
 Gally\Thesaurus\Entity\Thesaurus\Expansion\Term:
@@ -74,3 +99,18 @@ Gally\Thesaurus\Entity\Thesaurus\Expansion\Term:
     fio_expansion_term2:
         expansion: '@fio_expansion1'
         term: 'trench'
+    fio_expansion_term_demo1:
+        expansion: '@fio_expansion_demo'
+        term: 'soirée'
+    fio_expansion_term_demo2:
+        expansion: '@fio_expansion_demo'
+        term: 'sequins'
+    fio_expansion_term_demo3:
+        expansion: '@fio_expansion_demo'
+        term: 'paillettes'
+    fio_expansion_term_demo4:
+        expansion: '@fio_expansion_demo'
+        term: 'fourreau'
+    fio_expansion_term_demo5:
+        expansion: '@fio_expansion_demo'
+        term: 'taffetas'

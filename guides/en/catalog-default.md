@@ -64,9 +64,29 @@ Venia, `com_en`. Product counts come from the fixtures, facets and prices from a
 | `jewellery`, `wedding guest outfit`, "something to wear to the beach", `gift for my wife` | `com_en` | 0 from the search box | vector search page suggestions that keyword search cannot answer |
 | `cardigan` | `com_en` | keyword search handles it | the control among the vector search suggestions |
 
+## Recommendations in the shop
+
+Starting state, before demo steps 2.11-2.12, measured live on `com_en` on 2026-12-03. The links
+open the English Venia shop (`com_en`). The strips, once a rule exists, are titled "You May Also
+Like" (product page) and "Goes well with your cart" (cart).
+
+The product page asks for related products and falls back to cross-sell, up to 6. The cart asks
+for the cross-sell of every product in it and merges the lists, up to 8. The product page also asks for upsell, up to 6, in a
+second strip.
+
+| Where | Open or add | What shows | Why |
+|---|---|---|---|
+| Product page | [Claudia Crochet Dress](https://demo.gally.dev/example/com_en/product/VD10) (`VD10`) | nothing | Venia and Luma ship no recommender rule, only the three rule types |
+| Cart | add [Johanna Skirt](https://demo.gally.dev/example/com_en/product/VSK03) (`VSK03`) | nothing | the same: no cross-sell rule |
+
+- **No recommendation:** every product, in every Venia and Luma shopfront. Demo steps 2.11 and 2.12
+  create the first two rules live, on `com_en` only.
+- **Upsell:** the product page asks for it, but this catalog has no upsell rule, so the strip never
+  shows.
+
 ## Merchandising configured
 
-- **Boost "Tank dress"** - active, +100, `com_en` and `com_fr`. Lifts products whose name contains
+- **Legacy - Tank products first, in Dresses and searches with dress** - active, +100, `com_en` and `com_fr`. Lifts products whose name contains
   "Tank" on searches containing "Dress" and in the Dresses category `cat_14`. Five Tank dresses
   lead both. Not applied to `robe`.
 - **Thesaurus**

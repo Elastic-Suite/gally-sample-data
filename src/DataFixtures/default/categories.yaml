@@ -293,581 +293,697 @@ Gally\Category\Entity\Category\Configuration:
         category: '@cat_2'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: 'Default Category'
     config_cat_2_com_fr:
         category: '@cat_2'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: 'Default Category'
     config_cat_3_com_en:
         category: '@cat_3'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: Accessories
     config_cat_4_com_en:
         category: '@cat_4'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: Belts
     config_cat_5_com_en:
         category: '@cat_5'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: Jewelry
     config_cat_6_com_en:
         category: '@cat_6'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: Scarves
     config_cat_7_com_en:
         category: '@cat_7'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: 'New Products'
     config_cat_8_com_en:
         category: '@cat_8'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: Tops
     config_cat_9_com_en:
         category: '@cat_9'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: 'Blouses & Shirts'
     config_cat_10_com_en:
         category: '@cat_10'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: Sweaters
     config_cat_11_com_en:
         category: '@cat_11'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: Bottoms
     config_cat_12_com_en:
         category: '@cat_12'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: 'Pants & Shorts'
     config_cat_13_com_en:
         category: '@cat_13'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: Skirts
     config_cat_14_com_en:
         category: '@cat_14'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: Dresses
     config_cat_15_com_en:
         category: '@cat_15'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: 'Shop The Look'
     config_cat_16_com_en:
         category: '@cat_16'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: 'Minimalist Sensibility'
     config_cat_17_com_en:
         category: '@cat_17'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: 'Outside the Lines'
     config_cat_18_com_en:
         category: '@cat_18'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: 'Carefree Days'
     config_cat_19_com_en:
         category: '@cat_19'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: 'Perfectly Beachy'
     config_cat_20_com_en:
         category: '@cat_20'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: 'Retire your LBD'
     config_cat_21_com_en:
         category: '@cat_21'
         catalog: '@com'
         localizedCatalog: '@com_en'
+        useNameInProductSearch: false
         name: 'Timeless Sophistication'
     config_cat_3_com_fr:
         category: '@cat_3'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: Accessoires
     config_cat_4_com_fr:
         category: '@cat_4'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: Ceintures
     config_cat_5_com_fr:
         category: '@cat_5'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: Bijoux
     config_cat_6_com_fr:
         category: '@cat_6'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: Écharpes
     config_cat_7_com_fr:
         category: '@cat_7'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: 'New Products'
     config_cat_8_com_fr:
         category: '@cat_8'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: Hauts
     config_cat_9_com_fr:
         category: '@cat_9'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: 'Chemisiers et T-shirts'
     config_cat_10_com_fr:
         category: '@cat_10'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: Sweats
     config_cat_11_com_fr:
         category: '@cat_11'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: Bas
     config_cat_12_com_fr:
         category: '@cat_12'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: 'Pantalons & Shorts'
     config_cat_13_com_fr:
         category: '@cat_13'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: Jupes
     config_cat_14_com_fr:
         category: '@cat_14'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: Robes
     config_cat_15_com_fr:
         category: '@cat_15'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: 'Shop The Look'
     config_cat_16_com_fr:
         category: '@cat_16'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: 'Minimalist Sensibility'
     config_cat_17_com_fr:
         category: '@cat_17'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: 'Outside the Lines'
     config_cat_18_com_fr:
         category: '@cat_18'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: 'Carefree Days'
     config_cat_19_com_fr:
         category: '@cat_19'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: 'Perfectly Beachy'
     config_cat_20_com_fr:
         category: '@cat_20'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: 'Retire your LBD'
     config_cat_21_com_fr:
         category: '@cat_21'
         catalog: '@com'
         localizedCatalog: '@com_fr'
+        useNameInProductSearch: false
         name: 'Timeless Sophistication'
     config_cat_l_2_fr_en:
         category: '@cat_l_2'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Luma'
     config_cat_l_3_fr_en:
         category: '@cat_l_3'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Gear
     config_cat_l_4_fr_en:
         category: '@cat_l_4'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Bags
     config_cat_l_5_fr_en:
         category: '@cat_l_5'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Fitness Equipment'
     config_cat_l_6_fr_en:
         category: '@cat_l_6'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Watches
     config_cat_l_8_fr_en:
         category: '@cat_l_8'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'New Luma Yoga Collection'
     config_cat_l_9_fr_en:
         category: '@cat_l_9'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Training
     config_cat_l_10_fr_en:
         category: '@cat_l_10'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Video Download'
     config_cat_l_11_fr_en:
         category: '@cat_l_11'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Men
     config_cat_l_12_fr_en:
         category: '@cat_l_12'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Tops
     config_cat_l_13_fr_en:
         category: '@cat_l_13'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Bottoms
     config_cat_l_14_fr_en:
         category: '@cat_l_14'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Jackets
     config_cat_l_15_fr_en:
         category: '@cat_l_15'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Hoodies & Sweatshirts'
     config_cat_l_16_fr_en:
         category: '@cat_l_16'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Tees
     config_cat_l_17_fr_en:
         category: '@cat_l_17'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Tanks
     config_cat_l_18_fr_en:
         category: '@cat_l_18'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Pants
     config_cat_l_19_fr_en:
         category: '@cat_l_19'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Shorts
     config_cat_l_20_fr_en:
         category: '@cat_l_20'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Women
     config_cat_l_21_fr_en:
         category: '@cat_l_21'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Tops
     config_cat_l_22_fr_en:
         category: '@cat_l_22'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Bottoms
     config_cat_l_23_fr_en:
         category: '@cat_l_23'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Jackets
     config_cat_l_24_fr_en:
         category: '@cat_l_24'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Hoodies & Sweatshirts'
     config_cat_l_25_fr_en:
         category: '@cat_l_25'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Tees
     config_cat_l_26_fr_en:
         category: '@cat_l_26'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Bras & Tanks'
     config_cat_l_27_fr_en:
         category: '@cat_l_27'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Pants
     config_cat_l_28_fr_en:
         category: '@cat_l_28'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Shorts
     config_cat_l_30_fr_en:
         category: '@cat_l_30'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Women Sale'
     config_cat_l_31_fr_en:
         category: '@cat_l_31'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Men Sale'
     config_cat_l_32_fr_en:
         category: '@cat_l_32'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Pants
     config_cat_l_33_fr_en:
         category: '@cat_l_33'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Tees
     config_cat_l_34_fr_en:
         category: '@cat_l_34'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Erin Recommends'
     config_cat_l_35_fr_en:
         category: '@cat_l_35'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Performance Fabrics'
     config_cat_l_36_fr_en:
         category: '@cat_l_36'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Eco Friendly'
     config_cat_l_37_fr_en:
         category: '@cat_l_37'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: Sale
     config_cat_l_38_fr_en:
         category: '@cat_l_38'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'What''s New'
     config_cat_l_39_fr_en:
         category: '@cat_l_39'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Performance Sportswear New'
     config_cat_l_40_fr_en:
         category: '@cat_l_40'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Eco Collection New'
     config_cat_l_41_fr_en:
         category: '@cat_l_41'
         catalog: '@fr'
         localizedCatalog: '@fr_en'
+        useNameInProductSearch: false
         name: 'Gift Cards'
     config_cat_l_2_fr_fr:
         category: '@cat_l_2'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Luma'
     config_cat_l_3_fr_fr:
         category: '@cat_l_3'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Accessoires
     config_cat_l_4_fr_fr:
         category: '@cat_l_4'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Sacs
     config_cat_l_5_fr_fr:
         category: '@cat_l_5'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Fitness Equipment'
     config_cat_l_6_fr_fr:
         category: '@cat_l_6'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Montres
     config_cat_l_8_fr_fr:
         category: '@cat_l_8'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Nouvelle Collection Luma Yoga'
     config_cat_l_9_fr_fr:
         category: '@cat_l_9'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Entraînement
     config_cat_l_10_fr_fr:
         category: '@cat_l_10'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Téléchargement Video'
     config_cat_l_11_fr_fr:
         category: '@cat_l_11'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Hommes
     config_cat_l_12_fr_fr:
         category: '@cat_l_12'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Hauts
     config_cat_l_13_fr_fr:
         category: '@cat_l_13'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Bas
     config_cat_l_14_fr_fr:
         category: '@cat_l_14'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Vestes
     config_cat_l_15_fr_fr:
         category: '@cat_l_15'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Pull'
     config_cat_l_16_fr_fr:
         category: '@cat_l_16'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: T-shirts
     config_cat_l_17_fr_fr:
         category: '@cat_l_17'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Débardeur
     config_cat_l_18_fr_fr:
         category: '@cat_l_18'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Pantalons
     config_cat_l_19_fr_fr:
         category: '@cat_l_19'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Shorts
     config_cat_l_20_fr_fr:
         category: '@cat_l_20'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Femmes
     config_cat_l_21_fr_fr:
         category: '@cat_l_21'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Hauts
     config_cat_l_22_fr_fr:
         category: '@cat_l_22'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Bas
     config_cat_l_23_fr_fr:
         category: '@cat_l_23'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Vestes
     config_cat_l_24_fr_fr:
         category: '@cat_l_24'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Pull'
     config_cat_l_25_fr_fr:
         category: '@cat_l_25'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: T-shirts
     config_cat_l_26_fr_fr:
         category: '@cat_l_26'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Débardeur et soutien gorge'
     config_cat_l_27_fr_fr:
         category: '@cat_l_27'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Pantalons
     config_cat_l_28_fr_fr:
         category: '@cat_l_28'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Shorts
     config_cat_l_30_fr_fr:
         category: '@cat_l_30'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Promo Femmes'
     config_cat_l_31_fr_fr:
         category: '@cat_l_31'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Promo Hommes'
     config_cat_l_32_fr_fr:
         category: '@cat_l_32'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Pantalons
     config_cat_l_33_fr_fr:
         category: '@cat_l_33'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: T-shirts
     config_cat_l_34_fr_fr:
         category: '@cat_l_34'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Erin Recommande'
     config_cat_l_35_fr_fr:
         category: '@cat_l_35'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Performance Fabrics'
     config_cat_l_36_fr_fr:
         category: '@cat_l_36'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Eco Friendly'
     config_cat_l_37_fr_fr:
         category: '@cat_l_37'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: Promo
     config_cat_l_38_fr_fr:
         category: '@cat_l_38'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Nouveautés'
     config_cat_l_39_fr_fr:
         category: '@cat_l_39'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Nouveauté Vêtements de sport performance'
     config_cat_l_40_fr_fr:
         category: '@cat_l_40'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Nouvelle Collection Eco'
     config_cat_l_41_fr_fr:
         category: '@cat_l_41'
         catalog: '@fr'
         localizedCatalog: '@fr_fr'
+        useNameInProductSearch: false
         name: 'Cartes cadeaux'
         
 Gally\Category\Entity\Category\ProductMerchandising:

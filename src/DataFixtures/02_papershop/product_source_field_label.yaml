@@ -64,6 +64,18 @@ Gally\Metadata\Entity\SourceFieldLabel:
         source_field: '@product_llv_is_eco'
         localized_catalog: '@papershop_de'
         label: 'Nachhaltige Materialien'
+    product_llv_is_exclusive_papershop_fr:
+        source_field: '@product_llv_is_exclusive'
+        localized_catalog: '@papershop_fr'
+        label: 'Exclusivité'
+    product_llv_is_exclusive_papershop_en:
+        source_field: '@product_llv_is_exclusive'
+        localized_catalog: '@papershop_en'
+        label: 'Exclusive'
+    product_llv_is_exclusive_papershop_de:
+        source_field: '@product_llv_is_exclusive'
+        localized_catalog: '@papershop_de'
+        label: 'Exklusiv'
     product_llv_paper_weight_papershop_fr:
         source_field: '@product_llv_paper_weight'
         localized_catalog: '@papershop_fr'

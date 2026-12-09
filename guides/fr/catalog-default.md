@@ -66,9 +66,30 @@ en direct.
 | `jewellery`, `wedding guest outfit`, "something to wear to the beach", `gift for my wife` | `com_en` | 0 depuis la barre de recherche | suggestions de la page de recherche vectorielle auxquelles la recherche par mots ne répond pas |
 | `cardigan` | `com_en` | la recherche par mots s'en sort | le témoin parmi les suggestions de la recherche vectorielle |
 
+## Recommandations dans la boutique
+
+État de départ, avant les étapes 2.11-2.12 de la démo, mesuré en direct sur `com_en` le 2026-12-03.
+Les liens ouvrent la boutique Venia anglaise (`com_en`). Les bandeaux, une fois une règle créée,
+s'appellent "You May Also Like" (fiche produit) et "Goes well with your cart" (panier).
+
+La fiche produit demande les produits associés et se rabat sur la vente croisée, jusqu'à 6. Le
+panier demande la vente croisée de chaque produit qu'il contient et fusionne les listes, jusqu'à 8.
+La fiche produit demande aussi la montée en gamme, jusqu'à 6, dans un second
+bandeau.
+
+| Où | Ouvrir ou ajouter | Ce qui s'affiche | Pourquoi |
+|---|---|---|---|
+| Fiche produit | [Claudia Crochet Dress](https://demo.gally.dev/example/com_en/product/VD10) (`VD10`) | rien | Venia et Luma ne livrent aucune règle de recommandation, seulement les trois types de règle |
+| Panier | ajouter [Johanna Skirt](https://demo.gally.dev/example/com_en/product/VSK03) (`VSK03`) | rien | idem : aucune règle de vente croisée |
+
+- **Aucune recommandation :** tous les produits, dans toutes les vitrines Venia et Luma. Les étapes
+  2.11 et 2.12 de la démo créent les deux premières règles en direct, sur `com_en` seulement.
+- **Montée en gamme :** la fiche produit la demande, mais ce catalogue n'a aucune règle de montée en
+  gamme, donc le bandeau ne s'affiche jamais.
+
 ## Merchandising configuré
 
-- **Boost "Tank dress"** - actif, +100, `com_en` et `com_fr`. Remonte les produits dont le nom
+- **Legacy - Tank products first, in Dresses and searches with dress** - actif, +100, `com_en` et `com_fr`. Remonte les produits dont le nom
   contient "Tank" sur les recherches contenant "Dress" et dans la catégorie Dresses `cat_14`. Cinq
   robes Tank arrivent en tête dans les deux cas. Ne s'applique pas à `robe`.
 - **Thésaurus**

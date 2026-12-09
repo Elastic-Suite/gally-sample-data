@@ -6,26 +6,42 @@ include:
 
 Gally\Thesaurus\Entity\Thesaurus:
     llv_thesaurus_syn1:
-        name: 'Papershop synonym #1 (fr)'
+        name: 'llv (fr) - calepin = carnet'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@papershop_fr']
     llv_thesaurus_syn2:
-        name: 'Papershop synonym #2 (en)'
+        name: 'llv (en) - planner = diary'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@papershop_en']
     llv_thesaurus_syn3:
-        name: 'Papershop synonym #3 (de)'
+        name: 'llv (de) - Füller = Füllhalter'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@papershop_de']
+    # Off on purpose: the demo starts with "polar" on top of the zero-result searches (see the
+    # tracking events), then switches this thesaurus on. "Polar" is the everyday word for a
+    # roman policier.
+    llv_thesaurus_syn4:
+        name: 'Demo llv 2.1 (fr) - polar = policier'
+        isActive: false
+        type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
+        scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
+        localizedCatalogs: ['@papershop_fr']
     llv_thesaurus_exp1:
-        name: 'Papershop expansion #1'
+        name: 'llv (fr) - carnet also finds cahier, bloc'
         isActive: true
+        type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_EXPANSION
+        scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
+        localizedCatalogs: ['@papershop_fr']
+    # Shipped disabled for demo step 2.2: the presenter turns it on.
+    llv_thesaurus_demo_exp:
+        name: 'Demo llv 2.2 (fr) - rentrée also finds cahier, crayon, stylo, agenda'
+        isActive: false
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_EXPANSION
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@papershop_fr']
@@ -37,6 +53,8 @@ Gally\Thesaurus\Entity\Thesaurus\Synonym:
         thesaurus: '@llv_thesaurus_syn2'
     llv_synonym3:
         thesaurus: '@llv_thesaurus_syn3'
+    llv_synonym4:
+        thesaurus: '@llv_thesaurus_syn4'
 
 # One thesaurus per shopfront, each joining two words of its own language: the word a visitor
 # types and the word the products use. "Calepin" is an everyday word for a carnet, "planner"
@@ -62,11 +80,20 @@ Gally\Thesaurus\Entity\Thesaurus\Synonym\Term:
     llv_synonym_term6:
         synonym: '@llv_synonym3'
         term: 'füllhalter'
+    llv_synonym_term7:
+        synonym: '@llv_synonym4'
+        term: 'polar'
+    llv_synonym_term8:
+        synonym: '@llv_synonym4'
+        term: 'policier'
 
 Gally\Thesaurus\Entity\Thesaurus\Expansion:
     llv_expansion1:
         thesaurus: '@llv_thesaurus_exp1'
         referenceTerm: 'carnet'
+    llv_thesaurus_demo_exp_expansion:
+        thesaurus: '@llv_thesaurus_demo_exp'
+        referenceTerm: 'rentrée'
 
 Gally\Thesaurus\Entity\Thesaurus\Expansion\Term:
     llv_expansion_term1:
@@ -75,3 +102,15 @@ Gally\Thesaurus\Entity\Thesaurus\Expansion\Term:
     llv_expansion_term2:
         expansion: '@llv_expansion1'
         term: 'bloc'
+    llv_thesaurus_demo_exp_term1:
+        expansion: '@llv_thesaurus_demo_exp_expansion'
+        term: 'cahier'
+    llv_thesaurus_demo_exp_term2:
+        expansion: '@llv_thesaurus_demo_exp_expansion'
+        term: 'crayon'
+    llv_thesaurus_demo_exp_term3:
+        expansion: '@llv_thesaurus_demo_exp_expansion'
+        term: 'stylo'
+    llv_thesaurus_demo_exp_term4:
+        expansion: '@llv_thesaurus_demo_exp_expansion'
+        term: 'agenda'

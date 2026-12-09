@@ -832,3 +832,33 @@ Gally\Metadata\Entity\SourceFieldOption:
         source_field: '@product_tbx_brand'
         position: 8
         defaultLabel: 'BricoSafe'
+    product_tbx_project_option_salle_de_bain:
+        code: 'salle-de-bain'
+        source_field: '@product_tbx_project'
+        position: 0
+        defaultLabel: 'Bathroom'
+    product_tbx_project_option_peinture:
+        code: 'peinture'
+        source_field: '@product_tbx_project'
+        position: 1
+        defaultLabel: 'Paint a room'
+    product_tbx_project_option_jardin:
+        code: 'jardin'
+        source_field: '@product_tbx_project'
+        position: 2
+        defaultLabel: 'Garden & patio'
+    product_tbx_project_option_electricite:
+        code: 'electricite'
+        source_field: '@product_tbx_project'
+        position: 3
+        defaultLabel: 'Electrics'
+    product_tbx_project_option_premier_logement:
+        code: 'premier-logement'
+        source_field: '@product_tbx_project'
+        position: 4
+        defaultLabel: 'First home'
+    product_tbx_project_option_atelier_bois:
+        code: 'atelier-bois'
+        source_field: '@product_tbx_project'
+        position: 5
+        defaultLabel: 'Woodworking'

@@ -32,11 +32,11 @@ Ids, facettes et nombres mesurés en direct sur `papershop_fr`.
 | Catégorie | Id | Produits | Particularité |
 |---|---|---|---|
 | Le livre & le lièvre (racine) | `cat_llv_1` | 250 | facettes : Catégorie, Prix, Disponibilité, Nouveauté, En promotion, Marque, Pays de fabrication ; ses 3 premiers produits remplissent "Notre sélection" sur la page d'accueil |
-| Papeterie | `cat_llv_2` | 90 | ajoute Matière, Couleur, Matières durables ; pas de Réglure à ce niveau |
+| Papeterie | `cat_llv_2` | 90 | ajoute Matière, Couleur, Matières durables, Exclusivité ; pas de Réglure à ce niveau |
 | Cahiers scolaires | `cat_llv_4` | 8 | ajoute Grammage, Réglure (6 valeurs), Format, Reliure, Nombre de pages |
 | Livres | `cat_llv_20` | 90 | ajoute Format, Reliure, Auteur, Nombre de pages, Année de parution. Langue du texte reste masqué : tous les livres sont en anglais, volontairement, pour qu'une seule couverture serve à toutes les boutiques, et la boutique masque un filtre qui n'a qu'une valeur |
 | Littérature classique | `cat_llv_22` | 12 | Auteur : Charles Dickens 2, Jane Austen 2, Victor Hugo 2, et d'autres |
-| Mobilier | `cat_llv_38` | 70 | ajoute Matière, Couleur, Matières durables, Largeur, Hauteur, Profondeur, Montage nécessaire ; pas d'Auteur |
+| Mobilier | `cat_llv_38` | 70 | ajoute Matière, Couleur, Matières durables, Exclusivité, Largeur, Hauteur, Profondeur, Montage nécessaire ; pas d'Auteur |
 | Bureaux | `cat_llv_40` | 8 | tri par défaut par position ; prix de 189 € à 829 € |
 | Accessoires d'atelier | `cat_llv_52` | 5 | uniquement des serre-livres, alors que 25 produits portent la marque Lumen Atelier |
 | Sélection éco-responsable | `cat_llv_54` | 104 | construite par une règle : tout produit marqué durable ; label vert "Éco", jamais sur un livre |
@@ -48,10 +48,10 @@ Ids, facettes et nombres mesurés en direct sur `papershop_fr`.
 | `LLV-PAP-AGE-008` | Agenda Vannerie, Poche | durable et en promotion à la fois - les deux marques sur une carte, coins opposés |
 | `LLV-MOB-FAU-004` | Fauteuil de lecture Pigeonnier | 1290 €, le haut de la fourchette, avec largeur, hauteur et profondeur |
 | `LLV-PAP-CRA-003` | Crayon graphite Vannerie | 1,20 €, le bas de la fourchette ; premier sur un tri par prix |
-| `LLV-LIV-CLA-001` | Orgueil et Préjugés - édition intégrale | un livre : auteur, nombre de pages, année ; pas de règle de produits associés, donc la fiche affiche ses 4 produits de vente croisée |
+| `LLV-LIV-CLA-001` | Orgueil et Préjugés - édition intégrale | un livre : auteur, nombre de pages, année ; pas de règle de produits associés active (celle de l'étape 2.11 est livrée désactivée), donc la fiche affiche le repli des produits associés : les nouveautés |
 | `LLV-PAP-CAH-001` | Cahier piqué Volute | dix filtres (le maximum, partagé par tous les cahiers scolaires) et trois couleurs |
 | `LLV-PAP-CRO-002` | Carnet de croquis Estampe | en rupture de stock, donc "ajouter au panier" est désactivé |
-| `LLV-PAP-PLU-001` | Stylo plume Encrier | pas de règle de vente croisée, donc le panier n'affiche aucun bandeau de recommandation |
+| `LLV-PAP-PLU-001` | Stylo plume Encrier | pas de règle de vente croisée active à lui (celle de l'étape 2.12 est livrée désactivée), donc un panier qui ne contient que lui affiche le repli éco-responsable |
 
 ## Recherches à connaître
 
@@ -69,35 +69,100 @@ Ids, facettes et nombres mesurés en direct sur `papershop_fr`.
 | `calepin` | `papershop_fr` | les 23 carnets, cahiers et blocs, comme `carnet` | synonyme `calepin` = `carnet`, qui profite aussi de l'expansion de `carnet` |
 | `austen` | `papershop_fr` | trouvé depuis les suggestions | attribut auteur dans l'autocomplétion |
 | "furnish a home office" | `papershop_en` | 0 depuis la barre de recherche ; page vectorielle : un bureau, une chaise de bureau, une lampe de bureau | l'intention à travers une gamme |
-| "siège de bureau" | `papershop_fr` | 0 depuis la barre de recherche ; page vectorielle : des chaises de bureau | recherche par sens |
+| "aménager mon bureau" | `papershop_fr` | 0 depuis la barre de recherche ; page vectorielle : les bureaux, puis une lampe et une chaise de bureau | l'intention à travers une gamme |
+| "organiser son planning" | `papershop_fr` | 0 depuis la barre de recherche ; page vectorielle : 8 agendas dans les 9 premiers | une intention, et la boutique dit "agenda" |
 | "Füllfederhalter" | `papershop_de` | 0 depuis la barre de recherche ; page vectorielle : tous les stylos plume | la boutique dit "Füllhalter" |
+
+## Recommandations dans la boutique
+
+État de départ, avant les étapes 2.11-2.12 de la démo, mesuré en direct sur `papershop_fr` le
+2026-12-08. Les liens ouvrent la boutique française (`papershop_fr`) ; les mêmes SKU donnent les
+mêmes produits dans `papershop_en` et `papershop_de`. En français, les bandeaux s'appellent "Sur la
+même étagère" (fiche produit) et "À glisser dans votre sac" (panier) ; en anglais "On the same
+shelf" et "To slip into your bag".
+
+La fiche produit affiche deux bandeaux. Le premier demande les produits associés et se rabat sur
+la vente croisée, jusqu'à 6. Le second, "Nos plus belles pièces", demande la montée en gamme, jusqu'à
+6. Le panier demande la vente croisée de ses produits, jusqu'à 8.
+
+Chaque recommandation est une règle sur des catégories et des attributs, pas une liste de
+produits. Il y en a 15 actives : des règles précises pour quelques catégories, et des règles de
+repli, qui passent après elles et remplit les places qu'elles laissent. Deux autres sont livrées
+désactivées, pour les étapes 2.11 et 2.12 de la démo.
+
+- Produits associés : Suspense & imaginaire, et Fauteuils de lecture - même famille. Repli : les
+  nouveautés, sur tous les produits.
+- Ventes croisées : Livres vers Liseuses et Serre-livres ; Bureaux & tables vers Chaises de bureau
+  et Lampes de bureau ; Cahiers & carnets vers Stylos bille & rollers et Crayons. Repli : les
+  produits éco-responsables, pour les produits hors de ces trois catégories.
+- Montées en gamme : Littérature classique à partir de 10 €, Stylos plume à partir de 44 € - la
+  partie la plus chère du même rayon. Replis par univers, pour qu'un livre propose des livres et pas un bureau,
+  chacun sur deux paliers de prix :
+  - Papeterie : moins de 15 € vers 15 € et plus, 15 à 39 € vers 40 € et plus ;
+  - Livres : moins de 15 € vers 15 € et plus, 15 à 29 € vers 30 € et plus ;
+  - Mobilier : moins de 500 € vers 500 € et plus, 500 à 999 € vers 1 000 € et plus.
+
+Les règles précises ont la priorité 10 et passent d'abord, les replis ont la priorité 100. Une
+règle créée dans le back-office reçoit la priorité 0 et passe avant les deux. Chaque cible ne garde
+que les produits en stock.
+
+| Où | Ouvrir ou ajouter | Ce qui s'affiche | Pourquoi |
+|---|---|---|---|
+| Fiche produit | [Orgueil et Préjugés](https://demo.gally.dev/example/papershop_fr/product/LLV-LIV-CLA-001) (`LLV-LIV-CLA-001`) | produits associés, 6 nouveautés : Carnet de croquis Rémige, Calendrier Bruyère, Calendrier Clairière, Roller Colline, Crayon graphite Tourbière, Crayon graphite Genévrier. Montée en gamme, 6 : Les Misérables, De grandes espérances, Moby Dick, Faust, Notre-Dame de Paris, Contes de l'enfance et du foyer | les classiques n'ont pas de règle de produits associés active (celle de l'étape 2.11 est livrée désactivée), donc le repli s'affiche ; la règle de montée en gamme des classiques remplit 5 places, le repli Livres (15 € et plus) la dernière |
+| Fiche produit | [Stylo plume Encrier](https://demo.gally.dev/example/papershop_fr/product/LLV-PAP-PLU-001) (`LLV-PAP-PLU-001`) | produits associés : les mêmes 6 nouveautés. Montée en gamme, 3 : Stylo plume Sillage, Vasque, Pigeonnier (les seuls stylos plume plus chers en stock) | la règle de montée en gamme des stylos plume (Marelle, 48 €, est en rupture) ; le repli Papeterie (40 € et plus) trouve les trois mêmes stylos |
+| Fiche produit | [Fauteuil de lecture Pigeonnier](https://demo.gally.dev/example/papershop_fr/product/LLV-MOB-FAU-004) (`LLV-MOB-FAU-004`) | produits associés, 6 : Fauteuil de lecture Clairière, Bastide, Tourbière, Genévrier, Lucarne, Balluchon. Pas de bandeau de montée en gamme | la règle de produits associés des Fauteuils de lecture ; à 1 290 €, rien dans la boutique ne coûte plus cher |
+| Panier | ajouter [Bureau Bastide](https://demo.gally.dev/example/papershop_fr/product/LLV-MOB-BUR-001) (`LLV-MOB-BUR-001`) | 8 chaises de bureau, de Vannerie à Grisaille | la règle de vente croisée de Bureaux & tables ; les chaises remplissent les 8 places avant les lampes |
+| Panier | ajouter seulement Stylo plume Encrier | 8 cahiers éco-responsables : Cahier piqué Volute, Marelle, Guéret, et d'autres | pas de règle de vente croisée active pour les Stylos plume (celle de l'étape 2.12 est livrée désactivée), donc le repli éco remplit le bandeau |
+
+- Les replis viennent dans l'ordre de l'index et sont les mêmes sur toutes les pages qu'ils
+  couvrent : de quoi afficher quelque chose, pas une vraie recommandation. Ils seront remplacés
+  quand le Recommender saura comparer avec "le même attribut que le produit affiché" ou suivre le
+  comportement des acheteurs.
+- Un panier remplit son bandeau avec son premier produit, dans l'ordre des SKU. Le repli éco laisse
+  de côté les trois catégories qui ont une règle de vente croisée, pour ne pas chasser la leur, mais
+  un panier dont le premier produit n'a pas de règle n'affiche que des produits éco : une
+  Bibliothèque avec un Bureau Bastide affiche 8 cahiers éco, pas les chaises.
+- Après l'étape 2.11 de la démo, la fiche d'un classique affiche les classiques associés à la place
+  des nouveautés. Après l'étape 2.12, le panier du stylo affiche les sept encres, et un cahier éco
+  à la huitième place.
 
 ## Merchandising configuré
 
 - **Boosts**
-  - "Éco-responsable en tête" - actif, +100, les trois vitrines. Remonte les produits durables sur
+  - "llv - eco products first, in Sélection éco-responsable and searches with papier or paper" - actif, +100, les trois vitrines. Remonte les produits durables sur
     les recherches contenant `papier` ou `paper`, et dans `cat_llv_54`.
-  - "Reliure du Nord en tête" - inactif, +80, marque = Reliure du Nord, sur toute recherche.
-    Activé : `cahier` place les deux cahiers Reliure du Nord en tête, `carnet` fait passer son
-    carnet de croquis de la 4e à la 1re place. `papier` ne change pas, le boost éco le décide déjà.
+  - "Demo llv 2.4 - exclusives first, on every search" - inactif, +80, Exclusivité = vrai, sur toute recherche. Activé : `carnet`
+    fait passer ses deux carnets exclusifs de la 4e et la 8e place aux deux premières, `stylo`
+    fait passer Stylo plume Marelle de la 5e à la 1re.
+  - "Demo llv 2.5 - promotions first, on every search" - inactif, +100, `papershop_fr` seulement, Promotion (`sale`) = vrai, sur toute
+    recherche. L'étape 2.5 de la démo l'active.
 - **Thésaurus**
-  - synonymes, un thésaurus par vitrine : `calepin` = `carnet` (fr), `planner` = `diary` (en), `füller` = `füllhalter` (de)
+  - synonymes, un thésaurus par vitrine : `calepin` = `carnet` (fr), `planner` = `diary` (en), `füller` = `füllhalter` (de) ; `polar` = `policier` (fr), **désactivé** : l'étape 2.1 de la démo l'active
   - expansion `carnet` -> `cahier`, `bloc` (`papershop_fr` uniquement, dans un seul sens)
+  - expansion `rentrée` -> `cahier`, `crayon`, `stylo`, `agenda` (`papershop_fr` uniquement),
+    "Demo llv 2.2 (fr) - rentrée also finds cahier, crayon, stylo, agenda", **désactivée** : l'étape 2.2 de la démo l'active
 - **Catégorie construite par une règle (virtuelle)** - "Sélection éco-responsable" `cat_llv_54`,
   104 produits sur 250.
-- **Recommandations** - 42 ventes croisées, 24 montées en gamme, aucun produit associé. La fiche
-  produit se rabat sur la vente croisée ; le panier affiche la vente croisée ; la montée en gamme
-  n'est pas affichée.
+- **Recommandations** - 15 règles : 2 produits associés, 3 ventes croisées et 2 montées en gamme
+  sur des catégories et le prix, plus 8 règles de repli (6 pour la montée en gamme : deux paliers
+  de prix dans chaque univers). Chaque fiche produit affiche un bandeau de produits associés, et
+  un bandeau de montée en gamme sauf pour les produits les plus chers de leur univers (40 € et plus
+  en Papeterie, 30 € et plus en Livres, 1 000 € et plus en Mobilier). Deux autres sont livrées
+  désactivées, priorité 0, `papershop_fr` seulement, pour les étapes 2.11 et 2.12 : "Demo llv 2.11 - related, Littérature classique to Littérature classique" et
+  "Demo llv 2.12 - cross-sell, Stylos plume to Encres & recharges".
 - **Attributs en autocomplétion** - `llv_brand`, `llv_material`, `llv_color`, `llv_ruling`,
   `llv_binding`, `llv_author`. "Pays de fabrication" n'est pas activé.
-- **Recherches populaires** - les fixtures contiennent 76 recherches `papershop_fr` sur 43 termes,
-  aucune mal orthographiée, aucune sans résultat. Exemples : `rom` -> roman policier, romans ados ;
+- **Recherches populaires** - les fixtures contiennent 91 recherches `papershop_fr` sur 48 termes,
+  aucune mal orthographiée. 15 sont sans résultat, `polar` en tête (7 sessions), puis `cartable`,
+  `calculatrice`, `puzzle`, `carte cadeau`. Exemples : `rom` -> roman policier, romans ados ;
   `sey` -> seyès ; `hug` -> hugo.
 - **Recherche vectorielle** - la page de recherche vectorielle propose des requêtes mesurées sur
-  cette boutique ; la dernière est un témoin que la recherche par mots gère bien en français et en
-  anglais. "Use on no result" est désactivé. Activé, il sauve "siège de bureau", "meubler un
-  bureau" et "histoire de détective", mais renvoie environ 173 produits pour n'importe quelle
-  phrase, même `zzqx`.
+  cette boutique. En anglais et en allemand, la dernière est un témoin que la recherche par mots
+  gère bien. En français, les deux ("aménager mon bureau", "organiser son planning") donnent 0 par
+  mots et des résultats justes en vectoriel ; le modèle est faible en français, et aucun
+  autre candidat essayé ne tenait. "Use on no result" est désactivé. Activé, il sauve "siège de bureau", "meubler un
+  bureau" et "histoire de détective", mais renvoie exactement 100 produits (la Valeur K) pour n'importe quelle
+  phrase, même `zzqx` (mesuré le 2026-12-09).
 
 ## Lacunes connues
 
@@ -110,9 +175,9 @@ Ids, facettes et nombres mesurés en direct sur `papershop_fr`.
 - En allemand la requête témoin vectorielle "Märchen" renvoie aussi 0 depuis la barre de recherche.
 - Les variantes restent légères : 51 produits en ont, mais rien ne se compare à la chaussure à 27
   variantes de Fiora Fashion.
-- Les 24 règles de montée en gamme associent des livres à d'autres livres sans rapport - *Les
-  Misérables* avec une édition de poche de *La Lettre volée* - et le storefront n'affiche pas la
-  montée en gamme.
+- Les recommandations viennent dans un ordre fixe (celui de l'index), pas selon la popularité, et
+  une règle ne peut pas se référer au produit affiché ("même couleur", "plus cher que celui-ci").
+  Un panier remplit son bandeau avec son premier produit avant de passer au suivant.
 - "Matières durables" est masqué sur la catégorie racine : seuls 160 produits sur 250 ont une
   valeur.
 - Dans l'admin, le premier enregistrement du tri par défaut ou de la règle virtuelle d'une
@@ -144,5 +209,5 @@ Ce catalogue a été généré, pas écrit à la main (skill `gally-sample-data`
 - Un chiffre est **attendu** (lu dans les fixtures de `src/DataFixtures/02_papershop/`) sauf si
   cette section le dit **mesuré** en direct, avec sa date.
 - Mesurez sur un chargement neuf, ou après la section Remise à zéro du guide de démo. Ce que la démo
-  crée en direct (thésaurus, boosts et réglages nommés dans ses étapes) n'est pas dans les données
-  commitées, et change les résultats de recherche.
+  active en direct (le thésaurus, le boost et les recommandations "Demo" désactivés, et les réglages
+  nommés dans ses étapes) change les résultats de recherche.

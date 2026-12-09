@@ -1,9 +1,19 @@
 include:
     - ../localized_catalogs.yaml
 
-# One recommender per source SKU per relation type: the Recommender module resolves a
-# sourceRule against the seed product and offers whatever the targetRule matches. It
-# reads no tracking data, so the affinity has to be stated here.
+# A few rules, not lists of products, so a rule added live in the back office makes a visible
+# difference. Each recommender names categories and attributes, so it covers every product
+# in them, including products added later. The Recommender resolves sourceRule against the
+# product shown and offers what targetRule matches, minus that product. Lower priority runs first,
+# and the results stack up to the count the shop asks for. Targets keep in-stock products only.
+# The cross-sell fallback is not a catch-all: the cart works through its products one at a time, so a rule that
+# matches everything would fill the strip from the first product and hide the others.
+# The demo guide's rules ship disabled: related for Littérature classique (step 2.11, the related
+# fallback shows until it is on) and cross-sell from Stylos plume (step 2.12). Priority 0, the
+# default of a rule created in the back office, so they run before every rule below.
+# The two upsell rules cover the two product pages the demo opens: Orgueil et Préjugés
+# (Littérature classique) and Stylo plume Encrier (Stylos plume). Each offers the pricier, in-stock
+# part of the same shelf; the threshold sits just above the shelf's median price.
 
 Gally\Recommender\Entity\Recommender\Type:
     recommender_type_cross_sell:
@@ -17,663 +27,188 @@ Gally\Recommender\Entity\Recommender\Type:
         code: 'related_product'
 
 Gally\Recommender\Entity\Recommender:
-    papershop_reco_crosssell_llv_liv_cla_001:
-        isActive: true
-        name: 'Cross-sell - LLV-LIV-CLA-001'
+    # Shipped disabled for demo step 2.11: the presenter turns it on.
+    llv_reco_demo_related:
+        isActive: false
+        name: 'Demo llv 2.11 - related, Littérature classique to Littérature classique'
+        fromDate: null
+        toDate: null
+        priority: 0
+        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
+        recommenderTypes: ['@recommender_type_related']
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_22"}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_22"}]}'')>'
+    # Shipped disabled for demo step 2.12: the presenter turns it on.
+    llv_reco_demo_crosssell:
+        isActive: false
+        name: 'Demo llv 2.12 - cross-sell, Stylos plume to Encres & recharges'
         fromDate: null
         toDate: null
         priority: 0
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-001"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-CRO-007","LLV-MOB-FAU-004","LLV-PAP-TRI-001","LLV-PAP-MAC-006"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_cla_002:
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_10"}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_13"}]}'')>'
+    papershop_reco_related_cat_llv_25:
         isActive: true
-        name: 'Cross-sell - LLV-LIV-CLA-002'
+        name: 'Related - same family - Suspense & imaginaire'
         fromDate: null
         toDate: null
-        priority: 0
+        priority: 10
+        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
+        recommenderTypes: ['@recommender_type_related']
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_25"}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_25"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    papershop_reco_related_cat_llv_44:
+        isActive: true
+        name: 'Related - same family - Fauteuils de lecture'
+        fromDate: null
+        toDate: null
+        priority: 10
+        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
+        recommenderTypes: ['@recommender_type_related']
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_44"}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_44"},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    papershop_reco_crosssell_cat_llv_20:
+        isActive: true
+        name: 'Cross-sell - Livres -> Liseuses, Serre-livres & porte-revues'
+        fromDate: null
+        toDate: null
+        priority: 10
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-002"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-CRO-004","LLV-PAP-PLU-003","LLV-MOB-CHB-006","LLV-PAP-CLA-002"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_cla_003:
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_20"}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_51"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_53"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    papershop_reco_crosssell_cat_llv_39:
         isActive: true
-        name: 'Cross-sell - LLV-LIV-CLA-003'
+        name: 'Cross-sell - Bureaux & tables -> Chaises de bureau, Lampes de bureau'
         fromDate: null
         toDate: null
-        priority: 0
+        priority: 10
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-003"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-MAC-006","LLV-PAP-PLU-002","LLV-MOB-FAU-005","LLV-MOB-SER-003"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_cla_004:
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_39"}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_43"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_50"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    papershop_reco_crosssell_cat_llv_3:
         isActive: true
-        name: 'Cross-sell - LLV-LIV-CLA-004'
+        name: 'Cross-sell - Cahiers & carnets -> Stylos bille & rollers, Crayons'
         fromDate: null
         toDate: null
-        priority: 0
+        priority: 10
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-004"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-CAL-003","LLV-PAP-CAH-005","LLV-PAP-BIL-007","LLV-MOB-BUR-006"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_cla_005:
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_3"}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_11"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_12"}]},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    papershop_reco_upsell_cat_llv_22:
         isActive: true
-        name: 'Cross-sell - LLV-LIV-CLA-005'
+        name: 'Upsell - Littérature classique - 10 EUR and up'
         fromDate: null
         toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-005"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-CAI-007","LLV-MOB-CHB-002","LLV-PAP-PLU-007","LLV-PAP-ENC-002"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_cla_006:
-        isActive: true
-        name: 'Cross-sell - LLV-LIV-CLA-006'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-006"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-DES-002","LLV-PAP-ENC-002","LLV-PAP-BIL-006","LLV-PAP-PLU-008"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_cla_007:
-        isActive: true
-        name: 'Cross-sell - LLV-LIV-CLA-007'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-007"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-BIB-005","LLV-MOB-SER-002","LLV-PAP-AGE-008","LLV-MOB-ETA-006"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_cla_008:
-        isActive: true
-        name: 'Cross-sell - LLV-LIV-CLA-008'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-008"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-CAI-001","LLV-PAP-BIL-007","LLV-PAP-CAH-007","LLV-MOB-FAU-001"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_cla_009:
-        isActive: true
-        name: 'Cross-sell - LLV-LIV-CLA-009'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-009"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-LAM-006","LLV-MOB-ASD-003","LLV-MOB-LIS-005","LLV-PAP-CAH-006"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_cla_010:
-        isActive: true
-        name: 'Cross-sell - LLV-LIV-CLA-010'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-010"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-BIL-003","LLV-PAP-ENC-006","LLV-PAP-CLA-005","LLV-PAP-BIL-008"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_cla_011:
-        isActive: true
-        name: 'Cross-sell - LLV-LIV-CLA-011'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-011"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-BIL-001","LLV-PAP-CLA-001","LLV-PAP-CLA-005","LLV-PAP-CAH-003"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_cla_012:
-        isActive: true
-        name: 'Cross-sell - LLV-LIV-CLA-012'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-012"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-MAC-002","LLV-MOB-LAM-004","LLV-MOB-BUR-004","LLV-PAP-CLA-006"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_nou_001:
-        isActive: true
-        name: 'Cross-sell - LLV-LIV-NOU-001'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-NOU-001"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-PLU-007","LLV-PAP-CRA-004","LLV-MOB-ASD-002","LLV-MOB-BIB-007"]}]}'')>'
-    papershop_reco_crosssell_llv_liv_nou_002:
-        isActive: true
-        name: 'Cross-sell - LLV-LIV-NOU-002'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-NOU-002"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-DES-007","LLV-MOB-LIS-001","LLV-MOB-FAU-006","LLV-MOB-CAI-001"]}]}'')>'
-    papershop_reco_upsell_llv_liv_cla_001:
-        isActive: true
-        name: 'Upsell - LLV-LIV-CLA-001'
-        fromDate: null
-        toDate: null
-        priority: 0
+        priority: 10
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-001"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-CLA-012","LLV-LIV-CLA-005","LLV-LIV-SFF-008","LLV-LIV-POE-001"]}]}'')>'
-    papershop_reco_upsell_llv_liv_cla_002:
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_22"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":10}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_22"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":10},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    papershop_reco_upsell_cat_llv_10:
         isActive: true
-        name: 'Upsell - LLV-LIV-CLA-002'
+        name: 'Upsell - Stylos plume - 44 EUR and up'
         fromDate: null
         toDate: null
-        priority: 0
+        priority: 10
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-002"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-SCI-005","LLV-LIV-POL-007","LLV-LIV-PHI-004","LLV-LIV-SFF-007"]}]}'')>'
-    papershop_reco_upsell_llv_liv_cla_003:
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_10"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":44}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_10"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":44},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+
+    # Fallbacks, priority 100: they run after the rules above and fill the slots those leave, on
+    # every product page. Deliberately broad until the Recommender can match on "same attribute
+    # as the product shown" or on behaviour.
+    papershop_reco_related_fallback_new:
         isActive: true
-        name: 'Upsell - LLV-LIV-CLA-003'
+        name: 'Related - new arrivals - every product (fallback)'
         fromDate: null
         toDate: null
-        priority: 0
+        priority: 100
+        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
+        recommenderTypes: ['@recommender_type_related']
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"new","operator":"eq","attribute_type":"boolean","value":true},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    # Upsell fallbacks, one pair per universe, so a book page offers books, not a desk. A rule cannot
+    # say "pricier than the product shown", only a fixed price, so each universe has two tiers: the
+    # cheaper products get the upper part of the universe, the middle ones its top. The top products
+    # of each universe get no upsell. Thresholds from the price spread: Papeterie median 10.7 EUR,
+    # Livres 11.2 EUR, Mobilier 274 EUR.
+    papershop_reco_upsell_fallback_stationery:
+        isActive: true
+        name: 'Upsell - Papeterie - 15 EUR and up (fallback)'
+        fromDate: null
+        toDate: null
+        priority: 100
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-003"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-ADO-008","LLV-LIV-POE-002","LLV-LIV-HIS-007","LLV-LIV-SFF-007"]}]}'')>'
-    papershop_reco_upsell_llv_liv_cla_004:
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_2"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":15}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_2"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    papershop_reco_upsell_fallback_stationery_top:
         isActive: true
-        name: 'Upsell - LLV-LIV-CLA-004'
+        name: 'Upsell - Papeterie - 40 EUR and up (fallback)'
         fromDate: null
         toDate: null
-        priority: 0
+        priority: 100
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-004"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-POL-005","LLV-LIV-ADO-001","LLV-LIV-POL-007","LLV-LIV-SFF-003"]}]}'')>'
-    papershop_reco_upsell_llv_liv_cla_005:
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_2"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":40}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_2"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":40},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    papershop_reco_upsell_fallback_books:
         isActive: true
-        name: 'Upsell - LLV-LIV-CLA-005'
+        name: 'Upsell - Livres - 15 EUR and up (fallback)'
         fromDate: null
         toDate: null
-        priority: 0
+        priority: 100
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-005"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-SFF-004","LLV-LIV-POL-001","LLV-LIV-SCI-005","LLV-LIV-NOU-007"]}]}'')>'
-    papershop_reco_upsell_llv_liv_cla_006:
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_20"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":15}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_20"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    papershop_reco_upsell_fallback_books_top:
         isActive: true
-        name: 'Upsell - LLV-LIV-CLA-006'
+        name: 'Upsell - Livres - 30 EUR and up (fallback)'
         fromDate: null
         toDate: null
-        priority: 0
+        priority: 100
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-006"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-CLA-011","LLV-LIV-PHI-002","LLV-LIV-SFF-004","LLV-LIV-SCI-002"]}]}'')>'
-    papershop_reco_upsell_llv_liv_cla_007:
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_20"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":15},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":30}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_20"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":30},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    papershop_reco_upsell_fallback_furniture:
         isActive: true
-        name: 'Upsell - LLV-LIV-CLA-007'
+        name: 'Upsell - Mobilier - 500 EUR and up (fallback)'
         fromDate: null
         toDate: null
-        priority: 0
+        priority: 100
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-007"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-ALB-004","LLV-LIV-POE-002","LLV-LIV-ADO-007","LLV-LIV-SCI-007"]}]}'')>'
-    papershop_reco_upsell_llv_liv_cla_008:
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_38"},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":500}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_38"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":500},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    papershop_reco_upsell_fallback_furniture_top:
         isActive: true
-        name: 'Upsell - LLV-LIV-CLA-008'
+        name: 'Upsell - Mobilier - 1000 EUR and up (fallback)'
         fromDate: null
         toDate: null
-        priority: 0
+        priority: 100
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-LIV-CLA-008"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-SCI-004","LLV-LIV-PHI-004","LLV-LIV-PHI-006","LLV-LIV-ADO-001"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_bur_001:
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_38"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":500},{"type":"attribute","field":"price","operator":"lt","attribute_type":"price","value":1000}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_38"},{"type":"attribute","field":"price","operator":"gte","attribute_type":"price","value":1000},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'
+    # Cart fallback: eco-friendly products, for products that no specific cross-sell rule covers.
+    # Livres, Bureaux & tables and Cahiers & carnets are left out of its source on purpose: the cart
+    # fills its strip from its first product, so a fallback on those would push their specific
+    # cross-sells out of the strip.
+    papershop_reco_crosssell_fallback_eco:
         isActive: true
-        name: 'Cross-sell - LLV-MOB-BUR-001'
+        name: 'Cross-sell - eco-friendly products - products without a cross-sell rule (fallback)'
         fromDate: null
         toDate: null
-        priority: 0
+        priority: 100
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
         recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-001"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-SCI-002","LLV-PAP-PLU-004","LLV-PAP-BIL-007","LLV-PAP-CLA-008"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_bur_002:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-BUR-002'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-002"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-HIS-005","LLV-LIV-SCI-002","LLV-PAP-MAC-004","LLV-PAP-PLU-001"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_bur_003:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-BUR-003'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-003"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-SFF-004","LLV-PAP-ENC-005","LLV-PAP-MAC-001","LLV-PAP-DES-004"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_bur_004:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-BUR-004'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-004"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-POL-005","LLV-PAP-AGE-008","LLV-LIV-CLA-006","LLV-LIV-HIS-007"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_bur_005:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-BUR-005'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-005"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-CAH-005","LLV-PAP-BIL-003","LLV-LIV-CLA-009","LLV-PAP-BIL-007"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_bur_006:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-BUR-006'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-006"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-TRI-002","LLV-LIV-CLA-012","LLV-LIV-CLA-009","LLV-LIV-ADO-003"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_bur_007:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-BUR-007'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-007"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-MAC-004","LLV-LIV-ALB-002","LLV-LIV-NOU-006","LLV-LIV-HIS-007"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_bur_008:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-BUR-008'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-008"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-SCI-002","LLV-LIV-NOU-002","LLV-LIV-SCI-006","LLV-PAP-BIL-003"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_asd_001:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-ASD-001'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-ASD-001"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-CRA-005","LLV-LIV-ADO-008","LLV-LIV-ART-006","LLV-PAP-CRA-007"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_asd_002:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-ASD-002'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-ASD-002"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-CRA-001","LLV-LIV-ART-005","LLV-LIV-ALB-002","LLV-LIV-ART-001"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_asd_003:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-ASD-003'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-ASD-003"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-DES-005","LLV-PAP-MAC-007","LLV-LIV-ALB-004","LLV-PAP-CAL-003"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_asd_004:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-ASD-004'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-ASD-004"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-ENC-004","LLV-LIV-HIS-007","LLV-PAP-CAH-004","LLV-LIV-POE-004"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_asd_005:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-ASD-005'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-ASD-005"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-CLA-002","LLV-PAP-PLU-003","LLV-PAP-TRI-007","LLV-PAP-PLU-005"]}]}'')>'
-    papershop_reco_crosssell_llv_mob_asd_006:
-        isActive: true
-        name: 'Cross-sell - LLV-MOB-ASD-006'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-ASD-006"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-CLA-003","LLV-PAP-MAC-007","LLV-LIV-CLA-003","LLV-PAP-CRA-006"]}]}'')>'
-    papershop_reco_upsell_llv_mob_bur_001:
-        isActive: true
-        name: 'Upsell - LLV-MOB-BUR-001'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-001"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-CHB-002","LLV-MOB-LIS-001","LLV-MOB-SER-001","LLV-MOB-CAI-003"]}]}'')>'
-    papershop_reco_upsell_llv_mob_bur_002:
-        isActive: true
-        name: 'Upsell - LLV-MOB-BUR-002'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-002"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-LAM-007","LLV-MOB-FAU-004","LLV-MOB-LAM-004","LLV-MOB-LAM-003"]}]}'')>'
-    papershop_reco_upsell_llv_mob_bur_003:
-        isActive: true
-        name: 'Upsell - LLV-MOB-BUR-003'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-003"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-LIS-005","LLV-MOB-ASD-005","LLV-MOB-CHB-003","LLV-MOB-SER-005"]}]}'')>'
-    papershop_reco_upsell_llv_mob_bur_004:
-        isActive: true
-        name: 'Upsell - LLV-MOB-BUR-004'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-004"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-FAU-006","LLV-MOB-BIB-004","LLV-MOB-ASD-003","LLV-MOB-LIS-002"]}]}'')>'
-    papershop_reco_upsell_llv_mob_bur_005:
-        isActive: true
-        name: 'Upsell - LLV-MOB-BUR-005'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-005"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-LIS-006","LLV-MOB-ETA-007","LLV-MOB-BUR-003","LLV-MOB-SER-004"]}]}'')>'
-    papershop_reco_upsell_llv_mob_bur_006:
-        isActive: true
-        name: 'Upsell - LLV-MOB-BUR-006'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-006"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-FAU-003","LLV-MOB-FAU-002","LLV-MOB-CAI-001","LLV-MOB-BIB-002"]}]}'')>'
-    papershop_reco_upsell_llv_mob_bur_007:
-        isActive: true
-        name: 'Upsell - LLV-MOB-BUR-007'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-007"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-ETA-002","LLV-MOB-BIB-005","LLV-MOB-BIB-006","LLV-MOB-CAI-004"]}]}'')>'
-    papershop_reco_upsell_llv_mob_bur_008:
-        isActive: true
-        name: 'Upsell - LLV-MOB-BUR-008'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-MOB-BUR-008"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-ASD-005","LLV-MOB-SER-003","LLV-MOB-LAM-003","LLV-MOB-CHB-001"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cah_001:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CAH-001'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-001"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-LAM-006","LLV-LIV-PHI-001","LLV-MOB-BUR-006","LLV-MOB-ASD-001"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cah_002:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CAH-002'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-002"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-CHB-008","LLV-MOB-ASD-006","LLV-LIV-NOU-001","LLV-LIV-SFF-002"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cah_003:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CAH-003'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-003"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-ETA-006","LLV-MOB-SER-005","LLV-LIV-ART-006","LLV-LIV-PHI-002"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cah_004:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CAH-004'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-004"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-CLA-002","LLV-MOB-BUR-001","LLV-LIV-PHI-002","LLV-MOB-ETA-002"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cah_005:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CAH-005'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-005"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-ETA-006","LLV-LIV-POL-003","LLV-MOB-FAU-005","LLV-LIV-POL-006"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cah_006:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CAH-006'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-006"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-BIB-008","LLV-LIV-VOY-002","LLV-LIV-NOU-002","LLV-LIV-NOU-006"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cah_007:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CAH-007'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-007"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-ADO-005","LLV-LIV-ALB-007","LLV-LIV-POE-002","LLV-LIV-PHI-006"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cah_008:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CAH-008'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-008"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-LAM-001","LLV-LIV-HIS-007","LLV-MOB-CHB-006","LLV-MOB-CAI-007"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cro_001:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CRO-001'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CRO-001"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-ETA-001","LLV-MOB-CAI-002","LLV-LIV-ADO-006","LLV-LIV-HIS-004"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cro_002:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CRO-002'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CRO-002"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-ETA-002","LLV-LIV-ALB-001","LLV-MOB-LIS-002","LLV-LIV-HIS-004"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cro_003:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CRO-003'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CRO-003"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-ADO-007","LLV-MOB-FAU-007","LLV-MOB-BIB-003","LLV-LIV-CLA-007"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cro_004:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CRO-004'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CRO-004"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-POE-002","LLV-MOB-LAM-006","LLV-LIV-ART-005","LLV-LIV-POE-003"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cro_005:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CRO-005'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CRO-005"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-MOB-CAI-006","LLV-LIV-HIS-007","LLV-LIV-ART-002","LLV-LIV-ADO-003"]}]}'')>'
-    papershop_reco_crosssell_llv_pap_cro_006:
-        isActive: true
-        name: 'Cross-sell - LLV-PAP-CRO-006'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_cross_sell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CRO-006"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-LIV-CLA-002","LLV-MOB-LAM-005","LLV-MOB-LIS-004","LLV-MOB-LAM-004"]}]}'')>'
-    papershop_reco_upsell_llv_pap_cah_001:
-        isActive: true
-        name: 'Upsell - LLV-PAP-CAH-001'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-001"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-AGE-004","LLV-PAP-PLU-007","LLV-PAP-CRA-005","LLV-PAP-BIL-004"]}]}'')>'
-    papershop_reco_upsell_llv_pap_cah_002:
-        isActive: true
-        name: 'Upsell - LLV-PAP-CAH-002'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-002"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-CAH-006","LLV-PAP-MAC-003","LLV-PAP-TRI-002","LLV-PAP-CLA-004"]}]}'')>'
-    papershop_reco_upsell_llv_pap_cah_003:
-        isActive: true
-        name: 'Upsell - LLV-PAP-CAH-003'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-003"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-MAC-007","LLV-PAP-CRO-006","LLV-PAP-CRO-001","LLV-PAP-AGE-004"]}]}'')>'
-    papershop_reco_upsell_llv_pap_cah_004:
-        isActive: true
-        name: 'Upsell - LLV-PAP-CAH-004'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-004"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-CAH-008","LLV-PAP-BIL-006","LLV-PAP-TRI-001","LLV-PAP-CAH-002"]}]}'')>'
-    papershop_reco_upsell_llv_pap_cah_005:
-        isActive: true
-        name: 'Upsell - LLV-PAP-CAH-005'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-005"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-AGE-006","LLV-PAP-TRI-001","LLV-PAP-CLA-006","LLV-PAP-CLA-005"]}]}'')>'
-    papershop_reco_upsell_llv_pap_cah_006:
-        isActive: true
-        name: 'Upsell - LLV-PAP-CAH-006'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-006"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-CLA-008","LLV-PAP-AGE-005","LLV-PAP-CAL-001","LLV-PAP-CRO-001"]}]}'')>'
-    papershop_reco_upsell_llv_pap_cah_007:
-        isActive: true
-        name: 'Upsell - LLV-PAP-CAH-007'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-007"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-ENC-004","LLV-PAP-CLA-007","LLV-PAP-CLA-006","LLV-PAP-CAL-003"]}]}'')>'
-    papershop_reco_upsell_llv_pap_cah_008:
-        isActive: true
-        name: 'Upsell - LLV-PAP-CAH-008'
-        fromDate: null
-        toDate: null
-        priority: 0
-        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-        recommenderTypes: ['@recommender_type_upsell']
-        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"eq","attribute_type":"reference","value":"LLV-PAP-CAH-008"}]}'')>'
-        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sku","operator":"in","attribute_type":"reference","value":["LLV-PAP-ENC-005","LLV-PAP-PLU-007","LLV-PAP-CLA-006","LLV-PAP-DES-001"]}]}'')>'
+        sourceRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"combination","operator":"all","value":"false","children":[{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_20"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_39"},{"type":"attribute","field":"category","operator":"eq","attribute_type":"category","value":"cat_llv_3"}]}]}'')>'
+        targetRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"llv_is_eco","operator":"eq","attribute_type":"boolean","value":true},{"type":"attribute","field":"stock","operator":"eq","attribute_type":"stock","value":true}]}'')>'

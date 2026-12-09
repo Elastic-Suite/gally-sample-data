@@ -31,11 +31,11 @@ Ids, facets and counts measured live on `papershop_fr`.
 | Category | Id | Products | What is special |
 |---|---|---|---|
 | Le livre & le lièvre (root) | `cat_llv_1` | 250 | facets: Catégorie, Prix, Disponibilité, Nouveauté, En promotion, Marque, Pays de fabrication; its first 3 products fill the homepage "Notre sélection" |
-| Papeterie | `cat_llv_2` | 90 | adds Matière, Couleur, Matières durables; no Réglure at this level |
+| Papeterie | `cat_llv_2` | 90 | adds Matière, Couleur, Matières durables, Exclusivité; no Réglure at this level |
 | Cahiers scolaires | `cat_llv_4` | 8 | adds Grammage, Réglure (6 values), Format, Reliure, Nombre de pages |
 | Livres | `cat_llv_20` | 90 | adds Format, Reliure, Auteur, Nombre de pages, Année de parution. Langue du texte stays hidden: every book is in English on purpose, so one cover image serves every shopfront, and the storefront hides a filter with a single value |
 | Littérature classique | `cat_llv_22` | 12 | Auteur: Charles Dickens 2, Jane Austen 2, Victor Hugo 2, and more |
-| Mobilier | `cat_llv_38` | 70 | adds Matière, Couleur, Matières durables, Largeur, Hauteur, Profondeur, Montage nécessaire; no Auteur |
+| Mobilier | `cat_llv_38` | 70 | adds Matière, Couleur, Matières durables, Exclusivité, Largeur, Hauteur, Profondeur, Montage nécessaire; no Auteur |
 | Bureaux | `cat_llv_40` | 8 | default sort is by position; prices 189 € to 829 € |
 | Accessoires d'atelier | `cat_llv_52` | 5 | book ends only, though 25 products carry the brand Lumen Atelier |
 | Sélection éco-responsable | `cat_llv_54` | 104 | rule-built: every product flagged sustainable; green "Éco" label, never on a book |
@@ -47,10 +47,10 @@ Ids, facets and counts measured live on `papershop_fr`.
 | `LLV-PAP-AGE-008` | Agenda Vannerie, Poche | sustainable and on promotion at once - both marks on one card, opposite corners |
 | `LLV-MOB-FAU-004` | Fauteuil de lecture Pigeonnier | 1290 €, top of the range, with width, height and depth |
 | `LLV-PAP-CRA-003` | Crayon graphite Vannerie | 1.20 €, bottom of the range; first on a price sort |
-| `LLV-LIV-CLA-001` | Orgueil et Préjugés - édition intégrale | a book: author, page count, year; no related rule, so the product page shows its 4 cross-sell products |
+| `LLV-LIV-CLA-001` | Orgueil et Préjugés - édition intégrale | a book: author, page count, year; no active related rule (the one of demo step 2.11 ships disabled), so the product page shows the related fallback: new arrivals |
 | `LLV-PAP-CAH-001` | Cahier piqué Volute | ten filters (the most, shared by every school notebook) and three colours |
 | `LLV-PAP-CRO-002` | Carnet de croquis Estampe | out of stock, so "add to cart" is disabled |
-| `LLV-PAP-PLU-001` | Stylo plume Encrier | no cross-sell rule, so the cart shows no recommendation strip |
+| `LLV-PAP-PLU-001` | Stylo plume Encrier | no active cross-sell rule of its own (the one of demo step 2.12 ships disabled), so a cart holding only it shows the eco-friendly fallback |
 
 ## Searches worth knowing
 
@@ -68,32 +68,93 @@ Ids, facets and counts measured live on `papershop_fr`.
 | `calepin` | `papershop_fr` | the 23 notebooks, school notebooks and pads, like `carnet` | synonym `calepin` = `carnet`, which also gets the `carnet` expansion |
 | `austen` | `papershop_fr` | found from the suggestions | author attribute in autocomplete |
 | "furnish a home office" | `papershop_en` | 0 from the search box; vector page: a desk, a desk chair, a desk lamp | intent across a range |
-| "siège de bureau" | `papershop_fr` | 0 from the search box; vector page: office chairs | search by meaning |
+| "aménager mon bureau" | `papershop_fr` | 0 from the search box; vector page: desks, then a desk lamp and an office chair | intent across a range |
+| "organiser son planning" | `papershop_fr` | 0 from the search box; vector page: 8 diaries in the first 9 | an intent, and the shop says "agenda" |
 | "Füllfederhalter" | `papershop_de` | 0 from the search box; vector page: every fountain pen | the shop says "Füllhalter" |
+
+## Recommendations in the shop
+
+Starting state, before demo steps 2.11-2.12, measured live on `papershop_fr` on 2026-12-08. The
+links open the French shop (`papershop_fr`); the same SKUs give the same products in `papershop_en`
+and `papershop_de`. In French the strips are titled "Sur la même étagère" (product page) and
+"À glisser dans votre sac" (cart); in English "On the same shelf" and "To slip into your bag".
+
+The product page shows two strips. The first asks for related products and falls back to
+cross-sell, up to 6. The second, "Nos plus belles pièces" ("Our finest pieces"), asks for upsell, up to 6. The
+cart asks for the cross-sell of its products, up to 8.
+
+Each recommender is a rule on categories and attributes, not a list of products. There are 15
+active ones: specific rules for a few categories, and fallbacks that run after them and fills the
+places they leave. Two more ship disabled, for demo steps 2.11 and 2.12.
+
+- Related: Suspense & imaginaire, and Fauteuils de lecture - same family. Fallback: new arrivals,
+  on every product.
+- Cross-sell: Livres to Liseuses and Serre-livres; Bureaux & tables to Chaises de bureau and
+  Lampes de bureau; Cahiers & carnets to Stylos bille & rollers and Crayons. Fallback:
+  eco-friendly products, for products outside those three categories.
+- Upsell: Littérature classique from 10 €, Stylos plume from 44 € - the pricier part of the same
+  shelf. Fallbacks per universe, so a book offers books and not a desk, each
+  in two price tiers:
+  - Papeterie: under 15 € to 15 € and up, 15 to 39 € to 40 € and up;
+  - Livres: under 15 € to 15 € and up, 15 to 29 € to 30 € and up;
+  - Mobilier: under 500 € to 500 € and up, 500 to 999 € to 1 000 € and up.
+
+Specific rules have priority 10 and run first, fallbacks have priority 100. A rule created in the
+back office gets priority 0 and runs before both. Every target keeps in-stock products only.
+
+| Where | Open or add | What shows | Why |
+|---|---|---|---|
+| Product page | [Orgueil et Préjugés](https://demo.gally.dev/example/papershop_fr/product/LLV-LIV-CLA-001) (`LLV-LIV-CLA-001`) | related, 6 new arrivals: Carnet de croquis Rémige, Calendrier Bruyère, Calendrier Clairière, Roller Colline, Crayon graphite Tourbière, Crayon graphite Genévrier. Upsell, 6: Les Misérables, De grandes espérances, Moby Dick, Faust, Notre-Dame de Paris, Contes de l'enfance et du foyer | classics have no active related rule (the one of demo step 2.11 ships disabled), so the related fallback shows; the classics upsell rule fills 5 places, the Livres fallback (15 € and up) the last one |
+| Product page | [Stylo plume Encrier](https://demo.gally.dev/example/papershop_fr/product/LLV-PAP-PLU-001) (`LLV-PAP-PLU-001`) | related: the same 6 new arrivals. Upsell, 3: Stylo plume Sillage, Vasque, Pigeonnier (the only fountain pens above it in stock) | the fountain pens upsell rule (Marelle, 48 €, is out of stock); the Papeterie fallback (40 € and up) finds the same three pens |
+| Product page | [Fauteuil de lecture Pigeonnier](https://demo.gally.dev/example/papershop_fr/product/LLV-MOB-FAU-004) (`LLV-MOB-FAU-004`) | related, 6: Fauteuil de lecture Clairière, Bastide, Tourbière, Genévrier, Lucarne, Balluchon. No upsell strip | the related rule of Fauteuils de lecture; at 1 290 € nothing in the shop costs more |
+| Cart | add [Bureau Bastide](https://demo.gally.dev/example/papershop_fr/product/LLV-MOB-BUR-001) (`LLV-MOB-BUR-001`) | 8 office chairs, from Vannerie to Grisaille | the cross-sell rule of Bureaux & tables; the chairs fill the 8 places before the lamps |
+| Cart | add only Stylo plume Encrier | 8 eco-friendly notebooks: Cahier piqué Volute, Marelle, Guéret, and others | no active cross-sell rule for Stylos plume (the one of demo step 2.12 ships disabled), so the eco fallback fills the strip |
+
+- The fallbacks come in index order and are the same on every page they cover: something to show,
+  not a recommendation. They will be replaced once the Recommender can match on "same attribute as
+  the product shown" or on shopper behaviour.
+- A cart fills its strip from its first product, in SKU order. The eco fallback leaves out the
+  three categories with a cross-sell rule so it does not push theirs out, but a cart whose first
+  product has no rule still shows only eco products: a Bibliothèque with a Bureau Bastide shows 8
+  eco notebooks, not the chairs.
+- After demo step 2.11, a classic's product page shows the related classics instead of the new
+  arrivals. After step 2.12, the pen's cart shows the seven inks, and one eco notebook in the
+  eighth place.
 
 ## Merchandising configured
 
 - **Boosts**
-  - "Éco-responsable en tête" - active, +100, all three shopfronts. Lifts sustainable products on
+  - "llv - eco products first, in Sélection éco-responsable and searches with papier or paper" - active, +100, all three shopfronts. Lifts sustainable products on
     searches containing `papier` or `paper`, and in `cat_llv_54`.
-  - "Reliure du Nord en tête" - inactive, +80, brand = Reliure du Nord, on any search. Switched on:
-    `cahier` puts the two Reliure du Nord notebooks first, `carnet` moves its sketchbook from 4th
-    to 1st. `papier` does not change, the eco boost already decides it.
+  - "Demo llv 2.4 - exclusives first, on every search" - inactive, +80, Exclusivité = true, on any search. Switched on:
+    `carnet` moves its two exclusive sketchbooks from 4th and 8th to the first two places, `stylo`
+    moves Stylo plume Marelle from 5th to 1st.
+  - "Demo llv 2.5 - promotions first, on every search" - inactive, +100, `papershop_fr` only, Promotion (`sale`) = true, on any search. Demo
+    step 2.5 turns it on.
 - **Thesaurus**
-  - synonyms, one thesaurus per shopfront: `calepin` = `carnet` (fr), `planner` = `diary` (en), `füller` = `füllhalter` (de)
+  - synonyms, one thesaurus per shopfront: `calepin` = `carnet` (fr), `planner` = `diary` (en), `füller` = `füllhalter` (de); `polar` = `policier` (fr), **disabled**: step 2.1 of the demo turns it on
   - expansion `carnet` -> `cahier`, `bloc` (`papershop_fr` only, one way)
+  - expansion `rentrée` -> `cahier`, `crayon`, `stylo`, `agenda` (`papershop_fr` only),
+    "Demo llv 2.2 (fr) - rentrée also finds cahier, crayon, stylo, agenda", **disabled**: step 2.2 of the demo turns it on
 - **Rule-built (virtual) category** - "Sélection éco-responsable" `cat_llv_54`, 104 of 250 products.
-- **Recommenders** - 42 cross-sell, 24 upsell, no related. The product page falls back to
-  cross-sell; the cart shows cross-sell; upsell is not shown.
+- **Recommenders** - 15 rules: 2 related, 3 cross-sell and 2 upsell on categories and price, plus
+  8 low-priority fallbacks (6 for upsell: two price tiers in each universe). Every product page
+  shows a related strip, and an upsell strip except for the priciest products of its universe
+  (40 € and up in Papeterie, 30 € and up in Livres, 1 000 € and up in Mobilier). Two more ship
+  disabled, priority 0, `papershop_fr` only, for demo steps 2.11 and 2.12: "Demo llv 2.11 - related, Littérature classique to Littérature classique" and
+  "Demo llv 2.12 - cross-sell, Stylos plume to Encres & recharges".
 - **Autocomplete attributes** - `llv_brand`, `llv_material`, `llv_color`, `llv_ruling`,
   `llv_binding`, `llv_author`. "Pays de fabrication" is not flagged.
-- **Popular searches** - the fixtures hold 76 `papershop_fr` search events on 43 terms, none
-  misspelt, none with zero results. Examples: `rom` -> roman policier, romans ados; `sey` -> seyès;
+- **Popular searches** - the fixtures hold 91 `papershop_fr` search events on 48 terms, none
+  misspelt. 15 found nothing, `polar` first (7 sessions), then `cartable`, `calculatrice`,
+  `puzzle`, `carte cadeau`. Examples: `rom` -> roman policier, romans ados; `sey` -> seyès;
   `hug` -> hugo.
-- **Vector search** - the vector search page offers suggested queries measured on this shop; the
-  last one is a control that keyword search handles in French and English. "Use on no result" is
+- **Vector search** - the vector search page offers suggested queries measured on this shop; in
+  English and German the last one is a control that keyword search handles. In French both
+  ("aménager mon bureau", "organiser son planning") return 0 by keyword and the right products
+  by vector; the model is weak in French and no other candidate tried held up. "Use on no result" is
   off. Switched on, it rescues "siège de bureau", "meubler un bureau" and "histoire de détective",
-  but returns about 173 products for any phrase, even `zzqx`.
+  but returns exactly 100 products (the K value) for any phrase, even `zzqx` (measured 2026-12-09).
 
 ## Known gaps
 
@@ -105,8 +166,9 @@ Ids, facets and counts measured live on `papershop_fr`.
 - In German the vector control query "Märchen" also returns 0 from the search box.
 - Variants are shallow: 51 products have them, but nothing compares with the 27-variant shoe of
   Fiora Fashion.
-- The 24 upsell rules pair books with unrelated books - *Les Misérables* with a pocket edition of
-  *La Lettre volée* - and the storefront does not show upsell.
+- Recommendations come in a fixed order (the index order), not by popularity, and a rule cannot
+  refer to the product shown ("same colour", "more expensive than this one"). A cart fills its
+  strip from its first product before the next one.
 - "Matières durables" is hidden on the root category: only 160 of 250 products carry a value.
 - In the admin, the first save of a category's default sorting or virtual rule returned HTTP 500
   twice; the same save again worked.
@@ -134,6 +196,6 @@ This catalog was generated, not written by hand (the `gally-sample-data` skill,
   Boosts, thesauri, recommenders and vector search need the premium bundles.
 - A figure is **expected** (read from the fixtures in `src/DataFixtures/02_papershop/`) unless this
   section says it was **measured** live, with its date.
-- Measure on a fresh load, or after the demo guide's Reset section. What the demo creates live
-  (thesauri, boosts and settings named in its steps) is not in the committed data, and it changes
-  search results.
+- Measure on a fresh load, or after the demo guide's Reset section. What the demo turns on live
+  (the disabled "Demo" thesaurus, boost and recommenders, and the settings named in its steps)
+  changes search results.
