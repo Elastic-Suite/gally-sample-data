@@ -4093,33 +4093,6 @@
         }
       },
       {
-        "@timestamp": "@now:-83d",
-        "id": "tracking_event_327e780d528330f2",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_fr",
-        "entity_code": "TBX-SEC-AU-004",
-        "child_sku": "TBX-SEC-AU-004",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_70"
-        },
-        "session_uid": "21791e33-92ec-1c2a-e91d-98f844a9e5b4",
-        "session_vid": "648f3a7b-28fb-b5b1-2444-ca1e2dc25f3a",
-        "group_id": "0",
-        "order": {
-          "order_id": "1009",
-          "total": 49.8,
-          "price": 24.9,
-          "qty": 2,
-          "row_total": 49.8
-        }
-      },
-      {
         "@timestamp": "@now:-85d",
         "id": "tracking_event_4b751c3d76abc0c4",
         "event_type": "search",
@@ -4314,6 +4287,60 @@
         "session_uid": "211e7cd9-58fb-6ee4-bd87-3d054fd55a47",
         "session_vid": "6b565e8b-f7c8-d025-6916-a2a5776d2da2",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-17d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_fr",
+        "entity_code": "TBX-PEI-RO-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "perceuse visseuse ForceMax"
+        },
+        "session_uid": "211e7cd9-58fb-6ee4-bd87-3d054fd55a47",
+        "session_vid": "6b565e8b-f7c8-d025-6916-a2a5776d2da2",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_36293a74a4ce397f",
+        "child_sku": "TBX-PEI-RO-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 5.9,
+          "row_total": 5.9
+        }
+      },
+      {
+        "@timestamp": "@now:-17d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_fr",
+        "entity_code": "TBX-PEI-RO-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "perceuse visseuse ForceMax"
+        },
+        "session_uid": "211e7cd9-58fb-6ee4-bd87-3d054fd55a47",
+        "session_vid": "6b565e8b-f7c8-d025-6916-a2a5776d2da2",
+        "group_id": "0",
+        "child_sku": "TBX-PEI-RO-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_ba64d2fd639b99ee",
+        "order": {
+          "order_id": "1076",
+          "total": 5.9,
+          "price": 5.9,
+          "qty": 1,
+          "row_total": 5.9
+        }
       },
       {
         "@timestamp": "@now:-11d",
@@ -4535,6 +4562,60 @@
         "session_uid": "1e3f74f7-3847-98a9-cdc7-7a3b1bdc10b1",
         "session_vid": "4a78216b-ae61-099b-0a65-d158755d80f9",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-53d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_fr",
+        "entity_code": "TBX-BAT-36-003",
+        "context": {
+          "context_type": "search",
+          "context_code": "batterie lithium"
+        },
+        "session_uid": "1e3f74f7-3847-98a9-cdc7-7a3b1bdc10b1",
+        "session_vid": "4a78216b-ae61-099b-0a65-d158755d80f9",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_eb73fe089888caf0",
+        "child_sku": "TBX-BAT-36-003",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 129.9,
+          "row_total": 129.9
+        }
+      },
+      {
+        "@timestamp": "@now:-53d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_fr",
+        "entity_code": "TBX-BAT-36-003",
+        "context": {
+          "context_type": "search",
+          "context_code": "batterie lithium"
+        },
+        "session_uid": "1e3f74f7-3847-98a9-cdc7-7a3b1bdc10b1",
+        "session_vid": "4a78216b-ae61-099b-0a65-d158755d80f9",
+        "group_id": "0",
+        "child_sku": "TBX-BAT-36-003",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_adaa327499fd8b03",
+        "order": {
+          "order_id": "1075",
+          "total": 129.9,
+          "price": 129.9,
+          "qty": 1,
+          "row_total": 129.9
+        }
       },
       {
         "@timestamp": "@now:-2d",
@@ -4779,33 +4860,6 @@
         }
       },
       {
-        "@timestamp": "@now:-24d",
-        "id": "tracking_event_6dd447c8408b9e9e",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_fr",
-        "entity_code": "TBX-QUI-AB-006",
-        "child_sku": "TBX-QUI-AB-006",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_59"
-        },
-        "session_uid": "7d9beee5-9606-5d11-4194-cc7a0b9046e9",
-        "session_vid": "031fa1a7-7c72-20f3-177a-e3457c3e95ff",
-        "group_id": "0",
-        "order": {
-          "order_id": "1010",
-          "total": 17.7,
-          "price": 5.9,
-          "qty": 3,
-          "row_total": 17.7
-        }
-      },
-      {
         "@timestamp": "@now:-3d",
         "id": "tracking_event_477f5aa2294a9a57",
         "event_type": "view",
@@ -4886,33 +4940,6 @@
         },
         "order": {
           "price": 249.9,
-          "row_total": 249.9
-        }
-      },
-      {
-        "@timestamp": "@now:-3d",
-        "id": "tracking_event_653aa20d1e100cb0",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_fr",
-        "entity_code": "TBX-ELP-VC-005",
-        "child_sku": "TBX-ELP-VC-005",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_12"
-        },
-        "session_uid": "43a62eed-37d0-7528-7a25-64986fd80065",
-        "session_vid": "5af67a4e-e2b1-7afa-5762-4b3f67a77f04",
-        "group_id": "0",
-        "order": {
-          "order_id": "1011",
-          "total": 249.9,
-          "price": 249.9,
-          "qty": 1,
           "row_total": 249.9
         }
       },
@@ -5212,6 +5239,60 @@
         "session_uid": "04e81971-68d2-7a3f-4185-c0e928cb29a4",
         "session_vid": "7b2c8b86-eba8-3a1f-3d21-1cb47602b12f",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-20d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_fr",
+        "entity_code": "TBX-PEI-PM-010",
+        "context": {
+          "context_type": "search",
+          "context_code": "scie circulaire sans fil"
+        },
+        "session_uid": "04e81971-68d2-7a3f-4185-c0e928cb29a4",
+        "session_vid": "7b2c8b86-eba8-3a1f-3d21-1cb47602b12f",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_971ad5943d380f0f",
+        "child_sku": "TBX-PEI-PM-010",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 69.9,
+          "row_total": 69.9
+        }
+      },
+      {
+        "@timestamp": "@now:-20d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_fr",
+        "entity_code": "TBX-PEI-PM-010",
+        "context": {
+          "context_type": "search",
+          "context_code": "scie circulaire sans fil"
+        },
+        "session_uid": "04e81971-68d2-7a3f-4185-c0e928cb29a4",
+        "session_vid": "7b2c8b86-eba8-3a1f-3d21-1cb47602b12f",
+        "group_id": "0",
+        "child_sku": "TBX-PEI-PM-010",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_6910efe3defb3624",
+        "order": {
+          "order_id": "1071",
+          "total": 69.9,
+          "price": 69.9,
+          "qty": 1,
+          "row_total": 69.9
+        }
       },
       {
         "@timestamp": "@now:-27d",
@@ -5810,33 +5891,6 @@
         }
       },
       {
-        "@timestamp": "@now:-79d",
-        "id": "tracking_event_5f47bd5d356d2c4b",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_fr",
-        "entity_code": "TBX-MAT-TM-005",
-        "child_sku": "TBX-MAT-TM-005",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_80"
-        },
-        "session_uid": "255af66d-1f66-bf8d-0271-9f4a4b4953b0",
-        "session_vid": "7732cbb4-ce56-3b54-7153-bdd832509ff8",
-        "group_id": "0",
-        "order": {
-          "order_id": "1014",
-          "total": 59.7,
-          "price": 19.9,
-          "qty": 3,
-          "row_total": 59.7
-        }
-      },
-      {
         "@timestamp": "@now:-4d",
         "id": "tracking_event_5a6fcacd45f91196",
         "event_type": "search",
@@ -6156,6 +6210,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-27d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_fr",
+        "entity_code": "TBX-JAR-OE-002",
+        "context": {
+          "context_type": "search",
+          "context_code": "ponceuse vibrante"
+        },
+        "session_uid": "14707748-3a84-4317-597a-8b597a113d7f",
+        "session_vid": "1e46abe1-61fc-bb54-ede1-1eef0e4aa420",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_2e01c5d2773c7f1f",
+        "child_sku": "TBX-JAR-OE-002",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 199.9,
+          "row_total": 199.9
+        }
+      },
+      {
+        "@timestamp": "@now:-27d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_fr",
+        "entity_code": "TBX-JAR-OE-002",
+        "context": {
+          "context_type": "search",
+          "context_code": "ponceuse vibrante"
+        },
+        "session_uid": "14707748-3a84-4317-597a-8b597a113d7f",
+        "session_vid": "1e46abe1-61fc-bb54-ede1-1eef0e4aa420",
+        "group_id": "0",
+        "child_sku": "TBX-JAR-OE-002",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_7c3ce04ad7ee0dad",
+        "order": {
+          "order_id": "1074",
+          "total": 199.9,
+          "price": 199.9,
+          "qty": 1,
+          "row_total": 199.9
+        }
+      },
+      {
         "@timestamp": "@now:-3d",
         "id": "tracking_event_18cf518d2d2f96b2",
         "event_type": "search",
@@ -6410,33 +6518,6 @@
         },
         "order": {
           "price": 8.9,
-          "row_total": 17.8
-        }
-      },
-      {
-        "@timestamp": "@now:-44d",
-        "id": "tracking_event_04c9c3f22a4c6889",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_fr",
-        "entity_code": "TBX-OAM-LI-003",
-        "child_sku": "TBX-OAM-LI-003",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_9"
-        },
-        "session_uid": "63e1ff7e-3e59-581a-1d8b-0ac229218612",
-        "session_vid": "4d9b7d07-0f5a-fc4a-b2ab-39bc07170daf",
-        "group_id": "0",
-        "order": {
-          "order_id": "1017",
-          "total": 17.8,
-          "price": 8.9,
-          "qty": 2,
           "row_total": 17.8
         }
       },
@@ -7420,6 +7501,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-8d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_fr",
+        "entity_code": "TBX-MAT-AC-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "scie circulaire sans fil"
+        },
+        "session_uid": "0ab52b16-635d-507c-71e0-473e574fcb56",
+        "session_vid": "1bbc397a-9153-0838-0e6e-16e9658f591e",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_a4f87a8a1bfe0d7b",
+        "child_sku": "TBX-MAT-AC-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 34.9,
+          "row_total": 34.9
+        }
+      },
+      {
+        "@timestamp": "@now:-8d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_fr",
+        "entity_code": "TBX-MAT-AC-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "scie circulaire sans fil"
+        },
+        "session_uid": "0ab52b16-635d-507c-71e0-473e574fcb56",
+        "session_vid": "1bbc397a-9153-0838-0e6e-16e9658f591e",
+        "group_id": "0",
+        "child_sku": "TBX-MAT-AC-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_c1987bb7100d7808",
+        "order": {
+          "order_id": "1073",
+          "total": 34.9,
+          "price": 34.9,
+          "qty": 1,
+          "row_total": 34.9
+        }
+      },
+      {
         "@timestamp": "@now:-62d",
         "id": "tracking_event_77a2967908d17d2f",
         "event_type": "view",
@@ -7505,33 +7640,6 @@
         },
         "order": {
           "price": 8.9,
-          "row_total": 17.8
-        }
-      },
-      {
-        "@timestamp": "@now:-62d",
-        "id": "tracking_event_6460e2f77ff9e3e8",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_fr",
-        "entity_code": "TBX-PLB-PV-005",
-        "child_sku": "TBX-PLB-PV-005",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_42"
-        },
-        "session_uid": "33e02420-8dd2-c7ba-e574-c8342e2b99b6",
-        "session_vid": "09f1dd0e-80e6-ecc0-af4d-d95b28d88649",
-        "group_id": "0",
-        "order": {
-          "order_id": "1019",
-          "total": 17.8,
-          "price": 8.9,
-          "qty": 2,
           "row_total": 17.8
         }
       },
@@ -8736,6 +8844,60 @@
         "session_uid": "05f795ee-a72b-b91a-9375-3d9760a71f29",
         "session_vid": "1a20939e-a157-119e-fddb-5eb9060f6a8e",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-9d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_fr",
+        "entity_code": "TBX-PLB-OU-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "perceuse filaire"
+        },
+        "session_uid": "05f795ee-a72b-b91a-9375-3d9760a71f29",
+        "session_vid": "1a20939e-a157-119e-fddb-5eb9060f6a8e",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_f43623dad0e84899",
+        "child_sku": "TBX-PLB-OU-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 59.9,
+          "row_total": 59.9
+        }
+      },
+      {
+        "@timestamp": "@now:-9d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_fr",
+        "entity_code": "TBX-PLB-OU-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "perceuse filaire"
+        },
+        "session_uid": "05f795ee-a72b-b91a-9375-3d9760a71f29",
+        "session_vid": "1a20939e-a157-119e-fddb-5eb9060f6a8e",
+        "group_id": "0",
+        "child_sku": "TBX-PLB-OU-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_8cb4e9dee872ecc0",
+        "order": {
+          "order_id": "1072",
+          "total": 59.9,
+          "price": 59.9,
+          "qty": 1,
+          "row_total": 59.9
+        }
       },
       {
         "@timestamp": "@now:-34d",
@@ -13664,6 +13826,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-87d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_en",
+        "entity_code": "TBX-ELE-DM-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "cordless drill ForceMax"
+        },
+        "session_uid": "042e6634-ca40-2f18-47db-64601fd9278b",
+        "session_vid": "40d3637a-d1a4-45c7-8ebe-8d067793161d",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_0e603e081d46e250",
+        "child_sku": "TBX-ELE-DM-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 129.9,
+          "row_total": 129.9
+        }
+      },
+      {
+        "@timestamp": "@now:-87d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_en",
+        "entity_code": "TBX-ELE-DM-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "cordless drill ForceMax"
+        },
+        "session_uid": "042e6634-ca40-2f18-47db-64601fd9278b",
+        "session_vid": "40d3637a-d1a4-45c7-8ebe-8d067793161d",
+        "group_id": "0",
+        "child_sku": "TBX-ELE-DM-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_fb0b4c9874fde2cd",
+        "order": {
+          "order_id": "1080",
+          "total": 129.9,
+          "price": 129.9,
+          "qty": 1,
+          "row_total": 129.9
+        }
+      },
+      {
         "@timestamp": "@now:-64d",
         "id": "tracking_event_11a6765132e34507",
         "event_type": "search",
@@ -14092,33 +14308,6 @@
         }
       },
       {
-        "@timestamp": "@now:-77d",
-        "id": "tracking_event_2dd6b3670cf7b9fa",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_en",
-        "entity_code": "TBX-OAM-ME-002",
-        "child_sku": "TBX-OAM-ME-002",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_8"
-        },
-        "session_uid": "09e5636a-046e-238f-ba88-e2bb4f73727e",
-        "session_vid": "3f4f6a15-c173-63b8-3fd7-4fc43959abf1",
-        "group_id": "0",
-        "order": {
-          "order_id": "1036",
-          "total": 32.7,
-          "price": 10.9,
-          "qty": 3,
-          "row_total": 32.7
-        }
-      },
-      {
         "@timestamp": "@now:-1d",
         "id": "tracking_event_07d6790a561cf351",
         "event_type": "search",
@@ -14259,6 +14448,60 @@
         "session_uid": "01faf950-1138-3b8e-7777-6b95249e6b62",
         "session_vid": "439e01ce-c3bd-a109-3fef-9ac85fb9ec1d",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-7d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_en",
+        "entity_code": "TBX-JAR-OE-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "cordless drill ForceMax"
+        },
+        "session_uid": "01faf950-1138-3b8e-7777-6b95249e6b62",
+        "session_vid": "439e01ce-c3bd-a109-3fef-9ac85fb9ec1d",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_fbcc4c592a4615bd",
+        "child_sku": "TBX-JAR-OE-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 129.9,
+          "row_total": 129.9
+        }
+      },
+      {
+        "@timestamp": "@now:-7d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_en",
+        "entity_code": "TBX-JAR-OE-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "cordless drill ForceMax"
+        },
+        "session_uid": "01faf950-1138-3b8e-7777-6b95249e6b62",
+        "session_vid": "439e01ce-c3bd-a109-3fef-9ac85fb9ec1d",
+        "group_id": "0",
+        "child_sku": "TBX-JAR-OE-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_0b003198b45e79b7",
+        "order": {
+          "order_id": "1079",
+          "total": 129.9,
+          "price": 129.9,
+          "qty": 1,
+          "row_total": 129.9
+        }
       },
       {
         "@timestamp": "@now:-7d",
@@ -15940,6 +16183,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-10d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_en",
+        "entity_code": "TBX-PLB-PE-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "hammer drill"
+        },
+        "session_uid": "01d6ef23-867a-a6ee-3a48-496f54732eab",
+        "session_vid": "5e551b87-27b5-d984-aed2-eeaa7b4f8641",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_080eea9a0cb2b23c",
+        "child_sku": "TBX-PLB-PE-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 59.9,
+          "row_total": 59.9
+        }
+      },
+      {
+        "@timestamp": "@now:-10d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_en",
+        "entity_code": "TBX-PLB-PE-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "hammer drill"
+        },
+        "session_uid": "01d6ef23-867a-a6ee-3a48-496f54732eab",
+        "session_vid": "5e551b87-27b5-d984-aed2-eeaa7b4f8641",
+        "group_id": "0",
+        "child_sku": "TBX-PLB-PE-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_8368fbcec5ffe6bf",
+        "order": {
+          "order_id": "1078",
+          "total": 59.9,
+          "price": 59.9,
+          "qty": 1,
+          "row_total": 59.9
+        }
+      },
+      {
         "@timestamp": "@now:-6d",
         "id": "tracking_event_5b931de23dcf3f55",
         "event_type": "view",
@@ -16071,33 +16368,6 @@
         },
         "order": {
           "price": 8.9,
-          "row_total": 17.8
-        }
-      },
-      {
-        "@timestamp": "@now:-10d",
-        "id": "tracking_event_6398bd13736e46ce",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_en",
-        "entity_code": "TBX-PLB-RO-005",
-        "child_sku": "TBX-PLB-RO-005",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_43"
-        },
-        "session_uid": "52c4413c-65ed-bf7c-77a0-a74638eb13f1",
-        "session_vid": "1cebc6b1-414f-3798-505c-b06f0a125882",
-        "group_id": "0",
-        "order": {
-          "order_id": "1041",
-          "total": 17.8,
-          "price": 8.9,
-          "qty": 2,
           "row_total": 17.8
         }
       },
@@ -17338,33 +17608,6 @@
         }
       },
       {
-        "@timestamp": "@now:-1d",
-        "id": "tracking_event_76c6cbcc585c9e73",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_en",
-        "entity_code": "TBX-OAM-CL-003",
-        "child_sku": "TBX-OAM-CL-003",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_4"
-        },
-        "session_uid": "4981a840-1684-b795-d1e4-2fbc28154c3d",
-        "session_vid": "788678b9-6d51-52dc-eb2b-2974621f36f1",
-        "group_id": "0",
-        "order": {
-          "order_id": "1044",
-          "total": 47.7,
-          "price": 15.9,
-          "qty": 3,
-          "row_total": 47.7
-        }
-      },
-      {
         "@timestamp": "@now:-87d",
         "id": "tracking_event_57567b071eec349c",
         "event_type": "search",
@@ -17732,33 +17975,6 @@
         }
       },
       {
-        "@timestamp": "@now:-3d",
-        "id": "tracking_event_2c33350c18c8d8e5",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_en",
-        "entity_code": "TBX-ELE-EC-006",
-        "child_sku": "TBX-ELE-EC-006",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_51"
-        },
-        "session_uid": "3cae3ecb-4d70-5eae-47a9-ccbd1eb4b450",
-        "session_vid": "5f5f8256-ee5c-baa6-8051-3a8716fcc106",
-        "group_id": "0",
-        "order": {
-          "order_id": "1045",
-          "total": 49.8,
-          "price": 24.9,
-          "qty": 2,
-          "row_total": 49.8
-        }
-      },
-      {
         "@timestamp": "@now:-6d",
         "id": "tracking_event_624d53cf4ea66d75",
         "event_type": "search",
@@ -17947,6 +18163,60 @@
         "session_uid": "01362c06-45fd-aab1-9f5d-cafc4f7632d4",
         "session_vid": "657979b7-2e90-9905-8542-dd834b71e844",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-38d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_en",
+        "entity_code": "TBX-ELE-CB-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "saw"
+        },
+        "session_uid": "01362c06-45fd-aab1-9f5d-cafc4f7632d4",
+        "session_vid": "657979b7-2e90-9905-8542-dd834b71e844",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_3b372719b7806eaf",
+        "child_sku": "TBX-ELE-CB-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 39.9,
+          "row_total": 39.9
+        }
+      },
+      {
+        "@timestamp": "@now:-38d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_en",
+        "entity_code": "TBX-ELE-CB-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "saw"
+        },
+        "session_uid": "01362c06-45fd-aab1-9f5d-cafc4f7632d4",
+        "session_vid": "657979b7-2e90-9905-8542-dd834b71e844",
+        "group_id": "0",
+        "child_sku": "TBX-ELE-CB-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_63c5c711cb8d92a7",
+        "order": {
+          "order_id": "1077",
+          "total": 39.9,
+          "price": 39.9,
+          "qty": 1,
+          "row_total": 39.9
+        }
       },
       {
         "@timestamp": "@now:-12d",
@@ -19410,195 +19680,6 @@
         }
       },
       {
-        "@timestamp": "@now:-14d",
-        "id": "tracking_event_27da86c71741b586",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-ELE-TB-001",
-        "child_sku": "TBX-ELE-TB-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_48"
-        },
-        "session_uid": "01562890-1cf2-403b-92c3-12035477185e",
-        "session_vid": "771386a6-ade5-5da8-85eb-cc0760c09c86",
-        "group_id": "0",
-        "order": {
-          "order_id": "1049",
-          "total": 429.9,
-          "price": 29.9,
-          "qty": 2,
-          "row_total": 59.8
-        }
-      },
-      {
-        "@timestamp": "@now:-14d",
-        "id": "tracking_event_1fddcabe77c1669b",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-ELE-AP-001",
-        "child_sku": "TBX-ELE-AP-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_48"
-        },
-        "session_uid": "01562890-1cf2-403b-92c3-12035477185e",
-        "session_vid": "771386a6-ade5-5da8-85eb-cc0760c09c86",
-        "group_id": "0",
-        "order": {
-          "order_id": "1049",
-          "total": 429.9,
-          "price": 29.9,
-          "qty": 3,
-          "row_total": 89.7
-        }
-      },
-      {
-        "@timestamp": "@now:-14d",
-        "id": "tracking_event_395749525fd14cec",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-ELE-CB-001",
-        "child_sku": "TBX-ELE-CB-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_48"
-        },
-        "session_uid": "01562890-1cf2-403b-92c3-12035477185e",
-        "session_vid": "771386a6-ade5-5da8-85eb-cc0760c09c86",
-        "group_id": "0",
-        "order": {
-          "order_id": "1049",
-          "total": 429.9,
-          "price": 24.9,
-          "qty": 3,
-          "row_total": 74.7
-        }
-      },
-      {
-        "@timestamp": "@now:-14d",
-        "id": "tracking_event_3fda4e8a376d846f",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-ELE-OU-001",
-        "child_sku": "TBX-ELE-OU-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_48"
-        },
-        "session_uid": "01562890-1cf2-403b-92c3-12035477185e",
-        "session_vid": "771386a6-ade5-5da8-85eb-cc0760c09c86",
-        "group_id": "0",
-        "order": {
-          "order_id": "1049",
-          "total": 429.9,
-          "price": 39.9,
-          "qty": 3,
-          "row_total": 119.7
-        }
-      },
-      {
-        "@timestamp": "@now:-14d",
-        "id": "tracking_event_7bec947f450b590e",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-ELE-EC-001",
-        "child_sku": "TBX-ELE-EC-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_48"
-        },
-        "session_uid": "01562890-1cf2-403b-92c3-12035477185e",
-        "session_vid": "771386a6-ade5-5da8-85eb-cc0760c09c86",
-        "group_id": "0",
-        "order": {
-          "order_id": "1049",
-          "total": 429.9,
-          "price": 14.9,
-          "qty": 3,
-          "row_total": 44.7
-        }
-      },
-      {
-        "@timestamp": "@now:-14d",
-        "id": "tracking_event_6b7b4d7b5859ee31",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-OAM-TV-003",
-        "child_sku": "TBX-OAM-TV-003",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_48"
-        },
-        "session_uid": "01562890-1cf2-403b-92c3-12035477185e",
-        "session_vid": "771386a6-ade5-5da8-85eb-cc0760c09c86",
-        "group_id": "0",
-        "order": {
-          "order_id": "1049",
-          "total": 429.9,
-          "price": 8.5,
-          "qty": 3,
-          "row_total": 25.5
-        }
-      },
-      {
-        "@timestamp": "@now:-14d",
-        "id": "tracking_event_5668233e13f68d19",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-SEC-YE-001",
-        "child_sku": "TBX-SEC-YE-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_48"
-        },
-        "session_uid": "01562890-1cf2-403b-92c3-12035477185e",
-        "session_vid": "771386a6-ade5-5da8-85eb-cc0760c09c86",
-        "group_id": "0",
-        "order": {
-          "order_id": "1049",
-          "total": 429.9,
-          "price": 7.9,
-          "qty": 2,
-          "row_total": 15.8
-        }
-      },
-      {
         "@timestamp": "@now:-85d",
         "id": "tracking_event_4bd6083f50ec47b7",
         "event_type": "view",
@@ -19822,195 +19903,6 @@
         },
         "order": {
           "price": 14.9,
-          "row_total": 14.9
-        }
-      },
-      {
-        "@timestamp": "@now:-85d",
-        "id": "tracking_event_0ae58d3f530c635e",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-ELP-VC-001",
-        "child_sku": "TBX-ELP-VC-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_12"
-        },
-        "session_uid": "08ec4a53-7a80-a4b9-8b1e-7f012ff5a8df",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1050",
-          "total": 852.5,
-          "price": 99.9,
-          "qty": 2,
-          "row_total": 199.8
-        }
-      },
-      {
-        "@timestamp": "@now:-85d",
-        "id": "tracking_event_339e514d4f463f56",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-QUI-VI-001",
-        "child_sku": "TBX-QUI-VI-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_12"
-        },
-        "session_uid": "08ec4a53-7a80-a4b9-8b1e-7f012ff5a8df",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1050",
-          "total": 852.5,
-          "price": 29.9,
-          "qty": 2,
-          "row_total": 59.8
-        }
-      },
-      {
-        "@timestamp": "@now:-85d",
-        "id": "tracking_event_1d339b0024262909",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-ELP-SE-001",
-        "child_sku": "TBX-ELP-SE-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_12"
-        },
-        "session_uid": "08ec4a53-7a80-a4b9-8b1e-7f012ff5a8df",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1050",
-          "total": 852.5,
-          "price": 149.9,
-          "qty": 3,
-          "row_total": 449.7
-        }
-      },
-      {
-        "@timestamp": "@now:-85d",
-        "id": "tracking_event_41e008ca5fd47e76",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-ACC-LA-001",
-        "child_sku": "TBX-ACC-LA-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_12"
-        },
-        "session_uid": "08ec4a53-7a80-a4b9-8b1e-7f012ff5a8df",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1050",
-          "total": 852.5,
-          "price": 14.9,
-          "qty": 1,
-          "row_total": 14.9
-        }
-      },
-      {
-        "@timestamp": "@now:-85d",
-        "id": "tracking_event_5340191b5c01346a",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-JAR-TE-001",
-        "child_sku": "TBX-JAR-TE-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_12"
-        },
-        "session_uid": "08ec4a53-7a80-a4b9-8b1e-7f012ff5a8df",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1050",
-          "total": 852.5,
-          "price": 29.9,
-          "qty": 3,
-          "row_total": 89.7
-        }
-      },
-      {
-        "@timestamp": "@now:-85d",
-        "id": "tracking_event_2b0d2cac5d8dd7e0",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-OAM-ME-001",
-        "child_sku": "TBX-OAM-ME-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_12"
-        },
-        "session_uid": "08ec4a53-7a80-a4b9-8b1e-7f012ff5a8df",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1050",
-          "total": 852.5,
-          "price": 7.9,
-          "qty": 3,
-          "row_total": 23.7
-        }
-      },
-      {
-        "@timestamp": "@now:-85d",
-        "id": "tracking_event_094d6f583069dc6b",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-SEC-MA-002",
-        "child_sku": "TBX-SEC-MA-002",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_12"
-        },
-        "session_uid": "08ec4a53-7a80-a4b9-8b1e-7f012ff5a8df",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1050",
-          "total": 852.5,
-          "price": 14.9,
-          "qty": 1,
           "row_total": 14.9
         }
       },
@@ -22069,168 +21961,6 @@
         }
       },
       {
-        "@timestamp": "@now:-90d",
-        "id": "tracking_event_4ed3c29f668f423f",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-QUI-SE-001",
-        "child_sku": "TBX-QUI-SE-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_57"
-        },
-        "session_uid": "58979b51-3b4f-e9bb-29cf-05ed2e388f59",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1055",
-          "total": 605.8,
-          "price": 12.9,
-          "qty": 1,
-          "row_total": 12.9
-        }
-      },
-      {
-        "@timestamp": "@now:-90d",
-        "id": "tracking_event_57d44e3b1c7b6772",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-ELE-DM-001",
-        "child_sku": "TBX-ELE-DM-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_57"
-        },
-        "session_uid": "58979b51-3b4f-e9bb-29cf-05ed2e388f59",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1055",
-          "total": 605.8,
-          "price": 19.9,
-          "qty": 3,
-          "row_total": 59.7
-        }
-      },
-      {
-        "@timestamp": "@now:-90d",
-        "id": "tracking_event_6236f8381b0572a0",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-SEC-SI-001",
-        "child_sku": "TBX-SEC-SI-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_57"
-        },
-        "session_uid": "58979b51-3b4f-e9bb-29cf-05ed2e388f59",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1055",
-          "total": 605.8,
-          "price": 34.9,
-          "qty": 1,
-          "row_total": 34.9
-        }
-      },
-      {
-        "@timestamp": "@now:-90d",
-        "id": "tracking_event_1f74290850f9e062",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-OAM-TV-002",
-        "child_sku": "TBX-OAM-TV-002",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_57"
-        },
-        "session_uid": "58979b51-3b4f-e9bb-29cf-05ed2e388f59",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1055",
-          "total": 605.8,
-          "price": 9.9,
-          "qty": 1,
-          "row_total": 9.9
-        }
-      },
-      {
-        "@timestamp": "@now:-90d",
-        "id": "tracking_event_724f15180d67f0ae",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-ELP-PV-003",
-        "child_sku": "TBX-ELP-PV-003",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_57"
-        },
-        "session_uid": "58979b51-3b4f-e9bb-29cf-05ed2e388f59",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1055",
-          "total": 605.8,
-          "price": 149.9,
-          "qty": 3,
-          "row_total": 449.7
-        }
-      },
-      {
-        "@timestamp": "@now:-90d",
-        "id": "tracking_event_1d332bf771f30df1",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-QUI-CH-003",
-        "child_sku": "TBX-QUI-CH-003",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_57"
-        },
-        "session_uid": "58979b51-3b4f-e9bb-29cf-05ed2e388f59",
-        "session_vid": "05e37b92-d59a-17fb-801d-133d2b94c15e",
-        "group_id": "0",
-        "order": {
-          "order_id": "1055",
-          "total": 605.8,
-          "price": 12.9,
-          "qty": 3,
-          "row_total": 38.7
-        }
-      },
-      {
         "@timestamp": "@now:-73d",
         "id": "tracking_event_47496b482e23d558",
         "event_type": "search",
@@ -22958,6 +22688,60 @@
         "session_uid": "168f8647-f9e4-54ac-b719-e0965a7b5f6a",
         "session_vid": "2603846c-ca4b-7c0a-b826-fd9a10b2868d",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-19d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_de",
+        "entity_code": "TBX-PEI-PM-009",
+        "context": {
+          "context_type": "search",
+          "context_code": "Kreiss\u00e4ge Akku"
+        },
+        "session_uid": "168f8647-f9e4-54ac-b719-e0965a7b5f6a",
+        "session_vid": "2603846c-ca4b-7c0a-b826-fd9a10b2868d",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_267d60717990c625",
+        "child_sku": "TBX-PEI-PM-009",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 34.9,
+          "row_total": 34.9
+        }
+      },
+      {
+        "@timestamp": "@now:-19d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_de",
+        "entity_code": "TBX-PEI-PM-009",
+        "context": {
+          "context_type": "search",
+          "context_code": "Kreiss\u00e4ge Akku"
+        },
+        "session_uid": "168f8647-f9e4-54ac-b719-e0965a7b5f6a",
+        "session_vid": "2603846c-ca4b-7c0a-b826-fd9a10b2868d",
+        "group_id": "0",
+        "child_sku": "TBX-PEI-PM-009",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_1ffe476fa75ccb5c",
+        "order": {
+          "order_id": "1085",
+          "total": 34.9,
+          "price": 34.9,
+          "qty": 1,
+          "row_total": 34.9
+        }
       },
       {
         "@timestamp": "@now:-6d",
@@ -24223,6 +24007,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-69d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_de",
+        "entity_code": "TBX-ELE-CB-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "Schlagbohrer"
+        },
+        "session_uid": "0d623d03-3422-aa62-a092-18a46e98fb61",
+        "session_vid": "3a231a6e-2df9-9abe-0741-bc8c7d41d3b8",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_aa9351936890b32c",
+        "child_sku": "TBX-ELE-CB-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 9.9,
+          "row_total": 9.9
+        }
+      },
+      {
+        "@timestamp": "@now:-69d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_de",
+        "entity_code": "TBX-ELE-CB-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "Schlagbohrer"
+        },
+        "session_uid": "0d623d03-3422-aa62-a092-18a46e98fb61",
+        "session_vid": "3a231a6e-2df9-9abe-0741-bc8c7d41d3b8",
+        "group_id": "0",
+        "child_sku": "TBX-ELE-CB-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_c2acf847ba59b1d4",
+        "order": {
+          "order_id": "1084",
+          "total": 9.9,
+          "price": 9.9,
+          "qty": 1,
+          "row_total": 9.9
+        }
+      },
+      {
         "@timestamp": "@now:-5d",
         "id": "tracking_event_24b71cde22b31648",
         "event_type": "search",
@@ -25224,6 +25062,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-67d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_de",
+        "entity_code": "TBX-PEI-EN-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "Edelstahlschrauben"
+        },
+        "session_uid": "0cac066a-0b1a-2aeb-04d1-bfa31a4926ff",
+        "session_vid": "4c03d13c-0fee-2e86-a9c8-0ef12e7b27fe",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_36a7556c139bf091",
+        "child_sku": "TBX-PEI-EN-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 19.9,
+          "row_total": 19.9
+        }
+      },
+      {
+        "@timestamp": "@now:-67d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_de",
+        "entity_code": "TBX-PEI-EN-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "Edelstahlschrauben"
+        },
+        "session_uid": "0cac066a-0b1a-2aeb-04d1-bfa31a4926ff",
+        "session_vid": "4c03d13c-0fee-2e86-a9c8-0ef12e7b27fe",
+        "group_id": "0",
+        "child_sku": "TBX-PEI-EN-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_992cce18267ba1bb",
+        "order": {
+          "order_id": "1083",
+          "total": 19.9,
+          "price": 19.9,
+          "qty": 1,
+          "row_total": 19.9
+        }
+      },
+      {
         "@timestamp": "@now:-13d",
         "id": "tracking_event_5892102e486431c5",
         "event_type": "search",
@@ -25408,6 +25300,60 @@
         "session_uid": "00d49235-54fc-9af9-d9f9-d39e0c2d264d",
         "session_vid": "4837a496-2244-58c5-27e5-90f70d6d28b7",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-9d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_de",
+        "entity_code": "TBX-QUI-VI-003",
+        "context": {
+          "context_type": "search",
+          "context_code": "S\u00e4bels\u00e4ge"
+        },
+        "session_uid": "00d49235-54fc-9af9-d9f9-d39e0c2d264d",
+        "session_vid": "4837a496-2244-58c5-27e5-90f70d6d28b7",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_6607c7c2941d62c5",
+        "child_sku": "TBX-QUI-VI-003",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 9.9,
+          "row_total": 9.9
+        }
+      },
+      {
+        "@timestamp": "@now:-9d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_de",
+        "entity_code": "TBX-QUI-VI-003",
+        "context": {
+          "context_type": "search",
+          "context_code": "S\u00e4bels\u00e4ge"
+        },
+        "session_uid": "00d49235-54fc-9af9-d9f9-d39e0c2d264d",
+        "session_vid": "4837a496-2244-58c5-27e5-90f70d6d28b7",
+        "group_id": "0",
+        "child_sku": "TBX-QUI-VI-003",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_da13fb6028711d05",
+        "order": {
+          "order_id": "1081",
+          "total": 9.9,
+          "price": 9.9,
+          "qty": 1,
+          "row_total": 9.9
+        }
       },
       {
         "@timestamp": "@now:-52d",
@@ -26068,33 +26014,6 @@
         },
         "order": {
           "price": 12.9,
-          "row_total": 12.9
-        }
-      },
-      {
-        "@timestamp": "@now:-80d",
-        "id": "tracking_event_03a3c67616ca43c0",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-SEC-TE-002",
-        "child_sku": "TBX-SEC-TE-002",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_71"
-        },
-        "session_uid": "5781d8ba-30d1-83d9-d97d-cbb6162b7660",
-        "session_vid": "445448a1-8e21-4887-0c35-ef99096a7803",
-        "group_id": "0",
-        "order": {
-          "order_id": "1065",
-          "total": 12.9,
-          "price": 12.9,
-          "qty": 1,
           "row_total": 12.9
         }
       },
@@ -27095,33 +27014,6 @@
         }
       },
       {
-        "@timestamp": "@now:-31d",
-        "id": "tracking_event_5fe9402b0a6f607d",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "toolbox_de",
-        "entity_code": "TBX-MAT-CO-006",
-        "child_sku": "TBX-MAT-CO-006",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_tbx_82"
-        },
-        "session_uid": "2e155ee5-3c21-521c-59e6-77bd502fc812",
-        "session_vid": "36894c4f-9a2f-8c63-3439-4aed488c1305",
-        "group_id": "0",
-        "order": {
-          "order_id": "1068",
-          "total": 39.9,
-          "price": 39.9,
-          "qty": 1,
-          "row_total": 39.9
-        }
-      },
-      {
         "@timestamp": "@now:-41d",
         "id": "tracking_event_216ef52a06bad32f",
         "event_type": "search",
@@ -27730,6 +27622,60 @@
         "session_uid": "0b40ecfb-3514-fa16-4d4b-bed622c7f575",
         "session_vid": "4b4e1061-ecc0-a3ca-4093-adda7733ad09",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-6d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_de",
+        "entity_code": "TBX-QUI-AB-002",
+        "context": {
+          "context_type": "search",
+          "context_code": "Edelstahlschrauben"
+        },
+        "session_uid": "0b40ecfb-3514-fa16-4d4b-bed622c7f575",
+        "session_vid": "4b4e1061-ecc0-a3ca-4093-adda7733ad09",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_f1aff82f1041176f",
+        "child_sku": "TBX-QUI-AB-002",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 7.9,
+          "row_total": 7.9
+        }
+      },
+      {
+        "@timestamp": "@now:-6d",
+        "metadata_code": "product",
+        "localized_catalog_code": "toolbox_de",
+        "entity_code": "TBX-QUI-AB-002",
+        "context": {
+          "context_type": "search",
+          "context_code": "Edelstahlschrauben"
+        },
+        "session_uid": "0b40ecfb-3514-fa16-4d4b-bed622c7f575",
+        "session_vid": "4b4e1061-ecc0-a3ca-4093-adda7733ad09",
+        "group_id": "0",
+        "child_sku": "TBX-QUI-AB-002",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_3fe20f5c81344a50",
+        "order": {
+          "order_id": "1082",
+          "total": 7.9,
+          "price": 7.9,
+          "qty": 1,
+          "row_total": 7.9
+        }
       },
       {
         "@timestamp": "@now:-7d",

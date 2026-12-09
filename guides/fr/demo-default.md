@@ -104,25 +104,25 @@ office peut changer l'un et pas l'autre.
 Environ 3 minutes, back office seulement. Ne changez rien encore : nommez chaque zone, et dites
 quelle étape de la partie 2 l'utilisera.
 
-1. **Analyse** - ce que font les acheteurs dans la boutique : **Résultats** et **Utilisation de la
-   recherche**. On y revient en partie 4.
+1. **Analyse** - ce que font les acheteurs dans la boutique : [**Résultats**](https://demo.gally.dev/admin/analyze/results) et [**Utilisation de la
+   recherche**](https://demo.gally.dev/admin/analyze/search_usage). On y revient en partie 4.
 2. **Merchandising** - ce que voit l'acheteur, et dans quel ordre :
-   - **Catégories** : l'arbre des catégories, l'ordre des produits, le tri par défaut, et les
+   - [**Catégories**](https://demo.gally.dev/admin/merchandize/categories) : l'arbre des catégories, l'ordre des produits, le tri par défaut, et les
      catégories construites par une règle (étapes 2.6, 2.7, 2.10).
-   - **Recommandations** : produits associés et suggestions du panier (étapes 2.11, 2.12).
-   - **Boosts** : des règles qui remontent certains produits dans les résultats (étapes 2.4,
+   - [**Recommandations**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid) : produits associés et suggestions du panier (étapes 2.11, 2.12).
+   - [**Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid) : des règles qui remontent certains produits dans les résultats (étapes 2.4,
      2.5).
 3. **Recherche** - comment une recherche est comprise et filtrée :
-   - **Configuration > Attributs** : la page **Attributs recherchables**, combien compte chaque attribut dans
+   - [**Configuration > Attributs**](https://demo.gally.dev/admin/search/configuration/attributes) : la page **Attributs recherchables**, combien compte chaque attribut dans
      une recherche, et comment son texte est lu (encadré de l'étape 2.9).
-   - **Facettes** : quels filtres s'affichent, dans quelle catégorie, dans quel ordre (étape 2.8).
-   - **Thésaurus** : synonymes et expansions (étapes 2.1, 2.2).
-   - **Recherche vectorielle** : quels attributs alimentent la recherche vectorielle (encadré de
+   - [**Facettes**](https://demo.gally.dev/admin/search/facets) : quels filtres s'affichent, dans quelle catégorie, dans quel ordre (étape 2.8).
+   - [**Thésaurus**](https://demo.gally.dev/admin/search/thesaurus/grid) : synonymes et expansions (étapes 2.1, 2.2).
+   - [**Recherche vectorielle**](https://demo.gally.dev/admin/search/vector) : quels attributs alimentent la recherche vectorielle (encadré de
      l'étape 2.3).
 4. **Paramètres** - le comportement de toute la boutique :
-   - **Attributs** : quels attributs sont recherchables, triables, ou affichés dans
+   - [**Attributs**](https://demo.gally.dev/admin/settings/attributes) : quels attributs sont recherchables, triables, ou affichés dans
      l'autocomplete (étape 2.9, encadré de l'étape 2.7).
-   - **Configurations** : la recherche vectorielle en cas d'absence de résultat (étape 2.3), et
+   - [**Configurations**](https://demo.gally.dev/admin/settings/configurations) : la recherche vectorielle en cas d'absence de résultat (étape 2.3), et
      les réglages de pertinence de l'étape 3.3.
 
 Il n'y a pas de sélecteur de catalogue pour tout le back office : chaque écran a le sien. Il
@@ -154,7 +154,7 @@ N'annulez pas le changement : l'étape suivante s'appuie dessus.
 
 1. **Avant :** cherchez `jumper` - **0 résultat**. Un acheteur britannique dit jumper, le
    catalogue emploie le mot américain, sweater. Les deux mots désignent le même vêtement.
-2. **Back office :** allez dans **Recherche > Thésaurus**, cliquez **Créer thésaurus**.
+2. **Back office :** ouvrez [**Recherche > Thésaurus**](https://demo.gally.dev/admin/search/thesaurus/create) - le formulaire de création s'ouvre.
 3. Remplissez :
    - Nom : "Demo jumper", Actif : oui
    - Type de contexte : **Catalog localisé**, puis Catalogue(s) localisé(s) : COM English Catalog
@@ -190,7 +190,7 @@ N'annulez pas le changement : l'étape suivante s'appuie dessus.
 > - **À dire :** "Vous décidez ce qu'un mot large veut dire chez vous. Un terme, et toute une saison répond."
 
 1. **Avant :** cherchez `office` - **0 résultat**.
-2. **Back office :** **Recherche > Thésaurus**, cliquez **Créer thésaurus**.
+2. **Back office :** [**Recherche > Thésaurus**](https://demo.gally.dev/admin/search/thesaurus/create) - le formulaire de création s'ouvre.
 3. Remplissez :
    - Nom : "Demo office", Actif : oui
    - Type de contexte : Catalog localisé, puis Catalogue(s) localisé(s) : COM English Catalog
@@ -208,7 +208,7 @@ ramener à un mot large les mots plus précis.
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> Dans **Merchandising > Catégories**, une catégorie a le réglage **Nom de la catégorie
+> Dans [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories), une catégorie a le réglage **Nom de la catégorie
 > cherchable**. Aujourd'hui `jewelry` ne trouve rien, alors que la catégorie existe. Avec ce
 > réglage et une réindexation, le nom de la catégorie deviendrait un mot cherché et les bijoux
 > reviendraient.
@@ -225,7 +225,7 @@ ramener à un mot large les mots plus précis.
 
 1. **Avant :** cherchez `a belt for my jeans` - **0 résultat**. Pareil pour `sparkly earrings` et
    `comfortable trousers for summer`.
-2. **Back office :** allez dans **Paramètres > Configurations**, onglet **Recherche vectorielle**.
+2. **Back office :** allez dans [**Paramètres > Configurations**](https://demo.gally.dev/admin/settings/configurations/vector_search), onglet **Recherche vectorielle**.
 3. Dans **La configuration s'applique à:**, choisissez COM English Catalog.
 4. Activez **Utiliser en cas d'absence de résultat**. Cliquez **Enregistrer**.
 5. **Après :**
@@ -247,7 +247,7 @@ thésaurus couvre les mots qu'on attend ; ceci couvre ceux auxquels on n'a pas p
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> Dans **Recherche > Recherche vectorielle**, les colonnes **Vectorisable** et
+> Dans [**Recherche > Recherche vectorielle**](https://demo.gally.dev/admin/search/vector), les colonnes **Vectorisable** et
 > **Prompt** choisissent quels attributs alimentent la recherche vectorielle, et le texte que Gally
 > construit à partir d'eux. Aujourd'hui, seul **Product Name** est vectorisé. Ne cochez rien :
 > une case est enregistrée tout de suite.
@@ -264,7 +264,7 @@ thésaurus couvre les mots qu'on attend ; ceci couvre ceux auxquels on n'a pas p
 
 1. **Avant :** cherchez `tank`. Valeria Two-Layer Tank, avec le badge "On Sale", est 8e. Cherchez
    `pants` : Honora Wide Leg Pants, soldé lui aussi, est 6e.
-2. **Back office :** allez dans **Merchandising > Boosts**, cliquez **Créer boost**.
+2. **Back office :** ouvrez [**Merchandising > Boosts**](https://demo.gally.dev/admin/merchandize/boost/create) - le formulaire de création s'ouvre.
 3. Remplissez :
    - Nom : "Demo sale", Actif : oui
    - Catalogue(s) localisé(s) : COM English Catalog
@@ -298,7 +298,7 @@ thésaurus couvre les mots qu'on attend ; ceci couvre ceux auxquels on n'a pas p
 > - **L'impact :** Le même message sur tout le parcours, des premières lettres tapées à la page de résultats.
 > - **À dire :** "Une règle, appliquée où vous voulez - la fenêtre de recherche comprise."
 
-Venia est livrée avec une règle, `Boost "Tank dress"` : sur les recherches qui contiennent
+Venia est livrée avec une règle, `Legacy - Tank products first, in Dresses and searches with dress` : sur les recherches qui contiennent
 "dress", elle remonte les Tank dresses. Elle s'applique à la page de résultats, pas au popup de la
 barre de recherche.
 
@@ -306,7 +306,7 @@ barre de recherche.
    puis Angelina Tank, Felicia Maxi, Veronica Maxi. Appuyez sur Entrée : la page de résultats
    montre Angelina, Valentina, Alexia Maxi, Karena Halter, Flora, Athena. Alexia et Karena sont
    soldées : le boost de l'étape 2.4 s'y ajoute à la règle Tank dress. Les deux listes diffèrent.
-2. **Back office :** allez dans **Merchandising > Boosts**, ouvrez **`Boost "Tank dress"`**.
+2. **Back office :** allez dans [**Merchandising > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Tank), ouvrez **`Legacy - Tank products first, in Dresses and searches with dress`**.
 3. Dans **Type de requête**, ajoutez **Autocomplete**, avec la même limitation de recherche. Enregistrer.
 4. **Après :** tapez `dress` à nouveau. Le popup commence maintenant par Angelina, Valentina,
    Flora, Athena Tank Dress et Paulina Draped Tank Dress : les Tank dresses passent en tête.
@@ -330,7 +330,7 @@ barre de recherche.
 
 1. **Avant :** la rangée "Our selection" de la page d'accueil montre Gold Omni Bangle Set, Gold
    Cirque Earrings, Silver Cirque Earrings.
-2. **Back office :** allez dans **Merchandising > Catégories**.
+2. **Back office :** allez dans [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories).
 3. Dans **Choisir un catalogue**, prenez COM Catalog ; dans **Choisir une langue**, prenez
    la langue anglaise.
 4. Sélectionnez la **catégorie de tête** de l'arbre, **Default Category**.
@@ -355,14 +355,14 @@ Le marchand décide de ce qui accueille l'acheteur.
 > - **À dire :** "Chaque catégorie s'ouvre triée comme ses acheteurs achètent."
 
 1. **Avant :** ouvrez [Accessories > Jewelry](https://demo.gally.dev/example/com_en/category/cat_5). Gold Omni Bangle Set (78) est premier.
-2. **Back office :** **Merchandising > Catégories**, sélectionnez **Default Category > Accessories > Jewelry**.
-3. Passez **Tri par défaut** à **Price**. Enregistrer.
+2. **Back office :** [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories), sélectionnez **Default Category > Accessories > Jewelry**.
+3. Passez **Tri par défaut** à **Price**. Enregistrer. Si le premier enregistrement renvoie une erreur, enregistrez à nouveau.
 4. **Après :** rechargez la boutique avec **F5**. Jewelry s'ouvre du moins cher au plus cher : Gold
    Sol Earrings et Silver Sol Earrings à 48, et Night Out Collection à 156 en dernier.
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> Dans **Paramètres**, onglet **Attributs**, la colonne **Triable** fait d'un attribut une option
+> Dans [**Paramètres**, onglet **Attributs**](https://demo.gally.dev/admin/settings/attributes), la colonne **Triable** fait d'un attribut une option
 > de tri dans la boutique, par exemple **Material**. L'option apparaîtrait tout de suite, mais le
 > tri ne marcherait qu'après une réindexation.
 
@@ -379,7 +379,7 @@ Le marchand décide de ce qui accueille l'acheteur.
 1. **Avant :** ouvrez [Accessories](https://demo.gally.dev/example/com_en/category/cat_3). Pas de filtre Brand : seuls 4 des 24 produits ont une
    marque. Par défaut, Gally n'affiche un filtre que si au moins 90 % des produits de la page ont
    cet attribut, et il le recalcule pour chaque page, chaque recherche et chaque filtre.
-2. **Back office :** allez dans **Recherche > Facettes**. Dans le panneau **Catégories** à gauche,
+2. **Back office :** allez dans [**Recherche > Facettes**](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=accessory_brand). Dans le panneau **Catégories** à gauche,
    sous **Par catégorie**, sélectionnez **Default Category > Accessories**.
 3. Sur la ligne de l'attribut de marque - libellé **Marque** dans le back office :
    - Affichage : **Affiché**
@@ -403,7 +403,7 @@ seulement.
 > - **À dire :** "Vous choisissez quels attributs peuvent apparaître pendant la saisie. Gally montre ceux qui vont avec la recherche."
 
 1. **Avant :** tapez `necklace`. Des sections Color et Material - pas de marque.
-2. **Back office :** allez dans **Paramètres**, onglet **Attributs**.
+2. **Back office :** allez dans [**Paramètres**, onglet **Attributs**](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=accessory_brand).
 3. Sur l'attribut de marque (**Marque**), cochez **Affiché dans l'autocomplete**. La case est enregistrée
    tout de suite, sans bouton Enregistrer.
 4. **Après :** tapez `necklace` - une nouvelle section Brand : Luma 2, Venia 1.
@@ -418,8 +418,8 @@ Style, et maintenant Brand. Gally choisit ceux qui vont avec la requête, et leu
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> **Recherchable** est sur cet écran. Les autres colonnes sont dans **Recherche > Configuration >
-> Attributs**, page **Attributs recherchables**. Montrez les colonnes, ne les cochez pas :
+> **Recherchable** est sur cet écran. Les autres colonnes sont dans [**Recherche > Configuration >
+> Attributs**](https://demo.gally.dev/admin/search/configuration/attributes), page **Attributs recherchables**. Montrez les colonnes, ne les cochez pas :
 > une case est enregistrée tout de suite.
 >
 > - **Recherchable** - cette case est cochée pour **Marque**. C'est pour cela que `luma` trouve
@@ -446,9 +446,9 @@ Style, et maintenant Brand. Gally choisit ceux qui vont avec la requête, et leu
 > - **À dire :** "Écrivez la règle une fois. La catégorie reste à jour toute seule."
 
 1. **Avant :** ouvrez [New Products](https://demo.gally.dev/example/com_en/category/cat_7). 1 produit : Venia Stylist Consultation.
-2. **Back office :** **Merchandising > Catégories**, sélectionnez **Default Category > New Products**.
+2. **Back office :** [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories), sélectionnez **Default Category > New Products**.
 3. Activez **Catégorie virtuelle**.
-4. Règle : **Nouveauté** (l'attribut nouveauté) est égal **vrai**. Enregistrer.
+4. Règle : **Nouveauté** (l'attribut nouveauté) est égal **vrai**. Enregistrer. Si le premier enregistrement renvoie une erreur, enregistrez à nouveau.
 5. **Après :** rechargez. **12 produits**, tous avec le badge "New" : Night Out Collection, Luna
    Scarf, Angelina et Athena Tank Dress, Selena Pants, et d'autres.
 
@@ -472,8 +472,7 @@ Style, et maintenant Brand. Gally choisit ceux qui vont avec la requête, et leu
 
 1. **Avant :** ouvrez [Claudia Crochet Dress](https://demo.gally.dev/example/com_en/product/VD10) (`VD10`). Pas de bandeau de recommandation : cette
    boutique n'a aucune règle de recommandation.
-2. **Back office :** allez dans **Merchandising > Recommandations > Recommandations automatiques**, cliquez
-   **Créer recommandation automatique**.
+2. **Back office :** ouvrez [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/create) - le formulaire de création s'ouvre.
 3. Remplissez :
    - Actif : oui, Nom : "Demo related"
    - Catalogue(s) localisé(s) : COM English Catalog
@@ -508,7 +507,7 @@ Style, et maintenant Brand. Gally choisit ceux qui vont avec la requête, et leu
 
 1. **Avant :** ajoutez **Johanna Skirt** au panier et ouvrez le panier. Pas de bandeau de
    suggestion.
-2. **Back office :** **Merchandising > Recommandations > Recommandations automatiques**, cliquez **Créer recommandation automatique**.
+2. **Back office :** [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/create) - le formulaire de création s'ouvre.
 3. Remplissez :
    - Actif : oui, Nom : "Demo cross-sell"
    - Catalogue(s) localisé(s) : COM English Catalog
@@ -543,6 +542,7 @@ exemples ci-dessous évitent ce qu'elle a changé.
 
 1. Ouvrez la catégorie de tête, [Default Category](https://demo.gally.dev/example/com_en/category/cat_2), et regardez les filtres du catalogue entier
    (85 produits) : Category, Price, Availability, Color, Material, Date_of_manufacture.
+   Passez sur le dernier : il affiche un code brut.
    Manufacture_location n'y est pas : son filtre revient comme une seule tranche de distance,
    200 km et plus, avec 84 produits, donc la boutique le masque.
 2. Ouvrez [Tops](https://demo.gally.dev/example/com_en/category/cat_8) (24 produits). S'ajoutent : Size et Style.
@@ -596,7 +596,7 @@ N'ouvrez pas Accessories elle-même ici : l'étape 2.8 y a forcé le filtre Bran
 - L'étape 3 change la première lettre, ce que la tolérance aux fautes ne fait jamais. Elle marche
   parce que les mots se prononcent pareil (correspondance phonétique).
 - Aucun message "vouliez-vous dire". L'acheteur obtient simplement des résultats.
-- Ce sont des réglages par défaut de toute la boutique, dans **Paramètres > Configurations**,
+- Ce sont des réglages par défaut de toute la boutique, dans [**Paramètres > Configurations**](https://demo.gally.dev/admin/settings/configurations/relevance),
   onglet **Pertinence** : **Recherche approchante**, **Recherche phonétique**, **Minimum should
   match**, **Recherche par proximité**. Ils s'appliquent tout de suite, mais cette démo ne les
   change pas.
@@ -623,7 +623,7 @@ N'ouvrez pas Accessories elle-même ici : l'étape 2.8 y a forcé le filtre Bran
 Aucun des six n'est soldé, donc le boost de l'étape 2.4 ne change pas cet ordre.
 
 **À souligner :** par défaut, le nom du produit pèse dix fois plus que les autres champs. Le poids
-de chaque attribut se règle dans **Recherche > Configuration > Attributs**, page **Attributs recherchables**
+de chaque attribut se règle dans [**Recherche > Configuration > Attributs**](https://demo.gally.dev/admin/search/configuration/attributes), page **Attributs recherchables**
 (étape 2.9), et s'applique après une réindexation.
 
 ### 3.5 Des recherches suggérées
@@ -655,7 +655,7 @@ dans cette boutique. Personne ne les a écrites.
 > - **À dire :** "Une barre de recherche pour les produits, les catégories et les articles."
 
 1. Tapez `dress` et attendez, sans appuyer sur Entrée. Sous les catégories, le popup a une section
-   **Blog** : les articles qui correspondent au mot, les mêmes qu'à l'étape 3. Si le popup montre
+   **Blog** : les articles qui correspondent au mot, les mêmes que l'onglet Articles au point 3 ci-dessous. Si le popup montre
    des onglets, la fenêtre est trop étroite : cliquez **Blog**.
 2. Appuyez sur Entrée. La page de résultats montre 18 produits.
 3. Passez de **Produits** à **Articles**. 27 articles, menés par "The Cocktail Dress Code, Decoded" et "Finding Your Dress Size Online".
@@ -685,10 +685,12 @@ Chaque recherche, vue de produit et ajout au panier dans la boutique est envoyé
 
 1. Dans la boutique, cliquez le bouton **Gally Insights**, en bas à gauche. Le panneau liste
    les événements envoyés par la boutique.
-2. Dans le back office, ouvrez **Analyse > Utilisation de la recherche** : recherches, produits
+2. Dans le back office, ouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage) : recherches, produits
    vus, ajouts au panier, sessions, et le tableau **Recherches populaires** avec sa colonne
    **Taux de conv.**
-3. Ouvrez **Analyse > Résultats**. Choisissez le catalogue, le **Type de requête** (Search result
+   Montrez le graphique **Taux de conversion** : les sessions avec recherche convertissent au
+   moins deux fois plus que les sessions sans recherche.
+3. Ouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results). Choisissez le catalogue, le **Type de requête** (Search result
    ou Category listing), puis un terme de recherche ou une catégorie. Il montre le classement ;
    cliquez une ligne pour le détail de ce produit. Essayez `tank`, avec le boost de l'étape 2.4
    actif.
@@ -705,8 +707,8 @@ filtre : pas de fautes de frappe, pas de recherche sans résultat, rien de plus 
 ## Si quelque chose cloche
 
 - **Une recherche donne des résultats là où le guide dit 0** - la démo précédente n'a pas été
-  remise à zéro, ou l'étape 2.3 est déjà faite. Vérifiez Recherche > Thésaurus et Paramètres >
-  Configurations, onglet Recherche vectorielle.
+  remise à zéro, ou l'étape 2.3 est déjà faite. Vérifiez [Recherche > Thésaurus](https://demo.gally.dev/admin/search/thesaurus/grid) et [Paramètres >
+  Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), onglet Recherche vectorielle.
 - **Le tri n'a pas changé** - rechargez avec F5.
 - **Le popup ne montre ni articles ni recherches suggérées** - la fenêtre de la boutique fait 768
   pixels ou moins, le popup utilise donc des onglets. Élargissez la fenêtre, ou cliquez **Blog**
@@ -738,7 +740,7 @@ Ne présentez pas ceci comme des fonctions de Gally :
 - les catégories du popup de recherche (une recherche de texte faite dans le navigateur)
 - les pastilles de couleur, "voir plus" après cinq options, le popup qui attend deux caractères
 - la règle de disponibilité et le bouton "ajouter au panier" désactivé
-- l'upsell : Gally gère des règles d'upsell, mais la boutique ne les affiche jamais, et Venia n'en a aucune
+- l'upsell : la fiche produit a un bandeau de montée en gamme, mais Venia n'a aucune règle d'upsell, donc il reste caché
 
 ## À éviter dans cette boutique
 
@@ -758,17 +760,17 @@ trouvait rien renvoie à la place la liste de la recherche vectorielle.
 
 Parcourez cette liste après la démo, ou avant si la vérification de l'état de départ a échoué.
 
-1. Recherche > Thésaurus - supprimez "Demo jumper" et "Demo office".
-2. Paramètres > Configurations, onglet Recherche vectorielle, COM English Catalog -
+1. [Recherche > Thésaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo) - supprimez "Demo jumper" et "Demo office".
+2. [Paramètres > Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), onglet Recherche vectorielle, COM English Catalog -
    Utiliser en cas d'absence de résultat **désactivé**.
-3. Merchandising > Boosts - supprimez "Demo sale" ; `Boost "Tank dress"` : types de requête de
+3. [Merchandising > Boosts](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo) - supprimez "Demo sale" ; `Legacy - Tank products first, in Dresses and searches with dress` : types de requête de
    nouveau limités à **Category listing** et **Search result**.
-4. Merchandising > Catégories, catégorie de tête (**Default Category**) - Karena Halter Dress **désépinglée** (bouton **Détacher**).
-5. Merchandising > Catégories, **Default Category > Accessories > Jewelry** - Tri par défaut **Position**.
-6. Merchandising > Catégories, **Default Category > New Products** - Catégorie virtuelle **désactivée**, règle vidée.
-7. Recherche > Facettes, panneau Catégories, **Default Category > Accessories**, Marque - Affichage **Auto**, sans position.
-8. Paramètres, onglet Attributs - Marque, Affiché dans l'autocomplete **décoché**.
-9. Merchandising > Recommandations > Recommandations automatiques - supprimez "Demo related" et "Demo cross-sell".
+4. [Merchandising > Catégories](https://demo.gally.dev/admin/merchandize/categories), catégorie de tête (**Default Category**) - Karena Halter Dress **désépinglée** (bouton **Détacher**).
+5. [Merchandising > Catégories](https://demo.gally.dev/admin/merchandize/categories), **Default Category > Accessories > Jewelry** - Tri par défaut **Position**.
+6. [Merchandising > Catégories](https://demo.gally.dev/admin/merchandize/categories), **Default Category > New Products** - Catégorie virtuelle **désactivée**, règle vidée.
+7. [Recherche > Facettes](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=accessory_brand), panneau Catégories, **Default Category > Accessories**, Marque - Affichage **Auto**, sans position.
+8. [Paramètres, onglet Attributs](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=accessory_brand) - Marque, Affiché dans l'autocomplete **décoché**.
+9. [Merchandising > Recommandations > Recommandations automatiques](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo) - supprimez "Demo related" et "Demo cross-sell".
 10. Dans la boutique, videz le panier.
 11. Vérifiez à nouveau l'état de départ (Avant de commencer, étape 4).
 

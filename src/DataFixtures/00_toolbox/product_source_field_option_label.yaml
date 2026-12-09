@@ -2044,3 +2044,75 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_visibility_option_4'
         localized_catalog: '@toolbox_de'
         label: 'Katalog, Suche'
+    product_tbx_project_option_salle_de_bain_toolbox_fr:
+        source_field_option: '@product_tbx_project_option_salle_de_bain'
+        localized_catalog: '@toolbox_fr'
+        label: 'Salle de bain'
+    product_tbx_project_option_salle_de_bain_toolbox_en:
+        source_field_option: '@product_tbx_project_option_salle_de_bain'
+        localized_catalog: '@toolbox_en'
+        label: 'Bathroom'
+    product_tbx_project_option_salle_de_bain_toolbox_de:
+        source_field_option: '@product_tbx_project_option_salle_de_bain'
+        localized_catalog: '@toolbox_de'
+        label: 'Badezimmer'
+    product_tbx_project_option_peinture_toolbox_fr:
+        source_field_option: '@product_tbx_project_option_peinture'
+        localized_catalog: '@toolbox_fr'
+        label: 'Repeindre une pièce'
+    product_tbx_project_option_peinture_toolbox_en:
+        source_field_option: '@product_tbx_project_option_peinture'
+        localized_catalog: '@toolbox_en'
+        label: 'Paint a room'
+    product_tbx_project_option_peinture_toolbox_de:
+        source_field_option: '@product_tbx_project_option_peinture'
+        localized_catalog: '@toolbox_de'
+        label: 'Zimmer streichen'
+    product_tbx_project_option_jardin_toolbox_fr:
+        source_field_option: '@product_tbx_project_option_jardin'
+        localized_catalog: '@toolbox_fr'
+        label: 'Jardin & terrasse'
+    product_tbx_project_option_jardin_toolbox_en:
+        source_field_option: '@product_tbx_project_option_jardin'
+        localized_catalog: '@toolbox_en'
+        label: 'Garden & patio'
+    product_tbx_project_option_jardin_toolbox_de:
+        source_field_option: '@product_tbx_project_option_jardin'
+        localized_catalog: '@toolbox_de'
+        label: 'Garten & Terrasse'
+    product_tbx_project_option_electricite_toolbox_fr:
+        source_field_option: '@product_tbx_project_option_electricite'
+        localized_catalog: '@toolbox_fr'
+        label: 'Électricité'
+    product_tbx_project_option_electricite_toolbox_en:
+        source_field_option: '@product_tbx_project_option_electricite'
+        localized_catalog: '@toolbox_en'
+        label: 'Electrics'
+    product_tbx_project_option_electricite_toolbox_de:
+        source_field_option: '@product_tbx_project_option_electricite'
+        localized_catalog: '@toolbox_de'
+        label: 'Elektrik'
+    product_tbx_project_option_premier_logement_toolbox_fr:
+        source_field_option: '@product_tbx_project_option_premier_logement'
+        localized_catalog: '@toolbox_fr'
+        label: 'Premier logement'
+    product_tbx_project_option_premier_logement_toolbox_en:
+        source_field_option: '@product_tbx_project_option_premier_logement'
+        localized_catalog: '@toolbox_en'
+        label: 'First home'
+    product_tbx_project_option_premier_logement_toolbox_de:
+        source_field_option: '@product_tbx_project_option_premier_logement'
+        localized_catalog: '@toolbox_de'
+        label: 'Erste Wohnung'
+    product_tbx_project_option_atelier_bois_toolbox_fr:
+        source_field_option: '@product_tbx_project_option_atelier_bois'
+        localized_catalog: '@toolbox_fr'
+        label: 'Atelier bois'
+    product_tbx_project_option_atelier_bois_toolbox_en:
+        source_field_option: '@product_tbx_project_option_atelier_bois'
+        localized_catalog: '@toolbox_en'
+        label: 'Woodworking'
+    product_tbx_project_option_atelier_bois_toolbox_de:
+        source_field_option: '@product_tbx_project_option_atelier_bois'
+        localized_catalog: '@toolbox_de'
+        label: 'Holzwerkstatt'

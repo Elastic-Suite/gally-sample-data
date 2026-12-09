@@ -4,8 +4,8 @@
 
 An apparel shop: 433 products, almost all sold in several colours and sizes, one price list in
 euros, one catalog behind three shopfronts (`fashion_fr`, `fashion_en`, `fashion_de`). French is the
-reference language and works for search and suggestions. Use English for vector search: the model
-is English-first.
+reference language and works for search and suggestions. Vector search works best in English:
+the model is English-first. In French, keep to short phrases, as demo step 2.3 does.
 
 The demos are listed in [README.md](README.md).
 
@@ -45,7 +45,7 @@ Product counts from the fixtures; facets measured live on `fashion_en`.
 | `FIO-FRO-RC-001` | Robe courte en lin lavé Riviera | eight filters, the most of any product - 40 dresses tie |
 | `FIO-MAN-BC-001` | Perfecto en cuir d'agneau Rebel | 349.90 €, top of the range |
 | `FIO-LIN-CS-002` | String en microfibre Seconde Peau | 12.90 €, bottom of the range |
-| `FIO-FTP-BL-001` | Blouse en soie col lavallière Éléonore | related: 3 other tops (`BL-002`, `BL-003`, `BL-005`); cross-sell: cigarette trousers, pencil skirt, Diva 85 pumps, quilted bag `FIO-ACC-SM-002` |
+| `FIO-FTP-BL-001` | Blouse en soie col lavallière Éléonore | related: 6 other women's tops; in the cart: 8 bottoms; no upsell, at 89.90 € it is above the top tier of women's tops |
 | `FIO-FTP-BL-002` | Top fluide imprimé floral Printemps | on promotion, 39.90 € with 49.90 € struck through |
 | `FIO-FTP-BL-003` | Blouse à volants col montant Victoire | out of stock, so "add to cart" is disabled |
 | `FIO-FTP-TS-001` | T-shirt col rond basique coton bio | related and cross-sell rules, like the blouse |
@@ -67,47 +67,73 @@ Product counts from the fixtures; facets measured live on `fashion_en`.
 
 ## Recommendations in the shop
 
-Starting state, before demo steps 2.11-2.12, measured live on `fashion_fr` on 2026-12-03. The links
+Starting state, before demo steps 2.11-2.12, measured live on `fashion_fr` on 2026-12-09. The links
 open the French shop (`fashion_fr`); the same SKUs give the same products, translated, in
-`fashion_en` and `fashion_de`. In French the strips are titled "Vous aimerez aussi" (product page)
-and "Complète bien votre panier" (cart); in English "You May Also Like" and "Goes well with your
-cart".
+`fashion_en` and `fashion_de`. The strips are titled:
 
-The product page asks for related products and falls back to cross-sell, up to 6. The cart asks
-for the cross-sell of every product in it and merges the lists, up to 8. Upsell is never asked for.
+| Strip | French | English |
+|---|---|---|
+| Product page, related | Dans le même esprit | In the same spirit |
+| Product page, upsell | Pièces d'exception | Statement pieces |
+| Cart | Pour compléter la tenue | Complete the look |
 
-Every rule links one source SKU to a fixed list of SKUs. 69 of 433 products show a strip on their
-page, 49 in the cart.
+The product page asks for related products and falls back to cross-sell, up to 6, then for
+upsell, up to 6, in a second strip. The cart asks for the cross-sell of every product in it and
+merges the lists, up to 8.
+
+The rules work on categories and price, not on lists of products, so a product added later is
+covered too. They work on sections (Femme > Hauts, Homme > Bas, Chaussures...), which keep women's
+and men's clothes apart:
+
+- **Related:** the same family first, for 8 families of bags and accessories, where a section
+  mixes things that do not replace each other. Then the same section.
+- **Cross-sell:** 13 outfit pairings, such as women's tops to bottoms, belts and handbags, or
+  dresses to pumps, sandals, handbags and jewellery.
+- **Upsell:** the same section, in two price tiers. The most expensive products of a section get
+  no upsell.
+
+Targets keep in-stock products only, in a fixed order. All 433 products show a strip on their
+page, 344 an upsell, and 343 show a strip in the cart.
 
 | Where | Open or add | What shows | Why |
 |---|---|---|---|
-| Product page | [Blouse en soie col lavallière Éléonore](https://demo.gally.dev/example/fashion_fr/product/FIO-FTP-BL-001) (`FIO-FTP-BL-001`) | related, 3: Top fluide imprimé floral Printemps, Blouse à volants col montant Victoire (out of stock, still shown), Top à épaules dénudées Capri | related-product rule of `FIO-FTP-BL-001`; its cross-sell waits for the cart |
-| Product page, fallback | [Top fluide imprimé floral Printemps](https://demo.gally.dev/example/fashion_fr/product/FIO-FTP-BL-002) (`FIO-FTP-BL-002`) | cross-sell, 4: Jean skinny taille haute Power Stretch, Sandale à talon cuir Eleganza, Foulard carré en soie 90x90 Floral, Collier sautoir à pendentif géométrique Statement | no related rule, so the page falls back to the cross-sell rule of `FIO-FTP-BL-002` |
-| Cart | add the blouse `FIO-FTP-BL-001` | cross-sell, 4: Pantalon cigarette 7/8 en crêpe Bureau, Jupe crayon en crêpe Bureau Chic, Escarpin classique cuir noir Diva 85, Sac bandoulière matelassé chaîne dorée Luxe | cross-sell rule of `FIO-FTP-BL-001` - not the 3 tops of its product page |
-| Cart, two products | add the blouse and the top `FIO-FTP-BL-002` | 8: the blouse's 4, then the top's 4 | both cross-sell rules, merged and cut at 8 |
+| Product page | [Blouse en soie col lavallière Éléonore](https://demo.gally.dev/example/fashion_fr/product/FIO-FTP-BL-001) (`FIO-FTP-BL-001`) | related, 6 tops: Top fluide imprimé floral Printemps, Top cache-cœur en jersey Milano, Top à épaules dénudées Capri, Blouse satinée Lumière col V, Top péplum en crêpe Alma, Blouse en lin lavé Côte d'Azur. No upsell | section rule of Femme > Hauts. At 89.90 € the blouse is above the top tier of the section (70 €) |
+| Product page, with upsell | [T-shirt col V coton pima](https://demo.gally.dev/example/fashion_fr/product/FIO-FTP-TS-002) (`FIO-FTP-TS-002`) | related, 6 tops, starting with the blouse Éléonore. Upsell, 6: the blouse Éléonore, Blouse satinée Lumière col V, Blouse en lin lavé Côte d'Azur, Top asymétrique drapé Soir, Chemisier en popeline blanche classique Hélène, Chemisier oversize en coton rayé Marin | section rule; upsell of women's tops from 50 € |
+| Product page, section fallback | [Collant opaque 80 deniers Everyday](https://demo.gally.dev/example/fashion_fr/product/FIO-LIN-CC-001) (`FIO-LIN-CC-001`) | related, 6 bras, from Soutien-gorge triangle en dentelle florale Poème to Soutien-gorge bustier en dentelle Couture. Upsell, 6: two bras and four pieces of nightwear | tights have no rule of their own, so the Lingerie & Homewear rule fills the strip. It is the "before" of demo step 2.11 |
+| Cart | add the blouse `FIO-FTP-BL-001` | cross-sell, 8 bottoms: Pantalon cigarette 7/8 en crêpe Bureau, Pantalon palazzo fluide Liberté, Pantalon cargo large poches latérales Scout, Pantalon habillé à pinces Tailleur, Jogging en molleton premium Détente, Pantalon flare taille haute années 70 Retro, Pantalon en cuir vegan Rebel, Jean skinny taille haute Power Stretch | pairing of women's tops. The bottoms come first in its fixed order and take the 8 places, so belts and handbags do not show |
 
-- **No recommendation:** [Collant opaque 80 deniers Everyday](https://demo.gally.dev/example/fashion_fr/product/FIO-LIN-CC-001) (`FIO-LIN-CC-001`) has no rule, so neither its page nor a cart holding it shows a strip.
-  It is the "before" of demo step 2.11.
-- **Upsell:** not shown anywhere - the shop never asks for it. 54 of the 61 upsell rules are on
-  products with no other rule, which therefore show nothing: `FIO-FTP-TS-002` (T-shirt col V coton
-  pima) has an upsell to the blouse Éléonore and the chemisier Hélène, visible only in the back office.
+- **No cart strip:** capes and ponchos have no active cross-sell: their
+  demo rule ships disabled. A cart holding only
+  [Cape en laine mélangée Élégance](https://demo.gally.dev/example/fashion_fr/product/FIO-MAN-CP-001)
+  (`FIO-MAN-CP-001`) shows no strip. It is the "before" of demo step 2.12.
+- **The same product in two strips:** the T-shirt's related and upsell strips share the blouse
+  Éléonore. A rule cannot leave out what another strip already shows.
 
 ## Merchandising configured
 
 - **Boosts**
-  - "Promotions en tête" - active, +100, all three shopfronts. Lifts products on sale on searches
+  - "fio - sale items first, in Dresses & Jumpsuits and searches with robe or dress" - active, +100, all three shopfronts. Lifts products on sale on searches
     containing `robe` or `dress`, and in `cat_fio_16`. Switched off, `dress` becomes a flat,
     mixed order.
-  - "LuxeLine en tête" - inactive, +80, brand = LuxeLine (41 of 433 products), on any search.
+  - "Demo fio 2.4 - LuxeLine first, on every search" - inactive, +80, brand = LuxeLine (41 of 433 products), on any search.
     Switched on: `leather` gets five LuxeLine products in the top 5; `dress` and `coat` do not
     change, because no LuxeLine dress exists.
+  - "Demo fio 2.5 - new products first, on every search" - inactive, +100, Nouveauté = true,
+    `fashion_fr` only, on any search. Shipped disabled for demo step 2.5.
 - **Thesaurus**
   - synonyms, one thesaurus per shopfront: `chandail` = `pull` (fr), `sweater` = `jumper` (en), `portemonnaie` = `geldbörse` (de)
   - expansion `veste` -> `manteau`, `trench` (`fashion_fr` only, one way)
+  - disabled, for demo steps 2.1 and 2.2 (`fashion_fr` only): "Demo fio 2.1 (fr) - futal = pantalon",
+    and the expansion "Demo fio 2.2 (fr) - réveillon also finds soirée, sequins, paillettes, fourreau,
+    taffetas"
 - **Rule-built (virtual) categories** - none.
-- **Recommenders** - 52 related, 49 cross-sell, 61 upsell, one per product, all rules set by hand.
-  The storefront shows related ("You May Also Like") and cross-sell (cart), not upsell. When related
-  is empty, the product page falls back to cross-sell.
+- **Recommenders** - 56 active rules on categories and price, for the three shopfronts. The
+  storefront shows all three kinds.
+  - related: 8 family rules, priority 10, then 12 section rules, priority 100
+  - cross-sell: 13 outfit pairings
+  - upsell: 23 rules, two price tiers per section (one for Homme > Manteaux & Vestes, 8 products)
+  - disabled, for demo steps 2.11 and 2.12 (`fashion_fr` only, priority 0): related Collants &
+    Chaussettes to the same category, cross-sell Capes & Ponchos to Chapeaux & Bonnets
 - **Autocomplete attributes** - `fio_color`, `fio_fabric`, `fio_brand`. "Dress length" is not
   flagged.
 - **Vector search** - the vector search page offers suggested queries measured on this shop: the
@@ -119,8 +145,9 @@ page, 49 in the cart.
 - No sortable product specification. The sort list offers relevance, name, price, availability and
   creation date, plus Accessory_brand and Date_of_manufacture, raw labels from another shop.
 - No rule-built category. Toolbox Bricolage and Le livre & le lièvre each have one.
-- Recommendations are rules, not learned from tracking data. A product without a rule shows no
-  strip. The 61 upsell rules are not shown anywhere.
+- Recommendations are rules on categories and price, not learned from tracking data. They come
+  in a fixed order: tights show bras, and a blouse's cart shows only bottoms. A rule cannot say
+  "the same brand" or "more expensive than this product".
 - Some SKUs carry a different product name per language, with the same price, stock and category:
   `FIO-FTP-BL-002` is "Top fluide imprimé floral Printemps" in French and "Cold shoulder V-neck top
   Grace" in English; `FIO-FTP-BL-003` is "Blouse à volants col montant Victoire" and "Sheer chiffon
@@ -132,8 +159,8 @@ page, 49 in the cart.
 
 Figures carried over from the earlier demo script (measurement date not recorded). Facets, boosts,
 suggestions and recommenders of `fashion_en` / `fashion_fr` checked live on 2026-11-02. Category
-counts, thesaurus and recommender counts recounted from the fixtures
-(`src/DataFixtures/01_fashion/`).
+counts and thesaurus recounted from the fixtures (`src/DataFixtures/01_fashion/`); recommender
+counts, coverage and the recommendation examples measured on 2026-12-09.
 
 **Measured live on 2026-11-27**, on a fresh load of this branch:
 
@@ -147,6 +174,6 @@ counts, thesaurus and recommender counts recounted from the fixtures
   Boosts, thesauri, recommenders and vector search need the premium bundles.
 - A figure is **expected** (read from the fixtures in `src/DataFixtures/01_fashion/`) unless this
   section says it was **measured** live, with its date.
-- Measure on a fresh load, or after the demo guide's Reset section. What the demo creates live
-  (thesauri, boosts and settings named in its steps) is not in the committed data, and it changes
-  search results.
+- Measure on a fresh load, or after the demo guide's Reset section. What the demo changes live
+  (the "Demo fio 2.x" items it enables, and the settings named in its steps) changes search results.
+  The "Demo fio 2.x" items ship disabled.

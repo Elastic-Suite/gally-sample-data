@@ -423,9 +423,9 @@ Gally\Category\Entity\Category:
         level: 3
         path: cat_tbx_1/cat_tbx_76/cat_tbx_84
     # A virtual category: no product is assigned to it, the rule on its configuration below
-    # decides what it holds. `any` because the two conditions never meet on one product - a tool
-    # carries tbx_cordless, a battery carries tbx_battery_voltage - so the category gathers the
-    # 32 cordless tools and the 13 18V batteries that go with them into one page of 45.
+    # decides what it holds. "Renover sa salle de bain" gathers every product whose project
+    # (tbx_project) includes the bathroom: plumbing, sealants, wet-room paint, tile bits, sealed
+    # lights, fixings and gloves - 38 products from 7 universes the tree keeps apart.
     cat_tbx_85:
         id: cat_tbx_85
         parentId: cat_tbx_1
@@ -1955,25 +1955,25 @@ Gally\Category\Entity\Category\Configuration:
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_fr'
         useNameInProductSearch: false
-        name: 'Univers 18V sans fil'
+        name: 'Rénover sa salle de bain'
         isVirtual: true
-        virtualRule: <strval('{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"tbx_cordless","operator":"eq","attribute_type":"boolean","value":true},{"type":"attribute","field":"tbx_battery_voltage","operator":"eq","attribute_type":"select","value":"18v"}]}')>
+        virtualRule: <strval('{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"tbx_project","operator":"eq","attribute_type":"select","value":"salle-de-bain"}]}')>
     config_cat_tbx_85_toolbox_en:
         category: '@cat_tbx_85'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_en'
         useNameInProductSearch: false
-        name: '18V cordless range'
+        name: 'Bathroom makeover'
         isVirtual: true
-        virtualRule: <strval('{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"tbx_cordless","operator":"eq","attribute_type":"boolean","value":true},{"type":"attribute","field":"tbx_battery_voltage","operator":"eq","attribute_type":"select","value":"18v"}]}')>
+        virtualRule: <strval('{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"tbx_project","operator":"eq","attribute_type":"select","value":"salle-de-bain"}]}')>
     config_cat_tbx_85_toolbox_de:
         category: '@cat_tbx_85'
         catalog: '@toolbox'
         localizedCatalog: '@toolbox_de'
         useNameInProductSearch: false
-        name: '18V Akku-Welt'
+        name: 'Badsanierung'
         isVirtual: true
-        virtualRule: <strval('{"type":"combination","operator":"any","value":"true","children":[{"type":"attribute","field":"tbx_cordless","operator":"eq","attribute_type":"boolean","value":true},{"type":"attribute","field":"tbx_battery_voltage","operator":"eq","attribute_type":"select","value":"18v"}]}')>
+        virtualRule: <strval('{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"tbx_project","operator":"eq","attribute_type":"select","value":"salle-de-bain"}]}')>
     config_cat_tbx_86_toolbox_fr:
         category: '@cat_tbx_86'
         catalog: '@toolbox'

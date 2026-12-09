@@ -740,7 +740,7 @@ Gally\Category\Entity\Category\Configuration:
         catalog: '@papershop'
         localizedCatalog: '@papershop_fr'
         useNameInProductSearch: false
-        name: 'Polars & imaginaire'
+        name: 'Suspense & imaginaire'
     config_cat_llv_25_papershop_en:
         category: '@cat_llv_25'
         catalog: '@papershop'
@@ -1263,15 +1263,21 @@ Gally\Category\Entity\Category\Configuration:
         localizedCatalog: '@papershop_fr'
         useNameInProductSearch: false
         name: 'Fabriqué en France'
+        isVirtual: false
+        virtualRule: <strval('{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"llv_origin","operator":"eq","attribute_type":"select","value":"france"}]}')>
     config_cat_llv_55_papershop_en:
         category: '@cat_llv_55'
         catalog: '@papershop'
         localizedCatalog: '@papershop_en'
         useNameInProductSearch: false
         name: 'Made in France'
+        isVirtual: false
+        virtualRule: <strval('{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"llv_origin","operator":"eq","attribute_type":"select","value":"france"}]}')>
     config_cat_llv_55_papershop_de:
         category: '@cat_llv_55'
         catalog: '@papershop'
         localizedCatalog: '@papershop_de'
         useNameInProductSearch: false
         name: 'Hergestellt in Frankreich'
+        isVirtual: false
+        virtualRule: <strval('{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"llv_origin","operator":"eq","attribute_type":"select","value":"france"}]}')>

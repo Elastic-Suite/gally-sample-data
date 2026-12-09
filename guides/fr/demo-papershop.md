@@ -37,10 +37,12 @@ Le guide a quatre parties :
    pixels** : plus étroite, le popup de recherche passe en onglets (Produits, Blog, Suggestions) et
    ne montre que l'onglet Produits tant qu'on n'en clique pas un autre.
 4. Vérifiez l'état de départ dans la boutique :
-   - chercher `rame` - **0 résultat**
+   - chercher `polar` - **0 résultat**
+   - [Recherche > Thésaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20llv%202.1) : "Demo llv 2.1 (fr) - polar = policier" est **désactivé**
    - chercher `rentrée` - **0 résultat**
-   - chercher `siège de bureau` - **0 résultat**
+   - chercher `aménager mon bureau` - **0 résultat**
    - la rangée "Notre sélection" de la page d'accueil commence par Crayon graphite Tourbière
+   - les règles "Demo" préparées des étapes 2.2, 2.5, 2.11 et 2.12 sont **désactivées** : [Thésaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20llv), [Boosts](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20llv), [Recommandations](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20llv)
 
    Si l'un de ces points diffère, une démo précédente n'a pas été annulée. Passez d'abord par
    [Remise à zéro](#remise-à-zéro).
@@ -76,18 +78,18 @@ office peut changer l'un et pas l'autre.
 | Étape | Où | Action | Ce que voit le public |
 |---|---|---|---|
 | [1](#partie-1---le-back-office) | back office | parcourir les menus | où se trouve chaque réglage |
-| [2.1](#21-créer-un-synonyme) | back office | créer un synonyme | 0 résultat devient 7 |
-| [2.2](#22-créer-une-expansion) | back office | créer une expansion | 0 résultat devient 46 |
-| [2.3](#23-répondre-aux-recherches-que-personne-na-prévues) | back office | activer la recherche vectorielle sans résultat | une phrase trouve des chaises de bureau |
-| [2.4](#24-activer-un-boost-préparé) | back office | activer un boost préparé | une marque prend la tête |
-| [2.5](#25-créer-un-boost) | back office | créer un boost | les livres en promotion prennent la tête |
+| [2.1](#21-activer-un-synonyme) | back office | activer le synonyme de la première recherche sans résultat | 0 résultat devient 5 |
+| [2.2](#22-activer-une-expansion-préparée) | back office | activer une expansion préparée | 0 résultat devient 46 |
+| [2.3](#23-répondre-aux-recherches-que-personne-na-prévues) | back office | activer la recherche vectorielle sans résultat | une phrase trouve des bureaux |
+| [2.4](#24-activer-un-boost-préparé) | back office | activer un boost préparé | les exclusivités prennent la tête |
+| [2.5](#25-activer-un-boost-de-promotions-préparé) | back office | activer un boost de promotions préparé | les livres en promotion prennent la tête |
 | [2.6](#26-épingler-un-produit-sur-la-page-daccueil) | back office | épingler un produit | la page d'accueil change |
 | [2.7](#27-changer-le-tri-par-défaut-dune-catégorie) | back office | changer le tri par défaut d'une catégorie | la catégorie s'ouvre par prix |
 | [2.8](#28-forcer-une-facette-et-la-mettre-en-premier) | back office | forcer une facette et la déplacer | un filtre masqué apparaît en premier |
 | [2.9](#29-ajouter-un-attribut-à-la-barre-de-recherche) | back office | ajouter un attribut à l'autocomplétion | une nouvelle section dans la barre de recherche |
 | [2.10](#210-rendre-une-catégorie-virtuelle) | back office | rendre une catégorie virtuelle | une catégorie vide reçoit 92 produits |
-| [2.11](#211-créer-des-produits-associés-pour-toute-une-catégorie) | back office | créer des produits associés pour une catégorie | chaque classique montre d'autres classiques |
-| [2.12](#212-créer-un-cross-sell-pour-le-panier) | back office | créer un cross-sell entre catégories | tout stylo plume suggère des encres |
+| [2.11](#211-activer-des-produits-associés-préparés-pour-toute-une-catégorie) | back office | activer des produits associés préparés pour une catégorie | chaque classique montre d'autres classiques |
+| [2.12](#212-activer-un-cross-sell-préparé-pour-le-panier) | back office | activer un cross-sell préparé entre catégories | tout stylo plume suggère des encres |
 | [3.1](#31-des-filtres-qui-suivent-la-catégorie) | boutique | ouvrir quatre catégories | des filtres différents dans chacune, sans réglage |
 | [3.2](#32-des-compteurs-qui-restent-complets) | boutique | cocher une marque | des compteurs qui restent complets |
 | [3.3](#33-fautes-de-frappe-et-mots-qui-se-prononcent-pareil) | boutique | chercher avec des fautes | les bons produits malgré tout |
@@ -103,25 +105,25 @@ office peut changer l'un et pas l'autre.
 Environ 3 minutes, back office seulement. Ne changez rien pour l'instant : nommez chaque zone, et
 dites quelle étape de la partie 2 l'utilisera.
 
-1. **Analyse** - ce que font les acheteurs dans la boutique : **Résultats** et **Utilisation de la
-   recherche**. On y revient en partie 4.
+1. **Analyse** - ce que font les acheteurs dans la boutique : [**Résultats**](https://demo.gally.dev/admin/analyze/results) et [**Utilisation de la
+   recherche**](https://demo.gally.dev/admin/analyze/search_usage). On y revient en partie 4.
 2. **Merchandising** - ce que voit l'acheteur, et dans quel ordre :
-   - **Catégories** : l'arbre des catégories, l'ordre des produits, le tri par défaut, et les
+   - [**Catégories**](https://demo.gally.dev/admin/merchandize/categories) : l'arbre des catégories, l'ordre des produits, le tri par défaut, et les
      catégories construites par une règle (étapes 2.6, 2.7, 2.10).
-   - **Recommandations** : produits associés et suggestions du panier (étapes 2.11, 2.12).
-   - **Boosts** : des règles qui font monter certains produits dans les résultats de recherche
+   - [**Recommandations**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid) : produits associés et suggestions du panier (étapes 2.11, 2.12).
+   - [**Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid) : des règles qui font monter certains produits dans les résultats de recherche
      (étapes 2.4, 2.5).
 3. **Recherche** - comment une recherche est comprise et filtrée :
-   - **Configuration > Attributs** : la page **Attributs recherchables**, combien compte chaque attribut dans
+   - [**Configuration > Attributs**](https://demo.gally.dev/admin/search/configuration/attributes) : la page **Attributs recherchables**, combien compte chaque attribut dans
      une recherche, et comment son texte est lu (encadré de l'étape 2.9).
-   - **Facettes** : quels filtres s'affichent, dans quelle catégorie, dans quel ordre (étape 2.8).
-   - **Thésaurus** : synonymes et expansions (étapes 2.1, 2.2).
-   - **Recherche vectorielle** : quels attributs alimentent la recherche vectorielle (encadré de
+   - [**Facettes**](https://demo.gally.dev/admin/search/facets) : quels filtres s'affichent, dans quelle catégorie, dans quel ordre (étape 2.8).
+   - [**Thésaurus**](https://demo.gally.dev/admin/search/thesaurus/grid) : synonymes et expansions (étapes 2.1, 2.2).
+   - [**Recherche vectorielle**](https://demo.gally.dev/admin/search/vector) : quels attributs alimentent la recherche vectorielle (encadré de
      l'étape 2.3).
 4. **Paramètres** - le comportement de toute la boutique :
-   - **Attributs** : quels attributs sont recherchables, triables, ou affichés dans
+   - [**Attributs**](https://demo.gally.dev/admin/settings/attributes) : quels attributs sont recherchables, triables, ou affichés dans
      l'autocomplete (étape 2.9, encadré de l'étape 2.7).
-   - **Configurations** : la recherche vectorielle en cas d'absence de résultat (étape 2.3), et
+   - [**Configurations**](https://demo.gally.dev/admin/settings/configurations) : la recherche vectorielle en cas d'absence de résultat (étape 2.3), et
      les réglages de pertinence de l'étape 3.3.
 
 Il n'y a pas de sélecteur de catalogue pour tout le back office : chaque écran a le sien. Il
@@ -144,7 +146,7 @@ Chaque étape suit le même schéma :
 
 N'annulez pas le changement : l'étape suivante s'appuie dessus.
 
-### 2.1 Créer un synonyme
+### 2.1 Activer un synonyme
 
 > [!NOTE]
 > 💡 **En bref**
@@ -154,18 +156,16 @@ N'annulez pas le changement : l'étape suivante s'appuie dessus.
 > - **L'impact :** Moins de recherches sans résultat, sans toucher aux données produit.
 > - **À dire :** "Vos clients ne parlent pas la langue de votre catalogue. Un synonyme, et l'impasse devient une vente."
 
-1. **Avant :** cherchez `rame` - **0 résultat**. Les acheteurs disent rame, le catalogue dit
-   ramette. Les deux mots désignent le même paquet de papier.
-2. **Back office :** allez dans **Recherche > Thésaurus**, cliquez **Créer thésaurus**.
-3. Remplissez :
-   - Nom : au choix, par exemple "Demo rame"
-   - Actif : oui
-   - Type de contexte : **Catalog localisé**, puis Catalogue(s) localisé(s) : Le livre & le lièvre France
-   - Type de thésaurus : **Synonyme**
-   - Synonymes : `rame`, `ramette`
-4. Cliquez **Créer**.
-5. **Après :** cherchez `rame` - **7 résultats**, les sept ramettes de papier. Cherchez `ramette` -
-   les mêmes 7, dans le même ordre.
+1. **Avant :** cherchez `polar` - **0 résultat**. Les acheteurs disent polar, le catalogue dit
+   roman policier. Les deux mots désignent le même genre de livre.
+2. **Back office :** ouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage), choisissez Le livre & le
+   lièvre France. Dans **Recherches sans résultat**, `polar` est en tête : 7 sessions. Dites :
+   "Voilà la vente perdue la plus fréquente de la boutique."
+3. Cliquez **Créer un thésaurus** sous le tableau. La liste des thésaurus s'ouvre. Le synonyme
+   **Demo llv 2.1 (fr) - polar = policier** est déjà préparé, mais désactivé.
+4. Ouvrez-le, mettez **Actif** sur oui, enregistrez.
+5. **Après :** cherchez `polar` - **5 résultats**, les cinq romans policiers. Cherchez `policier` -
+   les mêmes 5, dans le même ordre.
 
 **À souligner :**
 
@@ -177,9 +177,10 @@ N'annulez pas le changement : l'étape suivante s'appuie dessus.
   expansion - étape suivante.
 - N'utilisez pas un thésaurus pour traduire (`pen` = `stylo`). Chaque langue a son propre
   catalogue et son propre thésaurus.
-- Le thésaurus compare le mot exact : `rames`, au pluriel, ne trouve toujours rien.
+- Le thésaurus compare le mot exact : `polars`, au pluriel, ne trouve toujours rien. Cherchez un
+  seul mot : `un polar` ne trouve rien non plus, car tous les mots de la recherche doivent correspondre.
 
-### 2.2 Créer une expansion
+### 2.2 Activer une expansion préparée
 
 > [!NOTE]
 > 💡 **En bref**
@@ -190,15 +191,14 @@ N'annulez pas le changement : l'étape suivante s'appuie dessus.
 > - **À dire :** "Vous décidez ce qu'un mot large veut dire chez vous. Un terme, et toute une saison répond."
 
 1. **Avant :** cherchez `rentrée` - **0 résultat**.
-2. **Back office :** **Recherche > Thésaurus**, cliquez **Créer thésaurus**.
-3. Remplissez :
-   - Nom : "Demo rentrée", Actif : oui
-   - Type de contexte : Catalog localisé, puis Catalogue(s) localisé(s) : Le livre & le lièvre France
+2. **Back office :** [**Recherche > Thésaurus**](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20llv%202.2). Ouvrez **"Demo llv 2.2 (fr) - rentrée also finds cahier, crayon, stylo, agenda"**. Il est
+   livré désactivé. Il est réglé ainsi :
+   - Type de contexte : Catalog localisé, Catalogue(s) localisé(s) : Le livre & le lièvre France
    - Type de thésaurus : **Expansion**
    - Terme de référence : `rentrée`
    - Termes étendus : `cahier`, `crayon`, `stylo`, `agenda`
-4. Cliquez **Créer**.
-5. **Après :** cherchez `rentrée` - **46 résultats**, tous de la papeterie : les crayons d'abord,
+3. Cochez **Actif**. Enregistrer.
+4. **Après :** cherchez `rentrée` - **46 résultats**, tous de la papeterie : les crayons d'abord,
    puis agendas, cahiers, carnets, encres, stylos. `rentree` sans accent marche aussi.
 
 **À souligner :** une expansion va dans un seul sens. `rentrée` ramène les cahiers ; `cahier` ne
@@ -207,7 +207,7 @@ large les mots plus précis.
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> Dans **Merchandising > Catégories**, une catégorie a le réglage **Nom de la catégorie
+> Dans [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories), une catégorie a le réglage **Nom de la catégorie
 > cherchable**. Aujourd'hui `policier` ne trouve rien, alors que la catégorie existe. Avec ce
 > réglage et une réindexation, le nom de la catégorie deviendrait un mot de recherche et les romans
 > policiers reviendraient.
@@ -222,14 +222,14 @@ large les mots plus précis.
 > - **L'impact :** La page sans résultat disparaît presque, sans liste de mots à entretenir.
 > - **À dire :** "Quand les mots ne correspondent pas, Gally cherche par le sens. L'acheteur ne tombe jamais sur une page vide."
 
-1. **Avant :** cherchez `siège de bureau` - **0 résultat**. Pareil pour `meubler un bureau` et
-   `histoire de détective`.
-2. **Back office :** allez dans **Paramètres > Configurations**, onglet **Recherche vectorielle**.
+1. **Avant :** cherchez `aménager mon bureau` - **0 résultat**. Pareil pour
+   `organiser son planning` et `histoire de détective`.
+2. **Back office :** allez dans [**Paramètres > Configurations**](https://demo.gally.dev/admin/settings/configurations/vector_search), onglet **Recherche vectorielle**.
 3. Dans **La configuration s'applique à:**, choisissez Le livre & le lièvre France.
 4. Activez **Utiliser en cas d'absence de résultat**. Cliquez **Enregistrer**.
 5. **Après :**
-   - `siège de bureau` - les chaises de bureau en tête
-   - `meubler un bureau` - les bureaux assis-debout en tête
+   - `aménager mon bureau` - les bureaux en tête, puis une lampe et une chaise de bureau
+   - `organiser son planning` - les agendas en tête
    - `histoire de détective` - Histoires extraordinaires, Nouvelles histoires extraordinaires, puis
      un Sherlock Holmes
 
@@ -239,14 +239,14 @@ thésaurus couvre les mots qu'on attend ; ceci couvre ceux auxquels on n'a pas p
 **Attention :**
 
 - N'utilisez que ces trois phrases. D'autres donnent des premiers résultats étranges.
-- Le compteur affiche environ 100 produits, classés par proximité : c'est la **Valeur K** du même
+- Le compteur affiche exactement 100 produits, classés par proximité : c'est la **Valeur K** du même
   formulaire, pas un nombre de produits pertinents. Parlez de la première ligne, pas du nombre.
 - À partir d'ici, aucune recherche n'affiche "0 résultat". Toutes les étapes qui partent de 0
   viennent avant celle-ci.
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> Dans **Recherche > Recherche vectorielle**, les colonnes **Vectorisable** et **Prompt**
+> Dans [**Recherche > Recherche vectorielle**](https://demo.gally.dev/admin/search/vector), les colonnes **Vectorisable** et **Prompt**
 > choisissent quels attributs alimentent la recherche vectorielle, et le texte que Gally construit
 > à partir d'eux. N'y cochez rien : une case est enregistrée tout de suite.
 
@@ -255,23 +255,29 @@ thésaurus couvre les mots qu'on attend ; ceci couvre ceux auxquels on n'a pas p
 > [!NOTE]
 > 💡 **En bref**
 >
-> - **Le problème :** Une campagne ou un accord avec une marque demande de mettre certains produits en avant, à une date donnée.
+> - **Le problème :** Le marchand veut que ses exclusivités se voient en premier, à partir d'une date donnée.
 > - **Ce que ça fait :** Une règle de boost préparée à l'avance, activée d'un clic.
 > - **L'impact :** Les campagnes démarrent et s'arrêtent à l'heure, sans retravail.
 > - **À dire :** "Préparez votre campagne à l'avance, activez-la le jour J, coupez-la après."
 
-1. **Avant :** cherchez `cahier`. Cahier piqué Bastide est 4e, Cahier piqué Colombage 6e.
-2. **Back office :** **Merchandising > Boosts**. Ouvrez **"Reliure du Nord en tête"**. Il est livré
-   désactivé.
+1. **Avant :** cherchez `carnet`. Deux carnets portent le badge noir **Exclusivité** : Carnet de
+   croquis Pigeonnier est 4e, Carnet de croquis Vasque 8e.
+2. **Back office :** [**Merchandising > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20llv%202.4). Ouvrez **"Demo llv 2.4 - exclusives first, on every search"**. Il est
+   livré désactivé. Sa règle porte sur l'attribut **Exclusivité**.
 3. Cochez **Actif**. Enregistrer.
-4. **Après :** cherchez `cahier` - les deux cahiers Reliure du Nord sont 1er et 2e.
-5. Cherchez `carnet` - Carnet de croquis Pigeonnier passe de la 4e place à la 1re.
+4. **Après :** cherchez `carnet` - les deux carnets exclusifs sont 1er et 2e.
+5. Cherchez `stylo` - Stylo plume Marelle, exclusif, passe de la 5e place à la 1re.
 
-**À souligner :** une règle peut attendre, désactivée ou datée, et passer en ligne au bon moment.
+**À souligner :**
 
-**Attention :** utilisez `cahier`, pas `papier` - sur `papier` les huit premiers ne changent pas.
+- Une règle peut attendre, désactivée ou datée, et passer en ligne au bon moment.
+- Le badge de la boutique et la règle du boost lisent le même attribut. Le marchand marque un
+  produit comme exclusif, et les deux suivent.
 
-### 2.5 Créer un boost
+**Attention :** ce boost s'applique à toute recherche. Sur `krayon` (étape 3.3), les deux carnets
+exclusifs passent aussi devant les crayons.
+
+### 2.5 Activer un boost de promotions préparé
 
 > [!NOTE]
 > 💡 **En bref**
@@ -281,27 +287,25 @@ thésaurus couvre les mots qu'on attend ; ceci couvre ceux auxquels on n'a pas p
 > - **L'impact :** Les priorités commerciales se voient dans chaque liste de résultats, sans trier chacune à la main.
 > - **À dire :** "La pertinence décide ce qui correspond. Vous décidez ce qui passe en premier."
 
-1. **Avant :** cherchez `édition` - 69 livres. Trois des huit premiers portent le badge de
-   promotion : Les Confessions 2e, Les Misérables 6e, Voyage en Italie 7e.
-2. **Back office :** allez dans **Merchandising > Boosts**, cliquez **Créer boost**.
-3. Remplissez :
-   - Nom : "Demo promotions", Actif : oui
-   - Catalogue(s) localisé(s) : Le livre & le lièvre France
+1. **Avant :** cherchez `édition` - 69 livres. Un seul des huit premiers porte le badge de
+   promotion : Les Confessions, 6e.
+2. **Back office :** [**Merchandising > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20llv%202.5). Ouvrez **"Demo llv 2.5 - promotions first, on every search"**. Il est
+   livré désactivé. Il est réglé ainsi :
+   - Catalogue(s) localisé(s) : Le livre & le lièvre France, Le livre & le lièvre English, Le livre & le lièvre Deutschland
    - Type de requête : **Search result**, Tous les termes de recherches
-   - Règle virtuelle : **Ajouter une condition > Condition attribut**, **Promotion** est égal
-     **vrai**
+   - Règle virtuelle : **Condition attribut**, **Promotion** est égal **vrai**
    - Modèle : **Constante**, Valeur du boost (%) : 100
-4. Cliquez **Créer**.
-5. **Après :** cherchez `édition` - **les huit** premiers livres sont en promotion : Les
+3. Cochez **Actif**. Enregistrer.
+4. **Après :** cherchez `édition` - **les huit** premiers livres sont en promotion : Les
    Confessions, Les Misérables, Voyage en Italie, Le Voyage du Beagle, et d'autres.
-6. Cherchez `bureau` - les bureaux en promotion passent devant aussi.
+5. Cherchez `bureau` - les bureaux en promotion passent devant aussi.
 
 **À souligner :**
 
-- Le formulaire a un bloc **Preview** : choisissez le catalogue localisé et un terme de recherche,
-  puis cliquez **Prévisualiser** pour vérifier la règle avant de l'enregistrer.
-- Les boosts s'additionnent. Le boost Reliure du Nord de l'étape 2.4 est toujours actif : un
-  cahier Reliure du Nord en promotion reçoit les deux.
+- La page d'édition a un bloc **Preview** : choisissez le catalogue localisé et un terme de recherche,
+  puis cliquez **Prévisualiser** pour vérifier la règle avant de l'activer.
+- Les boosts s'additionnent. Le boost des exclusivités de l'étape 2.4 est toujours actif : un
+  produit exclusif en promotion recevrait les deux.
 - Le popup de la barre de recherche n'est pas concerné. C'est un type de requête à part,
   **Autocomplete**.
 
@@ -317,7 +321,7 @@ thésaurus couvre les mots qu'on attend ; ceci couvre ceux auxquels on n'a pas p
 
 1. **Avant :** la rangée "Notre sélection" de la page d'accueil montre Crayon graphite Tourbière,
    Roller Lucarne, Roller Colline.
-2. **Back office :** allez dans **Merchandising > Catégories**.
+2. **Back office :** allez dans [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories).
 3. Dans **Choisir un catalogue**, prenez Le livre & le lièvre ; dans **Choisir une langue**, prenez
    la langue française.
 4. Sélectionnez la **catégorie de tête** (**Le livre & le lièvre**) de l'arbre.
@@ -341,14 +345,14 @@ Le marchand décide de ce qui accueille l'acheteur.
 > - **À dire :** "Chaque catégorie s'ouvre triée comme ses acheteurs achètent."
 
 1. **Avant :** ouvrez [Mobilier > Bureaux & tables > Bureaux](https://demo.gally.dev/example/papershop_fr/category/cat_llv_40). Pigeonnier (829 €) est premier.
-2. **Back office :** **Merchandising > Catégories**, sélectionnez **Le livre & le lièvre > Mobilier > Bureaux & tables > Bureaux**.
-3. Passez **Tri par défaut** à **Price**. Enregistrer.
+2. **Back office :** [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories), sélectionnez **Le livre & le lièvre > Mobilier > Bureaux & tables > Bureaux**.
+3. Passez **Tri par défaut** à **Price**. Enregistrer. Si le premier enregistrement renvoie une erreur, enregistrez à nouveau.
 4. **Après :** rechargez la boutique avec **F5**. Bureaux s'ouvre du moins cher au plus cher :
    Passerelle 189 €, Guéret 249 €, Colombage 329 €, et Pigeonnier en dernier.
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> Dans **Paramètres**, onglet **Attributs**, la colonne **Triable** fait d'un attribut une option
+> Dans [**Paramètres**, onglet **Attributs**](https://demo.gally.dev/admin/settings/attributes), la colonne **Triable** fait d'un attribut une option
 > de tri dans la boutique, par exemple le nombre de pages d'un livre. L'option apparaîtrait tout de
 > suite, mais le tri ne marcherait qu'après une réindexation.
 
@@ -366,7 +370,7 @@ Le marchand décide de ce qui accueille l'acheteur.
    produits ont cet attribut. Par défaut, Gally n'affiche un filtre que si au moins 90 % des
    produits de la page ont cet attribut, et il le recalcule pour chaque page, chaque recherche et
    chaque filtre.
-2. **Back office :** allez dans **Recherche > Facettes**. Dans le panneau **Catégories** à gauche,
+2. **Back office :** allez dans [**Recherche > Facettes**](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=llv_is_eco). Dans le panneau **Catégories** à gauche,
    sous **Par catégorie**, sélectionnez la catégorie de tête, **Le livre & le lièvre**.
 3. Sur la ligne **Matières durables** :
    - Affichage : **Affiché**
@@ -389,7 +393,7 @@ et l'a mis en premier. Le réglage ne vaut que pour cette catégorie.
 > - **À dire :** "Vous choisissez quels attributs peuvent apparaître pendant la saisie. Gally montre ceux qui vont avec la recherche."
 
 1. **Avant :** tapez `cahier`. Sections : Marque, Matière, Couleur, Réglure, Reliure.
-2. **Back office :** allez dans **Paramètres**, onglet **Attributs**.
+2. **Back office :** allez dans [**Paramètres**, onglet **Attributs**](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=llv_origin).
 3. Sur **Pays de fabrication**, cochez **Affiché dans l'autocomplete**. La case est enregistrée
    tout de suite, sans bouton Enregistrer.
 4. **Après :** tapez `cahier` - une nouvelle section Pays de fabrication : France 4, Allemagne 1,
@@ -402,8 +406,8 @@ conviennent à la requête, et leurs valeurs : `bureau` n'affiche pas de section
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> **Recherchable** est sur cet écran. Les autres colonnes sont dans **Recherche > Configuration >
-> Attributs**, page **Attributs recherchables**. Montrez les colonnes, ne les cochez pas :
+> **Recherchable** est sur cet écran. Les autres colonnes sont dans [**Recherche > Configuration >
+> Attributs**](https://demo.gally.dev/admin/search/configuration/attributes), page **Attributs recherchables**. Montrez les colonnes, ne les cochez pas :
 > une case est enregistrée tout de suite.
 >
 > - **Recherchable** - les mots de cet attribut sont cherchés. Si **Pays de fabrication** était
@@ -430,9 +434,10 @@ conviennent à la requête, et leurs valeurs : `bureau` n'affiche pas de section
 1. **Avant :** ouvrez [Fabriqué en France](https://demo.gally.dev/example/papershop_fr/category/cat_llv_55), le dernier élément du menu du haut. La page
    est vide : "0 produit dans cette catégorie", puis "Aucun produit trouvé". Dites : "Le marchand
    a créé le rayon. Il n'y a encore rien dedans."
-2. **Back office :** **Merchandising > Catégories**, sélectionnez **Le livre & le lièvre > Fabriqué en France**.
-3. Activez **Catégorie virtuelle**.
-4. Règle : **Pays de fabrication** est égal **France**. Enregistrer.
+2. **Back office :** [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories), sélectionnez **Le livre & le lièvre > Fabriqué en France**.
+3. Activez **Catégorie virtuelle**. La règle apparaît, déjà remplie : **Pays de fabrication** est
+   égal **France**. Dites : "Le merchandiser a préparé la règle. Il suffit de l'activer."
+4. Enregistrer. Si le premier enregistrement renvoie une erreur, enregistrez à nouveau.
 5. **Après :** rechargez. **92 produits** venus de toute la boutique, tous fabriqués en France :
    Roller Fontenay, Roller Guéret, Stylo plume Pigeonnier en tête. 30 articles de papeterie, 46
    livres, 16 meubles.
@@ -442,7 +447,7 @@ conviennent à la requête, et leurs valeurs : `bureau` n'affiche pas de section
 - La boutique a déjà une catégorie de ce genre : "Sélection éco-responsable".
 - La règle tient la catégorie à jour : un produit fabriqué en France y entre de lui-même.
 
-### 2.11 Créer des produits associés pour toute une catégorie
+### 2.11 Activer des produits associés préparés pour toute une catégorie
 
 > [!NOTE]
 > 💡 **En bref**
@@ -452,37 +457,34 @@ conviennent à la requête, et leurs valeurs : `bureau` n'affiche pas de section
 > - **L'impact :** Chaque fiche produit suggère quelque chose, pour le travail d'une seule règle : plus de pages vues, des paniers plus gros.
 > - **À dire :** "Une règle, et chaque produit de la catégorie en recommande d'autres."
 
-1. **Avant :** ouvrez [Orgueil et Préjugés](https://demo.gally.dev/example/papershop_fr/product/LLV-LIV-CLA-001) (`LLV-LIV-CLA-001`). Le bandeau "Vous aimerez aussi"
-   montre du cross-sell : un carnet de croquis, une ramette, un trieur, un fauteuil. Cette boutique
-   n'a aucune règle de produits associés.
-2. **Back office :** allez dans **Merchandising > Recommandations > Recommandations automatiques**, cliquez
-   **Créer recommandation automatique**.
-3. Remplissez :
-   - Actif : oui, Nom : "Demo related"
-   - Catalogue(s) localisé(s) : Le livre & le lièvre France
+1. **Avant :** ouvrez [Orgueil et Préjugés](https://demo.gally.dev/example/papershop_fr/product/LLV-LIV-CLA-001) (`LLV-LIV-CLA-001`). Le bandeau "Sur la même étagère"
+   montre six nouveautés : le repli générique que reçoit chaque produit, car les classiques n'ont pas
+   de règle de produits associés à eux. Dessous, "Nos plus belles pièces" montre des classiques plus
+   chers : Les Misérables, De grandes espérances, Moby Dick.
+2. **Back office :** [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20llv%202.11).
+   Ouvrez **"Demo llv 2.11 - related, Littérature classique to Littérature classique"**. Elle est livrée désactivée. Elle est réglée ainsi :
+   - Catalogue(s) localisé(s) : Le livre & le lièvre France, Le livre & le lièvre English, Le livre & le lièvre Deutschland
    - Applied to : **Related product**
-4. Règle source (**Source rule engine**) - quels produits reçoivent la recommandation :
-   1. Cliquez **Ajouter une condition**, puis **Condition attribut**.
-   2. Attribut : **Catégorie**. Opérateur : **est égal**.
-   3. Dans l'arbre des catégories, choisissez **Le livre & le lièvre > Livres > Romans & littérature > Littérature
-      classique**.
-5. Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
-6. Cliquez **Créer**.
-7. **Après :** rechargez le livre. Le bandeau montre six autres classiques : Les Misérables,
+   - Règle source (**Source rule engine**) - quels produits reçoivent la recommandation :
+     **Catégorie** est égal **Le livre & le lièvre > Livres > Romans & littérature > Littérature classique**
+   - Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
+3. Cochez **Actif**. Enregistrer.
+4. **Après :** rechargez le livre. Le bandeau montre six autres classiques : Les Misérables,
    Madame Bovary, Les Hauts de Hurlevent, De grandes espérances, Moby Dick, La Métamorphose.
-8. Ouvrez **Moby Dick** - il reçoit lui aussi six classiques, sans Moby Dick lui-même.
-9. Ouvrez **Le Chien des Baskerville**, un roman policier - rien n'a changé.
+5. Ouvrez **Moby Dick** - il reçoit lui aussi six classiques, sans Moby Dick lui-même.
+6. Ouvrez **Le Chien des Baskerville**, un roman policier - rien n'a changé.
 
 **À souligner :**
 
 - Une règle, aucune liste de produits : elle couvre les 12 classiques, et un classique ajouté
   demain la rejoint tout seul.
-- La boutique demande d'abord les produits associés, et se rabat sur le cross-sell quand il n'y en
-  a pas.
+- Les règles passent par priorité. Celle-ci a la priorité 0, la valeur par défaut d'une nouvelle
+  règle, donc elle passe avant les autres règles livrées ; le repli générique ne remplit que les
+  places restantes.
 - Ce sont des règles, pas un apprentissage sur les acheteurs. La liste vient dans un ordre fixe, moins le
   produit affiché - "le même rayon", pas une recommandation personnelle.
 
-### 2.12 Créer un cross-sell pour le panier
+### 2.12 Activer un cross-sell préparé pour le panier
 
 > [!NOTE]
 > 💡 **En bref**
@@ -493,22 +495,24 @@ conviennent à la requête, et leurs valeurs : `bureau` n'affiche pas de section
 > - **À dire :** "Ce qui va avec le panier, suggéré au moment de payer."
 
 1. **Avant :** ajoutez [Stylo plume Encrier](https://demo.gally.dev/example/papershop_fr/product/LLV-PAP-PLU-001) (`LLV-PAP-PLU-001`) au panier et ouvrez le panier.
-   Pas de bandeau de suggestion.
-2. **Back office :** **Merchandising > Recommandations > Recommandations automatiques**, cliquez **Créer recommandation automatique**.
-3. Remplissez :
-   - Actif : oui, Nom : "Demo cross-sell"
-   - Catalogue(s) localisé(s) : Le livre & le lièvre France
+   Le bandeau "À glisser dans votre sac" montre huit cahiers éco-responsables : les stylos plume
+   n'ont pas de règle de vente croisée, donc le repli du panier le remplit. Dites : "Par défaut,
+   notre boutique met en avant le commerce responsable."
+2. **Back office :** [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20llv%202.12).
+   Ouvrez **"Demo llv 2.12 - cross-sell, Stylos plume to Encres & recharges"**. Elle est livrée désactivée. Elle est réglée ainsi :
+   - Catalogue(s) localisé(s) : Le livre & le lièvre France, Le livre & le lièvre English, Le livre & le lièvre Deutschland
    - Applied to : **Cross-sell**
-4. Règle source (**Source rule engine**) : **Catégorie** est égal **Le livre & le lièvre > Papeterie > Écriture > Stylos plume**.
-5. Règle cible (**Target rule engine**) : **Catégorie** est égal **Le livre & le lièvre > Papeterie > Écriture > Encres & recharges**.
-6. Cliquez **Créer**.
-7. **Après :** rechargez le panier. Un bandeau "Complète bien votre panier" montre les sept
-   encres : Bleu Frimaire, Noir Ardoise, Sauge Clairière, et les autres.
-8. Remplacez le stylo par **Stylo plume Sillage** - les mêmes sept encres. Tout stylo plume les
+   - Règle source (**Source rule engine**) : **Catégorie** est égal **Le livre & le lièvre > Papeterie > Écriture > Stylos plume**
+   - Règle cible (**Target rule engine**) : **Catégorie** est égal **Le livre & le lièvre > Papeterie > Écriture > Encres & recharges**
+3. Cochez **Actif**. Enregistrer.
+4. **Après :** rechargez le panier. Un bandeau "À glisser dans votre sac" montre les sept
+   encres : Bleu Frimaire, Noir Ardoise, Sauge Clairière, et les autres. La huitième place garde un
+   cahier éco-responsable du repli.
+5. Remplacez le stylo par **Stylo plume Sillage** - les mêmes sept encres. Tout stylo plume les
    reçoit.
 
-**À souligner :** avec deux produits dans le panier, les suggestions des deux sont réunies, jusqu'à
-huit.
+**À souligner :** avec deux produits dans le panier, le bandeau se remplit avec le premier, dans
+l'ordre des SKU. Les suggestions du second ne s'affichent que s'il reste des places.
 
 ---
 
@@ -574,7 +578,8 @@ Gally les choisit pour chaque page, chaque recherche et chaque filtre.
 
 1. Cherchez `cahir` - les cahiers reviennent.
 2. Cherchez `stilo` - les mêmes 15 résultats que `stylo`.
-3. Cherchez `krayon` - 15 résultats, dont les 7 crayons graphite.
+3. Cherchez `krayon` - 15 résultats, dont les 7 crayons graphite. Les 2e et 3e sont les deux
+   carnets exclusifs, remontés par le boost de l'étape 2.4.
 4. Cherchez `chèze` - 28 résultats. Les trois premiers sont en promotion, remontés par le boost
    de l'étape 2.5 : Bureau assis-debout Tramontane, Étagère murale Écluse, Bureau Bastide.
    Viennent ensuite les chaises de bureau, à commencer par Chaise de bureau Grisaille.
@@ -587,7 +592,7 @@ Gally les choisit pour chaque page, chaque recherche et chaque filtre.
 - À l'étape 4, la correspondance phonétique a trouvé les chaises, et le boost des promotions du
   marchand s'applique toujours par-dessus.
 - Aucun message "vouliez-vous dire". L'acheteur obtient simplement des résultats.
-- Ce sont des réglages par défaut de toute la boutique, dans **Paramètres > Configurations**,
+- Ce sont des réglages par défaut de toute la boutique, dans [**Paramètres > Configurations**](https://demo.gally.dev/admin/settings/configurations/relevance),
   onglet **Pertinence** : **Recherche approchante**, **Recherche phonétique**, **Minimum should
   match**, **Recherche par proximité**. Ils s'appliquent tout de suite, mais cette démo ne les
   change pas.
@@ -615,7 +620,7 @@ l'ordre ici : les cinq livres qui ont "Voyage" dans leur titre sont tous en prom
 - En dernier, les trois livres qui ne parlent de voyage que dans leur description.
 
 **À souligner :** par défaut, le nom du produit pèse dix fois plus que les autres champs. Le poids
-de chaque attribut se règle dans **Recherche > Configuration > Attributs**, page **Attributs recherchables**
+de chaque attribut se règle dans [**Recherche > Configuration > Attributs**](https://demo.gally.dev/admin/search/configuration/attributes), page **Attributs recherchables**
 (étape 2.9), et s'applique après une réindexation.
 
 ### 3.5 Des recherches suggérées
@@ -646,7 +651,7 @@ cherché dans cette boutique. Personne ne les a écrites.
 > - **À dire :** "Une barre de recherche pour les produits, les catégories et les articles."
 
 1. Tapez `papier` et attendez, sans appuyer sur Entrée. Sous les catégories, le popup a une section
-   **Blog** : les articles qui correspondent au mot, les mêmes qu'à l'étape 3. Si le popup montre
+   **Blog** : les articles qui correspondent au mot, les mêmes que l'onglet Articles au point 3 ci-dessous. Si le popup montre
    des onglets, la fenêtre est trop étroite : cliquez **Blog**.
 2. Appuyez sur Entrée. La page de résultats montre 49 produits.
 3. Passez de **Produits** à **Articles**. 5 articles, menés par "Le papier recyclé passe-t-il vraiment en imprimante" et "Le grammage, et pourquoi 80 g ne suffit pas toujours".
@@ -676,10 +681,12 @@ Chaque recherche, vue de produit et ajout au panier dans la boutique est envoyé
 
 1. Dans la boutique, cliquez le bouton **Gally Insights**, en bas à gauche. Le panneau "Ce que
    Gally sait" liste les événements envoyés par la boutique.
-2. Dans le back office, ouvrez **Analyse > Utilisation de la recherche** : recherches, produits
+2. Dans le back office, ouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage) : recherches, produits
    vus, ajouts au panier, sessions, et le tableau **Recherches populaires** avec sa colonne
    **Taux de conv.**
-3. Ouvrez **Analyse > Résultats**. Choisissez le catalogue, le **Type de requête** (Search result
+   Montrez le graphique **Taux de conversion** : les sessions avec recherche convertissent au
+   moins deux fois plus que les sessions sans recherche.
+3. Ouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results). Choisissez le catalogue, le **Type de requête** (Search result
    ou Category listing), puis un terme de recherche ou une catégorie. Il montre le classement ;
    cliquez une ligne pour le détail de ce produit. Essayez `édition`, avec le boost de l'étape 2.5
    actif.
@@ -696,8 +703,8 @@ filtre : pas de fautes de frappe, pas de recherche sans résultat, rien de plus 
 ## Si quelque chose cloche
 
 - **Une recherche donne des résultats là où le guide dit 0** - la démo précédente n'a pas été
-  remise à zéro, ou l'étape 2.3 est déjà faite. Vérifiez Recherche > Thésaurus et Paramètres >
-  Configurations, onglet Recherche vectorielle.
+  remise à zéro, ou l'étape 2.3 est déjà faite. Vérifiez [Recherche > Thésaurus](https://demo.gally.dev/admin/search/thesaurus/grid) et [Paramètres >
+  Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), onglet Recherche vectorielle.
 - **Le tri n'a pas changé** - rechargez avec F5.
 - **Le popup ne montre ni articles ni recherches suggérées** - la fenêtre de la boutique fait 768
   pixels ou moins, le popup utilise donc des onglets. Élargissez la fenêtre, ou cliquez **Blog**
@@ -715,7 +722,7 @@ changements de cette démo. Chacun est expliqué, sans cliquer, dans l'étape qu
 sujet :
 
 - les attributs vectorisés et leurs prompts - étape [2.3](#23-répondre-aux-recherches-que-personne-na-prévues)
-- utiliser le nom de la catégorie dans la recherche de produits - étape [2.2](#22-créer-une-expansion)
+- utiliser le nom de la catégorie dans la recherche de produits - étape [2.2](#22-activer-une-expansion-préparée)
 - rendre un attribut triable - étape [2.7](#27-changer-le-tri-par-défaut-dune-catégorie)
 - attributs cherchables, poids de recherche, correcteur, recherche par proximité, analyseur -
   étape [2.9](#29-ajouter-un-attribut-à-la-barre-de-recherche)
@@ -730,7 +737,7 @@ Ne présentez pas ceci comme des fonctions de Gally :
 - les catégories du popup de recherche (une recherche de texte faite dans le navigateur)
 - les pastilles de couleur, "voir plus" après cinq options, le popup qui attend deux caractères
 - la règle de disponibilité et le bouton "ajouter au panier" désactivé
-- l'upsell : Gally a des règles d'upsell, mais la boutique ne les affiche jamais
+- les titres des bandeaux de recommandation, choisis par la boutique pour chaque vitrine
 
 ## À éviter dans cette boutique
 
@@ -745,18 +752,19 @@ trouvait rien renvoie à la place la liste de la recherche vectorielle.
 
 Parcourez cette liste après la démo, ou avant si la vérification de l'état de départ a échoué.
 
-1. Recherche > Thésaurus - supprimez "Demo rame" et "Demo rentrée".
-2. Paramètres > Configurations, onglet Recherche vectorielle, Le livre & le lièvre France -
+1. [Recherche > Thésaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20llv) - désactivez ["Demo llv 2.1 (fr) - polar = policier"](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20llv%202.1) et
+   ["Demo llv 2.2 (fr) - rentrée also finds cahier, crayon, stylo, agenda"](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20llv%202.2).
+2. [Paramètres > Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), onglet Recherche vectorielle, Le livre & le lièvre France -
    Utiliser en cas d'absence de résultat **désactivé**.
-3. Merchandising > Boosts - supprimez "Demo promotions" ; "Reliure du Nord en tête" **désactivé**.
-4. Merchandising > Catégories, catégorie de tête (**Le livre & le lièvre**) - Fauteuil de lecture Pigeonnier **désépinglé** (bouton **Détacher**).
-5. Merchandising > Catégories, **Le livre & le lièvre > Mobilier > Bureaux & tables > Bureaux** - Tri par défaut **Position**.
-6. Merchandising > Catégories, **Le livre & le lièvre > Fabriqué en France** - Catégorie virtuelle **désactivée**, règle vidée.
-7. Recherche > Facettes, panneau Catégories, catégorie de tête (**Le livre & le lièvre**), Matières durables - Affichage **Auto**, sans
+3. [Merchandising > Boosts](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20llv) - ["Demo llv 2.5 - promotions first, on every search"](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20llv%202.5) et ["Demo llv 2.4 - exclusives first, on every search"](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20llv%202.4) **désactivés**.
+4. [Merchandising > Catégories](https://demo.gally.dev/admin/merchandize/categories), catégorie de tête (**Le livre & le lièvre**) - Fauteuil de lecture Pigeonnier **désépinglé** (bouton **Détacher**).
+5. [Merchandising > Catégories](https://demo.gally.dev/admin/merchandize/categories), **Le livre & le lièvre > Mobilier > Bureaux & tables > Bureaux** - Tri par défaut **Position**.
+6. [Merchandising > Catégories](https://demo.gally.dev/admin/merchandize/categories), **Le livre & le lièvre > Fabriqué en France** - Catégorie virtuelle **désactivée**. Gardez la règle : elle fait partie de l'état de départ.
+7. [Recherche > Facettes](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=llv_is_eco), panneau Catégories, catégorie de tête (**Le livre & le lièvre**), Matières durables - Affichage **Auto**, sans
    position.
-8. Paramètres, onglet Attributs - Pays de fabrication, Affiché dans l'autocomplete
+8. [Paramètres, onglet Attributs](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=llv_origin) - Pays de fabrication, Affiché dans l'autocomplete
    **décoché**.
-9. Merchandising > Recommandations > Recommandations automatiques - supprimez "Demo related" et "Demo cross-sell".
+9. [Merchandising > Recommandations > Recommandations automatiques](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20llv) - ["Demo llv 2.11 - related, Littérature classique to Littérature classique"](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20llv%202.11) et ["Demo llv 2.12 - cross-sell, Stylos plume to Encres & recharges"](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20llv%202.12) **désactivées**.
 10. Dans la boutique, videz le panier.
 11. Vérifiez à nouveau l'état de départ (Avant de commencer, étape 4).
 

@@ -43,6 +43,10 @@ Le guide a quatre parties :
    - chercher `gants jardinage` - **0 résultat**
    - la rangée "Notre sélection" de la page d'accueil commence par Ponceuse à bande 900W 75 x 533 mm
 
+   Le synonyme, l'expansion, le boost promotions et les deux règles de recommandation des
+   étapes 2.1, 2.2, 2.5, 2.11 et 2.12 sont livrés désactivés, avec un nom qui commence par
+   "Demo". Chaque étape en active un.
+
    Si l'un de ces points diffère, une démo précédente n'a pas été annulée. Passez d'abord par
    [Remise à zéro](#remise-à-zéro).
 
@@ -77,18 +81,18 @@ office peut changer l'un et pas l'autre.
 | Étape | Où | Action | Ce que voit le public |
 |---|---|---|---|
 | [1](#partie-1---le-back-office) | back office | faire le tour des menus | où se trouve chaque réglage |
-| [2.1](#21-créer-un-synonyme) | back office | créer un synonyme | 2 mauvais résultats deviennent 3 clés à molette |
-| [2.2](#22-créer-une-expansion) | back office | créer une expansion | 0 résultat devient 15 produits de jardin |
+| [2.1](#21-activer-un-synonyme-préparé) | back office | activer un synonyme préparé | 2 mauvais résultats deviennent 3 clés à molette |
+| [2.2](#22-activer-une-expansion-préparée) | back office | activer une expansion préparée | 0 résultat devient 15 produits de jardin |
 | [2.3](#23-répondre-aux-recherches-que-personne-na-prévues) | back office | activer la recherche vectorielle sans résultat | des phrases courtes trouvent gants et lunettes |
 | [2.4](#24-activer-un-boost-préparé) | back office | activer un boost préparé | les outils brushless prennent la tête |
-| [2.5](#25-créer-un-boost) | back office | créer un boost | les produits en promotion prennent la tête |
+| [2.5](#25-activer-le-boost-promotions-préparé) | back office | activer un boost préparé | les produits en promotion prennent la tête |
 | [2.6](#26-épingler-un-produit-sur-la-page-daccueil) | back office | épingler un produit | la page d'accueil change |
 | [2.7](#27-changer-le-tri-par-défaut-dune-catégorie) | back office | changer le tri par défaut d'une catégorie | la catégorie s'ouvre par prix |
 | [2.8](#28-forcer-une-facette-et-la-mettre-en-premier) | back office | forcer une facette et la déplacer | un filtre masqué apparaît en premier |
 | [2.9](#29-ajouter-un-attribut-à-la-barre-de-recherche) | back office | ajouter un attribut à l'autocomplétion | une nouvelle section dans la barre de recherche |
 | [2.10](#210-rendre-une-catégorie-virtuelle) | back office | rendre une catégorie virtuelle | une catégorie vide reçoit 32 produits |
-| [2.11](#211-créer-des-produits-associés-pour-toute-une-catégorie) | back office | créer des produits associés pour une catégorie | chaque outil de mesure en montre d'autres |
-| [2.12](#212-créer-un-cross-sell-pour-le-panier) | back office | créer un cross-sell entre catégories | tout tournevis suggère des embouts |
+| [2.11](#211-activer-des-produits-associés-préparés-pour-toute-une-catégorie) | back office | activer une règle de produits associés préparée pour une catégorie | chaque outil de mesure en montre d'autres |
+| [2.12](#212-activer-un-cross-sell-préparé-pour-le-panier) | back office | activer un cross-sell préparé entre catégories | tout tournevis suggère des embouts |
 | [3.1](#31-des-filtres-qui-suivent-la-catégorie) | boutique | ouvrir quatre catégories | des filtres différents dans chacune, sans réglage |
 | [3.2](#32-des-compteurs-qui-restent-complets) | boutique | cocher une marque | des compteurs qui restent complets |
 | [3.3](#33-fautes-de-frappe-et-mots-qui-se-prononcent-pareil) | boutique | chercher avec des fautes | les bons produits malgré tout |
@@ -104,26 +108,26 @@ office peut changer l'un et pas l'autre.
 Environ 3 minutes, back office seulement. Ne changez rien encore : nommez chaque zone, et dites
 quelle étape de la partie 2 s'en servira.
 
-1. **Analyse** - ce que font les acheteurs dans la boutique : **Résultats** et **Utilisation de la
-   recherche**. On y revient en partie 4.
+1. **Analyse** - ce que font les acheteurs dans la boutique : [**Résultats**](https://demo.gally.dev/admin/analyze/results) et [**Utilisation de la
+   recherche**](https://demo.gally.dev/admin/analyze/search_usage). On y revient en partie 4.
 2. **Merchandising** - ce que voit l'acheteur, et dans quel ordre :
-   - **Catégories** : l'arbre des catégories, l'ordre des produits, le tri par défaut, et les
+   - [**Catégories**](https://demo.gally.dev/admin/merchandize/categories) : l'arbre des catégories, l'ordre des produits, le tri par défaut, et les
      catégories construites par une règle (étapes 2.6, 2.7, 2.10).
-   - **Recommandations** : les produits associés et les suggestions du panier (étapes 2.11,
+   - [**Recommandations**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid) : les produits associés et les suggestions du panier (étapes 2.11,
      2.12).
-   - **Boosts** : des règles qui font monter certains produits dans les résultats de recherche
+   - [**Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid) : des règles qui font monter certains produits dans les résultats de recherche
      (étapes 2.4, 2.5).
 3. **Recherche** - comment une recherche est comprise et filtrée :
-   - **Configuration > Attributs** : la page **Attributs recherchables**, combien compte chaque attribut dans
+   - [**Configuration > Attributs**](https://demo.gally.dev/admin/search/configuration/attributes) : la page **Attributs recherchables**, combien compte chaque attribut dans
      une recherche, et comment son texte est lu (encadré de l'étape 2.9).
-   - **Facettes** : quels filtres s'affichent, dans quelle catégorie, dans quel ordre (étape 2.8).
-   - **Thésaurus** : synonymes et expansions (étapes 2.1, 2.2).
-   - **Recherche vectorielle** : quels attributs alimentent la recherche vectorielle (encadré de
+   - [**Facettes**](https://demo.gally.dev/admin/search/facets) : quels filtres s'affichent, dans quelle catégorie, dans quel ordre (étape 2.8).
+   - [**Thésaurus**](https://demo.gally.dev/admin/search/thesaurus/grid) : synonymes et expansions (étapes 2.1, 2.2).
+   - [**Recherche vectorielle**](https://demo.gally.dev/admin/search/vector) : quels attributs alimentent la recherche vectorielle (encadré de
      l'étape 2.3).
 4. **Paramètres** - le comportement de toute la boutique :
-   - **Attributs** : quels attributs sont recherchables, triables, ou affichés dans
+   - [**Attributs**](https://demo.gally.dev/admin/settings/attributes) : quels attributs sont recherchables, triables, ou affichés dans
      l'autocomplete (étape 2.9, encadré de l'étape 2.7).
-   - **Configurations** : la recherche vectorielle en cas d'absence de résultat (étape 2.3), et
+   - [**Configurations**](https://demo.gally.dev/admin/settings/configurations) : la recherche vectorielle en cas d'absence de résultat (étape 2.3), et
      les réglages de pertinence de l'étape 3.3.
 
 Il n'y a pas de sélecteur de catalogue pour tout le back office : chaque écran a le sien. Il
@@ -143,7 +147,7 @@ Chaque étape suit le même schéma :
 
 N'annulez pas le changement : l'étape suivante s'appuie dessus.
 
-### 2.1 Créer un synonyme
+### 2.1 Activer un synonyme préparé
 
 > [!NOTE]
 > 💡 **En bref**
@@ -156,15 +160,13 @@ N'annulez pas le changement : l'étape suivante s'appuie dessus.
 1. **Avant :** cherchez `clé anglaise` - **2 résultats**, et tous deux sont faux : Jeu de 9 clés
    Torx et Jeu de 9 clés Allen. Les acheteurs disent clé anglaise, le catalogue dit clé à
    molette. Les deux mots désignent le même outil.
-2. **Back office :** allez dans **Recherche > Thésaurus**, cliquez **Créer thésaurus**.
-3. Remplissez :
-   - Nom : au choix, par exemple "Demo clé anglaise"
-   - Actif : oui
+2. **Back office :** ouvrez [**Recherche > Thésaurus**](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20tbx%202.1). Ouvrez **"Demo tbx 2.1 (fr) - clé anglaise = clé à molette"**.
+   Il est livré désactivé. Il est réglé ainsi :
    - Type de contexte : **Catalog localisé**, puis Catalogue(s) localisé(s) : Toolbox Français
    - Type de thésaurus : **Synonyme**
    - Synonymes : `clé anglaise`, `clé à molette`
-4. Cliquez **Créer**.
-5. **Après :** cherchez `clé anglaise` - **3 résultats**, les trois clés à molette : Clé à
+3. Mettez **Actif** sur oui. Enregistrez.
+4. **Après :** cherchez `clé anglaise` - **3 résultats**, les trois clés à molette : Clé à
    molette 300 mm ouverture 36 mm, Clé à molette 250 mm chromée FluxPro, Clé à molette 250 mm
    ouverture 30 mm. Cherchez `clé à molette` - les trois mêmes clés, dans un autre ordre.
 
@@ -181,7 +183,7 @@ N'annulez pas le changement : l'étape suivante s'appuie dessus.
 - Le thésaurus compare les mots exacts : chercher `clé` seul donne toujours les mêmes 18
   résultats.
 
-### 2.2 Créer une expansion
+### 2.2 Activer une expansion préparée
 
 > [!NOTE]
 > 💡 **En bref**
@@ -192,15 +194,14 @@ N'annulez pas le changement : l'étape suivante s'appuie dessus.
 > - **À dire :** "Vous décidez ce qu'un mot large veut dire chez vous. Un terme, et toute une saison répond."
 
 1. **Avant :** cherchez `printemps` - **0 résultat**.
-2. **Back office :** **Recherche > Thésaurus**, cliquez **Créer thésaurus**.
-3. Remplissez :
-   - Nom : "Demo printemps", Actif : oui
-   - Type de contexte : Catalog localisé, puis Catalogue(s) localisé(s) : Toolbox Français
+2. **Back office :** ouvrez [**Recherche > Thésaurus**](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20tbx%202.2). Ouvrez
+   **"Demo tbx 2.2 (fr) - printemps also finds tondeuse, taille-haie, arrosage, sécateur, terreau"**. Il est livré désactivé. Il est réglé ainsi :
+   - Type de contexte : **Catalog localisé**, puis Catalogue(s) localisé(s) : Toolbox Français
    - Type de thésaurus : **Expansion**
    - Terme de référence : `printemps`
    - Termes étendus : `tondeuse`, `taille-haie`, `arrosage`, `sécateur`, `terreau`
-4. Cliquez **Créer**.
-5. **Après :** cherchez `printemps` - **15 résultats**, dont 12 du rayon jardin : terreau,
+3. Mettez **Actif** sur oui. Enregistrez.
+4. **Après :** cherchez `printemps` - **15 résultats**, dont 12 du rayon jardin : terreau,
    sécateurs, lance d'arrosage, programmateur d'arrosage, tondeuses.
 
 **À souligner :** une expansion va dans un seul sens. `printemps` ramène les tondeuses ;
@@ -209,7 +210,7 @@ qu'un mot large ramène les mots plus précis.
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> Dans **Merchandising > Catégories**, une catégorie a le réglage **Nom de la
+> Dans [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories), une catégorie a le réglage **Nom de la
 > catégorie cherchable**. Aujourd'hui `robinetterie` ne trouve rien, alors que la
 > catégorie Robinetterie existe, avec 6 produits : des mitigeurs, un robinet d'arrêt, un
 > flexible de douche. Avec ce réglage et une réindexation, le nom de la catégorie deviendrait un
@@ -227,7 +228,7 @@ qu'un mot large ramène les mots plus précis.
 
 1. **Avant :** cherchez `gants jardinage` - **0 résultat**. Pareil pour `lunettes bricolage` et
    `lunettes soudure`.
-2. **Back office :** allez dans **Paramètres > Configurations**, onglet **Recherche vectorielle**.
+2. **Back office :** allez dans [**Paramètres > Configurations**](https://demo.gally.dev/admin/settings/configurations/vector_search), onglet **Recherche vectorielle**.
 3. Dans **La configuration s'applique à:**, choisissez Toolbox Français.
 4. Activez **Utiliser en cas d'absence de résultat**. Cliquez **Enregistrer**.
 5. **Après :**
@@ -242,14 +243,14 @@ thésaurus couvre les mots qu'on attend ; ceci couvre ceux auxquels on n'a pas p
 
 - N'utilisez que des groupes nominaux courts comme ceux-ci. Les phrases complètes ("réparer une
   fuite", "peindre une chambre") donnent ici des premiers résultats sans rapport.
-- Le compteur affiche environ 100 produits, quelle que soit la phrase : c'est la **Valeur K** du même
+- Le compteur affiche exactement 100 produits, quelle que soit la phrase : c'est la **Valeur K** du même
   formulaire, pas un nombre de produits pertinents. Parlez de la première ligne, pas du nombre.
 - À partir d'ici, aucune recherche n'affiche "0 résultat". Toutes les étapes qui partent de 0
   viennent avant celle-ci.
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> Dans **Recherche > Recherche vectorielle**, les colonnes **Vectorisable** et
+> Dans [**Recherche > Recherche vectorielle**](https://demo.gally.dev/admin/search/vector), les colonnes **Vectorisable** et
 > **Prompt** choisissent quels attributs nourrissent la recherche vectorielle, et le texte que
 > Gally construit à partir d'eux. N'y cochez rien : une case est enregistrée tout de suite.
 
@@ -264,7 +265,7 @@ thésaurus couvre les mots qu'on attend ; ceci couvre ceux auxquels on n'a pas p
 > - **À dire :** "Préparez votre campagne à l'avance, activez-la le jour J, coupez-la après."
 
 1. **Avant :** cherchez `sans fil` - 44 produits, aucun outil brushless dans les huit premiers.
-2. **Back office :** **Merchandising > Boosts**. Ouvrez **"Brushless en tête"**. Il est livré
+2. **Back office :** [**Merchandising > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20tbx%202.4). Ouvrez **"Demo tbx 2.4 - brushless first, on every search"**. Il est livré
    désactivé.
 3. Cochez **Actif**. Enregistrer.
 4. **Après :** cherchez `sans fil` - les six premiers sont tous les outils brushless.
@@ -275,7 +276,7 @@ thésaurus couvre les mots qu'on attend ; ceci couvre ceux auxquels on n'a pas p
 **Attention :** utilisez `sans fil` ou `meuleuse`. Sur `scie` ou `ponceuse` rien ne change - pas
 de modèle brushless.
 
-### 2.5 Créer un boost
+### 2.5 Activer le boost promotions préparé
 
 > [!NOTE]
 > 💡 **En bref**
@@ -287,27 +288,25 @@ de modèle brushless.
 
 1. **Avant :** cherchez `coffret`. Les deux premiers produits en promotion sont 5e et 19e. Cherchez `scie` :
    aucune promotion dans les huit premiers.
-2. **Back office :** allez dans **Merchandising > Boosts**, cliquez **Créer boost**.
-3. Remplissez :
-   - Nom : "Demo promotions", Actif : oui
-   - Catalogue(s) localisé(s) : Toolbox Français
+2. **Back office :** ouvrez [**Merchandising > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20tbx%202.5). Ouvrez **"Demo tbx 2.5 - promotions first, on every search"**.
+   Il est livré désactivé. Il est réglé ainsi :
+   - Catalogue(s) localisé(s) : Toolbox Français, Toolbox English, Toolbox Deutsch
    - Type de requête : **Search result**, Tous les termes de recherches
-   - Règle virtuelle : **Ajouter une condition > Condition attribut**, **Promotion** est égal
-     **vrai**
+   - Règle virtuelle : **Condition attribut**, **Promotion** est égal **vrai**
    - Modèle : **Constante**, Valeur du boost (%) : 100
-4. Cliquez **Créer**.
-5. **Après :** cherchez `coffret` - Coffret 25 forets HSS et Coffret 9 scies cloches, tous deux
+3. Mettez **Actif** sur oui. Enregistrez.
+4. **Après :** cherchez `coffret` - Coffret 25 forets HSS et Coffret 9 scies cloches, tous deux
    avec le badge "En promo", sont 1er et 2e.
-6. Cherchez `scie` - Scie à onglet radiale 1800W et Scie circulaire sur table 1500W, toutes deux
+5. Cherchez `scie` - Scie à onglet radiale 1800W et Scie circulaire sur table 1500W, toutes deux
    en promotion, sont 1re et 2e.
 
 **À souligner :**
 
-- Le formulaire a un bloc **Preview** : choisissez le catalogue localisé et un terme de recherche,
+- La page d'édition a un bloc **Preview** : choisissez le catalogue localisé et un terme de recherche,
   puis cliquez **Prévisualiser** pour vérifier la règle avant de l'enregistrer.
 - Le boost multiplie le score, il ne le remplace pas : un produit qui correspond mal à la
   recherche reste bas, même en promotion.
-- Les boosts s'additionnent. Le boost "Brushless en tête" de l'étape 2.4 est toujours actif : un
+- Les boosts s'additionnent. Le boost "Demo tbx 2.4 - brushless first, on every search" de l'étape 2.4 est toujours actif : un
   outil brushless en promotion reçoit les deux. Sur `sans fil`, deux kits de perceuse en promotion
   arrivent maintenant 5e et 6e, parmi les outils brushless.
 
@@ -323,7 +322,7 @@ de modèle brushless.
 
 1. **Avant :** la rangée "Notre sélection" de la page d'accueil montre Ponceuse à bande 900W,
    Ponceuse vibrante 1/3 de feuille 220W, Ponceuse excentrique filaire 400W.
-2. **Back office :** allez dans **Merchandising > Catégories**.
+2. **Back office :** allez dans [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories).
 3. Dans **Choisir un catalogue**, prenez Toolbox Bricolage ; dans **Choisir une langue**, prenez
    la langue française.
 4. Sélectionnez la **catégorie de tête** (**Toolbox Bricolage**) de l'arbre.
@@ -349,14 +348,14 @@ Le marchand décide de ce qui accueille l'acheteur.
 > - **À dire :** "Chaque catégorie s'ouvre triée comme ses acheteurs achètent."
 
 1. **Avant :** ouvrez [Outillage électroportatif > Scies électriques](https://demo.gally.dev/example/toolbox_fr/category/cat_tbx_15). Scie circulaire TurboTec (139,90 €) est première.
-2. **Back office :** **Merchandising > Catégories**, sélectionnez **Toolbox Bricolage > Outillage électroportatif > Scies électriques**.
-3. Passez **Tri par défaut** à **Price**. Enregistrer.
+2. **Back office :** [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories), sélectionnez **Toolbox Bricolage > Outillage électroportatif > Scies électriques**.
+3. Passez **Tri par défaut** à **Price**. Enregistrer. Si le premier enregistrement renvoie une erreur, enregistrez à nouveau.
 4. **Après :** rechargez la boutique avec **F5**. Scies électriques s'ouvre du moins cher au plus
    cher : Scie sauteuse filaire à 69,90 €, et Scie à onglet radiale à 269,90 € en dernier.
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> Dans **Paramètres**, onglet **Attributs**, la colonne **Triable** fait d'un attribut une option
+> Dans [**Paramètres**, onglet **Attributs**](https://demo.gally.dev/admin/settings/attributes), la colonne **Triable** fait d'un attribut une option
 > de tri dans la boutique, par exemple le couple maximal d'une perceuse, **Couple max (Nm)**.
 > L'option apparaîtrait tout de suite, mais le tri ne marcherait qu'après une réindexation.
 
@@ -374,7 +373,7 @@ Le marchand décide de ce qui accueille l'acheteur.
    une marque (74 %) : l'outillage à main et les accessoires n'en ont pas. Par défaut, Gally
    n'affiche un filtre que si au moins 90 % des produits de la page ont cet attribut, et il le
    recalcule pour chaque page, chaque recherche et chaque filtre.
-2. **Back office :** allez dans **Recherche > Facettes**. Dans le panneau **Catégories** à gauche,
+2. **Back office :** allez dans [**Recherche > Facettes**](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=tbx_brand). Dans le panneau **Catégories** à gauche,
    sous **Par catégorie**, sélectionnez la
    catégorie de tête, **Toolbox Bricolage**.
 3. Sur la ligne **Marque** :
@@ -399,7 +398,7 @@ et les a mises en premier. Le réglage ne vaut que pour cette catégorie.
 > - **À dire :** "Vous choisissez quels attributs peuvent apparaître pendant la saisie. Gally montre ceux qui vont avec la recherche."
 
 1. **Avant :** tapez `visseuse`. Pas de section de tension.
-2. **Back office :** allez dans **Paramètres**, onglet **Attributs**.
+2. **Back office :** allez dans [**Paramètres**, onglet **Attributs**](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=tbx_voltage).
 3. Sur **Tension**, cochez **Affiché dans l'autocomplete**. La case est enregistrée
    tout de suite, sans bouton Enregistrer.
 4. **Après :** tapez `visseuse` - une nouvelle section Tension : 18V 10, 12V 2, 230V 2.
@@ -412,8 +411,8 @@ Matériau à la place. Les deux montrent aussi Tension, avec les valeurs de leur
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> **Recherchable** est sur cet écran. Les autres colonnes sont dans **Recherche > Configuration >
-> Attributs**, page **Attributs recherchables**. Montrez les colonnes, ne les cochez pas :
+> **Recherchable** est sur cet écran. Les autres colonnes sont dans [**Recherche > Configuration >
+> Attributs**](https://demo.gally.dev/admin/search/configuration/attributes), page **Attributs recherchables**. Montrez les colonnes, ne les cochez pas :
 > une case est enregistrée tout de suite.
 >
 > - **Recherchable** - cette case est cochée pour **Couleur**. C'est pour cela que `brun` trouve
@@ -442,20 +441,21 @@ Matériau à la place. Les deux montrent aussi Tension, avec les valeurs de leur
 1. **Avant :** ouvrez [Outils sans fil](https://demo.gally.dev/example/toolbox_fr/category/cat_tbx_86), le dernier élément du menu du haut. La page
    est vide : "0 produit dans cette catégorie", puis "Aucun produit trouvé". Dites : "Le marchand
    a créé le rayon. Il n'y a encore rien dedans."
-2. **Back office :** **Merchandising > Catégories**, sélectionnez **Toolbox Bricolage > Outils sans fil**.
+2. **Back office :** [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories), sélectionnez **Toolbox Bricolage > Outils sans fil**.
 3. Activez **Catégorie virtuelle**.
-4. Règle : **Sans fil** est égal **vrai**. Enregistrer.
+4. Règle : **Sans fil** est égal **vrai**. Enregistrer. Si le premier enregistrement renvoie une erreur, enregistrez à nouveau.
 5. **Après :** rechargez. **32 produits**, tous des outils sans fil d'Outillage électroportatif :
    Ponceuse excentrique sans fil ForceMax 18V 125 mm, Scie circulaire sans fil TurboTec 18V 165 mm,
    Scie sabre sans fil ForceMax 18V en tête, puis d'autres scies, des meuleuses et des perforateurs.
 
 **À souligner :**
 
-- La boutique a déjà une catégorie de ce genre : "Univers 18V sans fil", avec une règle proche :
-  Sans fil, ou une batterie 18V.
+- La boutique en a déjà une sur un critère plus riche : [Rénover sa salle de bain](https://demo.gally.dev/example/toolbox_fr/category/cat_tbx_85),
+  construite sur l'attribut Projet. Ses 38 produits viennent de 7 univers - plomberie, peinture,
+  électricité, quincaillerie - une page que l'arbre des catégories ne sait pas faire.
 - La règle tient la catégorie à jour : un nouvel outil sans fil y entre de lui-même.
 
-### 2.11 Créer des produits associés pour toute une catégorie
+### 2.11 Activer des produits associés préparés pour toute une catégorie
 
 > [!NOTE]
 > 💡 **En bref**
@@ -465,24 +465,22 @@ Matériau à la place. Les deux montrent aussi Tension, avec les valeurs de leur
 > - **L'impact :** Chaque fiche produit suggère quelque chose, pour le travail d'une seule règle : plus de pages vues, des paniers plus gros.
 > - **À dire :** "Une règle, et chaque produit de la catégorie en recommande d'autres."
 
-1. **Avant :** ouvrez [Mètre ruban 5 m](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-ME-001) (`TBX-OAM-ME-001`). Pas de bandeau de recommandation :
-   les outils de mesure n'ont aucune règle.
-2. **Back office :** allez dans **Merchandising > Recommandations > Recommandations automatiques**, cliquez
-   **Créer recommandation automatique**.
-3. Remplissez :
-   - Actif : oui, Nom : "Demo related"
-   - Catalogue(s) localisé(s) : Toolbox Français
+1. **Avant :** ouvrez [Mètre ruban 5 m](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-ME-001) (`TBX-OAM-ME-001`). Le bandeau "Dans le même rayon"
+   montre six tournevis : les outils de mesure n'ont pas de règle à eux, donc la règle générale de
+   la boutique pour l'outillage à main remplit le bandeau.
+2. **Back office :** ouvrez [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20tbx%202.11). Ouvrez
+   **"Demo tbx 2.11 - related, Mesure & Traçage to Mesure & Traçage"**. Elle est livrée désactivée. Elle est réglée ainsi :
+   - Catalogue(s) localisé(s) : Toolbox Français, Toolbox English, Toolbox Deutsch
    - Applied to : **Related product**
-4. Règle source (**Source rule engine**) - quels produits reçoivent la recommandation :
-   1. Cliquez **Ajouter une condition**, puis **Condition attribut**.
-   2. Attribut : **Catégorie**. Opérateur : **est égal**.
-   3. Dans l'arbre des catégories, choisissez **Toolbox Bricolage > Outillage à main > Mesure & Traçage**.
-5. Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
-6. Cliquez **Créer**.
-7. **Après :** rechargez le mètre ruban. Un bandeau montre six autres outils de mesure : Mètre
+   - Règle source (**Source rule engine**) - quels produits reçoivent la recommandation :
+     **Catégorie** est égal **Toolbox Bricolage > Outillage à main > Mesure & Traçage**.
+   - Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
+3. Mettez **Actif** sur oui. Enregistrez.
+4. **Après :** rechargez le mètre ruban. Le bandeau montre maintenant six autres outils de mesure : Mètre
    ruban 8 m, deux niveaux à bulle, un niveau laser, un télémètre laser, une équerre.
-8. Ouvrez **Détecteur de métaux** - il reçoit lui aussi six outils de mesure.
-9. Ouvrez **Scie égoïne**, une scie à main - rien n'a changé.
+5. Ouvrez **Détecteur de métaux** - il reçoit lui aussi six outils de mesure.
+6. Ouvrez **Scie égoïne**, une scie à main - rien n'a changé : elle montre cinq autres scies à main,
+   par sa propre règle de famille, puis un jeu de tournevis par le repli d'univers.
 
 **À souligner :**
 
@@ -490,8 +488,10 @@ Matériau à la place. Les deux montrent aussi Tension, avec les valeurs de leur
   mesure la rejoint tout seul.
 - Ce sont des règles, pas un apprentissage sur les acheteurs. La liste vient dans un ordre fixe, moins le
   produit affiché - "le même rayon", pas une recommandation personnelle.
+- La règle de démo passe avant la règle générale : elle a la priorité 0, celle d'une règle créée
+  dans le back office, et la priorité la plus basse passe en premier. Les règles générales livrées ont la priorité 100.
 
-### 2.12 Créer un cross-sell pour le panier
+### 2.12 Activer un cross-sell préparé pour le panier
 
 > [!NOTE]
 > 💡 **En bref**
@@ -503,17 +503,16 @@ Matériau à la place. Les deux montrent aussi Tension, avec les valeurs de leur
 
 1. **Avant :** ajoutez [un tournevis](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-TV-001) (`TBX-OAM-TV-001`) au panier et ouvrez le panier. Pas de
    bandeau de suggestion.
-2. **Back office :** **Merchandising > Recommandations > Recommandations automatiques**, cliquez **Créer recommandation automatique**.
-3. Remplissez :
-   - Actif : oui, Nom : "Demo cross-sell"
-   - Catalogue(s) localisé(s) : Toolbox Français
+2. **Back office :** ouvrez [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20tbx%202.12). Ouvrez
+   **"Demo tbx 2.12 - cross-sell, Tournevis to Embouts de vissage"**. Elle est livrée désactivée. Elle est réglée ainsi :
+   - Catalogue(s) localisé(s) : Toolbox Français, Toolbox English, Toolbox Deutsch
    - Applied to : **Cross-sell**
-4. Règle source (**Source rule engine**) : **Catégorie** est égal **Toolbox Bricolage > Outillage à main > Tournevis**.
-5. Règle cible (**Target rule engine**) : **Catégorie** est égal **Toolbox Bricolage > Accessoires & Consommables > Embouts de vissage**.
-6. Cliquez **Créer**.
-7. **Après :** rechargez le panier. Un bandeau "Complète bien votre panier" montre huit
+   - Règle source (**Source rule engine**) : **Catégorie** est égal **Toolbox Bricolage > Outillage à main > Tournevis**.
+   - Règle cible (**Target rule engine**) : **Catégorie** est égal **Toolbox Bricolage > Accessoires & Consommables > Embouts de vissage**.
+3. Mettez **Actif** sur oui. Enregistrez.
+4. **Après :** rechargez le panier. Un bandeau "N'oubliez pas" montre huit
    embouts et porte-embouts : Coffret 32 embouts, les lots PH2, PZ2, T20 et T25, un porte-embout, et d'autres.
-8. Remplacez le tournevis par [un autre](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-TV-004) (`TBX-OAM-TV-004`) - les mêmes huit. Tout tournevis les
+5. Remplacez le tournevis par [un autre](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-TV-004) (`TBX-OAM-TV-004`) - les mêmes huit. Tout tournevis les
    reçoit.
 
 **À souligner :** les perceuses ne sont pas utilisées ici volontairement : chacune a déjà sa
@@ -595,7 +594,7 @@ faire.
 - L'étape 3 change la première lettre, ce que la tolérance aux fautes ne fait jamais. Elle marche
   parce que les mots se prononcent pareil (correspondance phonétique).
 - Aucun message "vouliez-vous dire". L'acheteur obtient simplement des résultats.
-- Ce sont des réglages par défaut de toute la boutique, dans **Paramètres > Configurations**,
+- Ce sont des réglages par défaut de toute la boutique, dans [**Paramètres > Configurations**](https://demo.gally.dev/admin/settings/configurations/relevance),
   onglet **Pertinence** : **Recherche approchante**, **Recherche phonétique**, **Minimum should
   match**, **Recherche par proximité**. Ils s'appliquent tout de suite, mais cette démo ne les
   change pas.
@@ -624,7 +623,7 @@ arrive 5e, en tête de ces six produits.
   caoutchouc et Mastic silicone.
 
 **À souligner :** par défaut, le nom du produit pèse dix fois plus que les autres champs. Le poids
-de chaque attribut se règle dans **Recherche > Configuration > Attributs**, page **Attributs recherchables**
+de chaque attribut se règle dans [**Recherche > Configuration > Attributs**](https://demo.gally.dev/admin/search/configuration/attributes), page **Attributs recherchables**
 (étape 2.9), et s'applique après une réindexation.
 
 ### 3.5 Les recherches suggérées
@@ -656,7 +655,7 @@ dans cette boutique. Personne ne les a écrites.
 > - **À dire :** "Une barre de recherche pour les produits, les catégories et les articles."
 
 1. Tapez `peinture` et attendez, sans appuyer sur Entrée. Sous les catégories, le popup a une section
-   **Blog** : les articles qui correspondent au mot, les mêmes qu'à l'étape 3. Si le popup montre
+   **Blog** : les articles qui correspondent au mot, les mêmes que l'onglet Articles au point 3 ci-dessous. Si le popup montre
    des onglets, la fenêtre est trop étroite : cliquez **Blog**.
 2. Appuyez sur Entrée. La page de résultats montre 49 produits.
 3. Passez de **Produits** à **Articles**. 2 articles, menés par "Quel rouleau pour quelle peinture" et "Peindre un mur sans laisser de traces".
@@ -686,10 +685,12 @@ Chaque recherche, vue de produit et ajout au panier dans la boutique est envoyé
 
 1. Dans la boutique, cliquez le bouton **Gally Insights**, en bas à gauche. Le panneau "Ce que
    Gally sait" liste les événements envoyés par la boutique.
-2. Dans le back office, ouvrez **Analyse > Utilisation de la recherche** : recherches, produits
+2. Dans le back office, ouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage) : recherches, produits
    vus, ajouts au panier, sessions, et le tableau **Recherches populaires** avec sa colonne
    **Taux de conv.**
-3. Ouvrez **Analyse > Résultats**. Choisissez le catalogue, le **Type de requête** (Search result
+   Montrez le graphique **Taux de conversion** : les sessions avec recherche convertissent au
+   moins deux fois plus que les sessions sans recherche.
+3. Ouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results). Choisissez le catalogue, le **Type de requête** (Search result
    ou Category listing), puis un terme de recherche ou une catégorie. Il montre le classement ;
    cliquez une ligne pour le détail de ce produit. Essayez `sans fil`, avec le boost de l'étape 2.4
    actif.
@@ -706,8 +707,8 @@ filtre : pas de fautes de frappe, pas de recherche sans résultat, rien de plus 
 ## Si quelque chose cloche
 
 - **Une recherche donne des résultats là où le guide dit 0** - la démo précédente n'a pas été
-  remise à zéro, ou l'étape 2.3 est déjà faite. Vérifiez Recherche > Thésaurus et Paramètres >
-  Configurations, onglet Recherche vectorielle.
+  remise à zéro, ou l'étape 2.3 est déjà faite. Vérifiez [Recherche > Thésaurus](https://demo.gally.dev/admin/search/thesaurus/grid) et [Paramètres >
+  Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), onglet Recherche vectorielle.
 - **Le tri n'a pas changé** - rechargez avec F5.
 - **Le popup ne montre ni articles ni recherches suggérées** - la fenêtre de la boutique fait 768
   pixels ou moins, le popup utilise donc des onglets. Élargissez la fenêtre, ou cliquez **Blog**
@@ -724,7 +725,7 @@ réindexer veut dire recharger toutes les données d'exemple, ce qui efface auss
 changements de cette démo. Chacun est expliqué, sans cliquer, dans l'étape du même sujet :
 
 - les attributs vectorisés et leurs prompts - étape [2.3](#23-répondre-aux-recherches-que-personne-na-prévues)
-- utiliser le nom de la catégorie dans la recherche de produits - étape [2.2](#22-créer-une-expansion)
+- utiliser le nom de la catégorie dans la recherche de produits - étape [2.2](#22-activer-une-expansion-préparée)
 - rendre un attribut triable - étape [2.7](#27-changer-le-tri-par-défaut-dune-catégorie)
 - attributs recherchables, poids dans la recherche, correcteur, proximité, analyseur - étape [2.9](#29-ajouter-un-attribut-à-la-barre-de-recherche)
 - les réglages de pertinence (ils s'appliquent tout de suite, mais la partie 3 s'appuie sur les
@@ -738,15 +739,13 @@ Ne présentez pas ceci comme des fonctions de Gally :
 - les catégories du popup de recherche (une recherche de texte faite dans le navigateur)
 - les pastilles de couleur, "voir plus" après cinq options, le popup qui attend deux caractères
 - la règle de disponibilité et le bouton "ajouter au panier" désactivé
-- l'upsell : Gally a des règles d'upsell, mais la boutique ne les affiche jamais
+- les titres des bandeaux de recommandation, choisis par la boutique pour chaque vitrine
 
 ## À éviter dans cette boutique
 
 - **Passer la boutique en anglais** - certains produits y ont un autre nom : `TBX-ELP-PO-004` est
   une ponceuse à bande en français et une ponceuse vibrante en anglais.
-- **Le compteur de "Univers 18V sans fil" dans le menu** - il indique 0, alors que la page liste
-  les produits. Cliquez dessus.
-- **Mal écrire `perceuse` en montrant "Sans fil d'abord"** - ce boost livré se déclenche quand la
+- **Mal écrire `perceuse` en montrant "tbx - cordless first, in Power tools and searches with perceuse or drill"** - ce boost livré se déclenche quand la
   recherche contient "perceuse", donc `perseuse` trouve les perceuses mais sans le boost.
 - **La section Tension sur `batterie`** - elle ne montre que 18V et 12V ; la tension des batteries
   est dans un attribut à part, les batteries 36V n'y apparaissent donc pas.
@@ -755,18 +754,18 @@ Ne présentez pas ceci comme des fonctions de Gally :
 
 Parcourez cette liste après la démo, ou avant si la vérification de l'état de départ a échoué.
 
-1. Recherche > Thésaurus - supprimez "Demo clé anglaise" et "Demo printemps".
-2. Paramètres > Configurations, onglet Recherche vectorielle, Toolbox Français -
+1. [Recherche > Thésaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20tbx) - "Demo tbx 2.1 (fr) - clé anglaise = clé à molette" et "Demo tbx 2.2 (fr) - printemps also finds tondeuse, taille-haie, arrosage, sécateur, terreau" **désactivés**.
+2. [Paramètres > Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), onglet Recherche vectorielle, Toolbox Français -
    Utiliser en cas d'absence de résultat **désactivé**.
-3. Merchandising > Boosts - supprimez "Demo promotions" ; "Brushless en tête" **désactivé**.
-4. Merchandising > Catégories, catégorie de tête (**Toolbox Bricolage**) - Perceuse-visseuse Brushless Kit 2x5Ah
+3. [Merchandising > Boosts](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20tbx) - "Demo tbx 2.5 - promotions first, on every search" **désactivé** ; ["Demo tbx 2.4 - brushless first, on every search"](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20tbx%202.4) **désactivé**.
+4. [Merchandising > Catégories](https://demo.gally.dev/admin/merchandize/categories), catégorie de tête (**Toolbox Bricolage**) - Perceuse-visseuse Brushless Kit 2x5Ah
    **désépinglée** (bouton **Détacher**).
-5. Merchandising > Catégories, **Toolbox Bricolage > Outillage électroportatif > Scies électriques** - Tri par défaut **Position**.
-6. Merchandising > Catégories, **Toolbox Bricolage > Outils sans fil** - Catégorie virtuelle **désactivée**, règle vidée.
-7. Recherche > Facettes, panneau Catégories, catégorie de tête (**Toolbox Bricolage**), Marque - Affichage **Auto**, sans position.
-8. Paramètres, onglet Attributs - Tension, Affiché dans l'autocomplete
+5. [Merchandising > Catégories](https://demo.gally.dev/admin/merchandize/categories), **Toolbox Bricolage > Outillage électroportatif > Scies électriques** - Tri par défaut **Position**.
+6. [Merchandising > Catégories](https://demo.gally.dev/admin/merchandize/categories), **Toolbox Bricolage > Outils sans fil** - Catégorie virtuelle **désactivée**, règle vidée.
+7. [Recherche > Facettes](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=tbx_brand), panneau Catégories, catégorie de tête (**Toolbox Bricolage**), Marque - Affichage **Auto**, sans position.
+8. [Paramètres, onglet Attributs](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=tbx_voltage) - Tension, Affiché dans l'autocomplete
    **décoché**.
-9. Merchandising > Recommandations > Recommandations automatiques - supprimez "Demo related" et "Demo cross-sell".
+9. [Merchandising > Recommandations > Recommandations automatiques](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20tbx) - "Demo tbx 2.11 - related, Mesure & Traçage to Mesure & Traçage" et "Demo tbx 2.12 - cross-sell, Tournevis to Embouts de vissage" **désactivées**.
 10. Dans la boutique, videz le panier.
 11. Vérifiez à nouveau l'état de départ (Avant de commencer, étape 4).
 
@@ -778,7 +777,9 @@ La boutique se comporte exactement comme avant.
 Chaque étape, compteur et nom de produit a été vérifié sur une instance réelle le 2026-11-02, via
 l'API du back office : les étapes dans cet ordre, chaque changement gardé, puis la remise à zéro.
 L'étape 2.1 a été mesurée seule, depuis l'état de départ : le parcours cumulé utilisait un autre
-synonyme, et aucune étape suivante ne cherche un mot que `clé anglaise` modifie.
+synonyme. Elle a été revérifiée le 2026-12-09 sur une stack locale, avec le synonyme de ce guide :
+chaque nombre et chaque nom correspondent, et `clé` seul (18 résultats, la section Matériau de
+l'autocomplete) ne change pas, donc les étapes suivantes ne sont pas touchées.
 Le 2026-11-09, un script Playwright a parcouru le guide de la boutique papershop dans les écrans
 du back office et de la boutique, et les libellés d'écran de ce guide ont été corrigés d'après ce
 passage.

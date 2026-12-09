@@ -61,6 +61,20 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
+    # Shop-only products, shown with their own badge in the storefront and pushed by the boost
+    # "Demo llv 2.4 - exclusives first, on every search" (demo step 2.4). Set only on non-book products,
+    # like llv_is_eco.
+    product_llv_is_exclusive:
+        metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
+        code: llv_is_exclusive
+        type: boolean
+        defaultLabel: 'Exclusive'
+        isSearchable: false
+        weight: 1
+        isSpellchecked: false
+        isFilterable: true
+        isSortable: false
+        isUsedForRules: true
     product_llv_paper_weight:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
         code: llv_paper_weight

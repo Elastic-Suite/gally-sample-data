@@ -1,7 +1,7 @@
 include:
     - ../categories.yaml
 
-# Two boosts, one on and one off.
+# Three boosts, one on and two off.
 #
 # The request type decides which limitation is read: product_catalog reads the category
 # limitation, product_search reads the query text one, and product_autocomplete is left out
@@ -11,7 +11,7 @@ include:
 # the result page on the next search, which is the whole point of the feature.
 Gally\Boost\Entity\Boost:
     tbx_boost1:
-        name: 'Sans fil d''abord'
+        name: 'tbx - cordless first, in Power tools and searches with perceuse or drill'
         isActive: true
         fromDate: null
         toDate: null
@@ -20,13 +20,23 @@ Gally\Boost\Entity\Boost:
         modelConfig: '<strval(''{"constant_score_value":"100"}'')>'
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
     tbx_boost2:
-        name: 'Brushless en tête'
+        name: 'Demo tbx 2.4 - brushless first, on every search'
         isActive: false
         fromDate: null
         toDate: null
         conditionRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"tbx_motor_type","operator":"eq","attribute_type":"select","value":"brushless"}]}'')>'
         model: !php/const Gally\Boost\Service\Model\ConstantScore::MODEL_CONSTANT_SCORE
         modelConfig: '<strval(''{"constant_score_value":"80"}'')>'
+        localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
+    # Shipped disabled for demo step 2.5: the presenter turns it on in the back office.
+    tbx_boost_demo:
+        name: 'Demo tbx 2.5 - promotions first, on every search'
+        isActive: false
+        fromDate: null
+        toDate: null
+        conditionRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sale","operator":"eq","attribute_type":"boolean","value":true}]}'')>'
+        model: !php/const Gally\Boost\Service\Model\ConstantScore::MODEL_CONSTANT_SCORE
+        modelConfig: '<strval(''{"constant_score_value":"100"}'')>'
         localizedCatalogs: ['@toolbox_fr', '@toolbox_en', '@toolbox_de']
 
 Gally\Boost\Entity\Boost\RequestType:
@@ -43,11 +53,15 @@ Gally\Boost\Entity\Boost\RequestType:
         boost: '@tbx_boost2'
         requestType: 'product_search'
         applyToAll: true
+    tbx_boost_demo_request_type:
+        boost: '@tbx_boost_demo'
+        requestType: 'product_search'
+        applyToAll: true
 
 Gally\Boost\Entity\Boost\CategoryLimitation:
     tbx_boost_category_limitation1:
         boost: '@tbx_boost1'
-        category: '@cat_tbx_85'
+        category: '@cat_tbx_10'
 
 Gally\Boost\Entity\Boost\SearchLimitation:
     tbx_boost_search_limitation1:

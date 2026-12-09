@@ -21,7 +21,7 @@ Les démos sont listées dans [README.md](README.md).
 | Rupture de stock | 11 produits |
 | En promotion | 38 produits |
 | Articles | 15 |
-| Types de produits | simples uniquement ; 47 filtres, dont 6 spécifications triables |
+| Types de produits | simples uniquement ; 48 filtres, dont 6 spécifications triables |
 | Attributs en autocomplétion | marque, matériau de l'outil, couleur de peinture |
 
 ## Catégories
@@ -36,7 +36,7 @@ règle.
 | Batteries & Chargeurs (Batteries & Chargers) | `cat_tbx_19` | 25 | batteries 12V, 18V, 36V et chargeurs |
 | Protection des yeux (Eye Protection) | `cat_tbx_69` | 5 | fait partie de Sécurité & EPI (Safety & PPE, 35 produits) |
 | Machines d'atelier (Workshop Machines) | `cat_tbx_76` | 49 | le tri par "Puissance (W)" fonctionne ici, la plus petite machine d'abord |
-| Univers 18V sans fil (18V cordless range) | `cat_tbx_85` | 45 | construite par une règle : sans fil, ou batterie 18V ; uniquement dans le menu principal |
+| Rénover sa salle de bain (Bathroom makeover) | `cat_tbx_85` | 38 | construite par une règle sur l'attribut Projet : tous les produits pour une salle de bain, de 7 univers ; uniquement dans le menu principal |
 
 ## Produits à connaître
 
@@ -63,50 +63,80 @@ règle.
 ## Recommandations dans la boutique
 
 État de départ, avant les étapes 2.11-2.12 de la démo, mesuré en direct sur `toolbox_fr` le
-2026-12-03. Les liens ouvrent la boutique française (`toolbox_fr`) ; les mêmes SKU donnent les
-mêmes produits dans `toolbox_en` et `toolbox_de`. En français, les bandeaux s'appellent "Vous
-aimerez aussi" (fiche produit) et "Complète bien votre panier" (panier) ; en anglais "You May Also
-Like" et "Goes well with your cart".
+2026-12-09. Les liens ouvrent la boutique française (`toolbox_fr`) ; les mêmes SKU donnent les
+mêmes produits dans `toolbox_en` et `toolbox_de`. Les bandeaux s'appellent :
 
-La fiche produit demande les produits associés et se rabat sur la vente croisée, jusqu'à 6. Le
-panier demande la vente croisée de chaque produit qu'il contient et fusionne les listes, jusqu'à 8.
-La montée en gamme n'est jamais demandée.
+| Bandeau | Français | Anglais |
+|---|---|---|
+| Fiche produit, produits associés | Dans le même rayon | In the same aisle |
+| Fiche produit, montée en gamme | Pour les bricoleurs les plus exigeants | For the most demanding DIYers |
+| Panier | N'oubliez pas | Don't forget |
 
-Chaque règle relie un SKU source à une liste fixe de SKU. 247 produits sur 525 affichent un bandeau
-sur leur fiche, 190 dans le panier.
+La fiche produit demande les produits associés et se rabat sur la vente croisée, jusqu'à 6, puis
+la montée en gamme, jusqu'à 6, dans un second bandeau. Le panier demande la vente croisée de
+chaque produit qu'il contient et fusionne les listes, jusqu'à 8.
+
+Les règles portent sur les catégories et le prix, pas sur des listes de produits : un produit
+ajouté plus tard est couvert aussi.
+
+- **Produits associés :** la même famille d'abord, pour 20 familles d'outillage à main,
+  d'électroportatif et d'accessoires : toutes sauf la mesure. Puis le même univers (Outillage à main, Peinture...).
+- **Vente croisée :** 13 associations entre familles, comme les perceuses vers les batteries, les
+  chargeurs, les forets et les lunettes de protection.
+- **Montée en gamme :** le même univers, en deux paliers de prix. Les produits les plus chers d'un
+  univers n'ont pas de montée en gamme.
+
+Les cibles ne gardent que les produits en stock, dans un ordre fixe. Les 525 produits affichent un
+bandeau sur leur fiche, 447 une montée en gamme, et 227 un bandeau dans le panier.
 
 | Où | Ouvrir ou ajouter | Ce qui s'affiche | Pourquoi |
 |---|---|---|---|
-| Fiche produit | [Perceuse-visseuse sans fil ForceMax 18V 50 Nm](https://demo.gally.dev/example/toolbox_fr/product/TBX-ELP-PV-001) (`TBX-ELP-PV-001`) | produits associés, 3 autres perceuses : ForceMax 18V Brushless 82 Nm, ForceMax 12V 30 Nm, TurboTec 18V 55 Nm | règle de produits associés de `TBX-ELP-PV-001` ; sa vente croisée attend le panier |
-| Fiche produit, repli | [Perceuse à percussion filaire 1010W mandrin 16 mm Pro](https://demo.gally.dev/example/toolbox_fr/product/TBX-ELP-PV-010) (`TBX-ELP-PV-010`) | vente croisée, 4 : Coffret 25 forets HSS métal 1-13 mm, Foret étagé HSS 4-32 mm, Lunettes de protection teintées solaires BricoSafe, Casque antibruit électronique 24 dB BricoSafe | aucune règle de produits associés, donc la fiche se rabat sur la vente croisée de `TBX-ELP-PV-010` |
-| Panier | ajouter la perceuse `TBX-ELP-PV-001` | vente croisée, 6 : Batterie ForceMax 18V 2.0 Ah, Batterie ForceMax 18V 4.0 Ah, Chargeur ForceMax 12V standard, Coffret 19 forets HSS métal 1-10 mm, Coffret 7 forets béton SDS+ 5-12 mm, des lunettes de protection | règle de vente croisée de `TBX-ELP-PV-001` |
-| Panier, deux produits | ajouter la perceuse et la perceuse à percussion `TBX-ELP-PV-010` | 8 : les 6 de la perceuse, puis Coffret 25 forets HSS métal 1-13 mm et Foret étagé HSS 4-32 mm | les deux règles de vente croisée, fusionnées et coupées à 8 : les 2 derniers de la perceuse à percussion tombent |
+| Fiche produit | [Perceuse-visseuse sans fil ForceMax 18V 50 Nm](https://demo.gally.dev/example/toolbox_fr/product/TBX-ELP-PV-001) (`TBX-ELP-PV-001`) | produits associés, 6 perceuses : la même en kit 2x4Ah, ForceMax 18V Brushless 82 Nm et son kit, ForceMax 12V 30 Nm, TurboTec 18V 55 Nm et son kit. Montée en gamme, 6 : le kit 50 Nm, la Brushless 82 Nm et son kit, le kit TurboTec, une visseuse à chocs 350 Nm, une clé à chocs 400 Nm | règle de famille Perceuses & Visseuses ; montée en gamme de l'électroportatif à partir de 110 € |
+| Fiche produit, repli sur l'univers | [Mètre ruban 5 m](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-ME-001) (`TBX-OAM-ME-001`) | produits associés, 6 tournevis, de Jeu de 6 tournevis plat et cruciforme à Tournevis dynamométrique réglable 1-5 Nm. Montée en gamme, 6 : deux jeux de tournevis, un porte-embouts, deux jeux de clés, une clé à molette | la mesure n'a pas de règle de famille, donc la règle de l'outillage à main remplit le bandeau. C'est le "avant" de l'étape 2.11 de la démo |
+| Panier | ajouter la perceuse `TBX-ELP-PV-001` | vente croisée, 8 batteries : ForceMax 18V 2.0, 4.0, 5.0 et 8.0 Ah, TurboTec 18V 2.0, 4.0, 5.0 et 6.0 Ah | association des perceuses. Les batteries viennent en premier dans son ordre fixe et prennent les 8 places : forets et lunettes ne s'affichent pas |
+| Panier, deux produits | ajouter la perceuse et la perceuse à percussion `TBX-ELP-PV-010` | les mêmes 8 batteries | les deux sont des perceuses : une seule association, fusionnée sans doublon |
 
-- **Aucune recommandation :** [Mètre ruban 5 m](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-ME-001) (`TBX-OAM-ME-001`) n'a aucune règle, donc ni sa fiche ni un panier qui le contient
-  n'affichent de bandeau. C'est le "avant" de l'étape 2.11 de la démo.
-- **Montée en gamme :** affichée nulle part - la boutique ne la demande jamais. Les 67 règles
-  existent (la perceuse `TBX-ELP-PV-001` en a 2 : ses versions en kit avec batteries) mais ne se
-  voient que dans le back-office. Cinq produits n'ont qu'une règle de montée en gamme et n'affichent
-  rien, comme la prise connectée `TBX-ELE-DM-001`.
+- **Pas de bandeau dans le panier :** l'outillage à main n'a pas de vente croisée. Un panier qui ne
+  contient qu'[un tournevis](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-TV-001)
+  (`TBX-OAM-TV-001`) ou le mètre ruban n'affiche aucun bandeau. Le tournevis est le "avant" de
+  l'étape 2.12 de la démo.
+- **Pas de montée en gamme :** [Peinture murale mat blanc 10 L PeintExpress](https://demo.gally.dev/example/toolbox_fr/product/TBX-PEI-PM-001)
+  (`TBX-PEI-PM-001`), 49,90 €, est au-dessus du palier haut de la peinture (40 €) : elle n'affiche
+  que les produits associés.
+- **Le même produit dans deux bandeaux :** les produits associés et la montée en gamme de la
+  perceuse ont quatre produits en commun. Une règle ne peut pas écarter ce qu'un autre bandeau
+  affiche déjà.
 
 ## Merchandising configuré
 
 - **Boosts**
-  - "Sans fil d'abord" - actif, +100, les trois vitrines. Remonte les produits Sans fil = oui sur
-    les recherches contenant `perceuse` ou `drill`, et dans la catégorie `cat_tbx_85`.
-  - "Brushless en tête" - inactif, +80, type de moteur = brushless, sur toute recherche. Livré
+  - "tbx - cordless first, in Power tools and searches with perceuse or drill" - actif, +100, les trois vitrines. Remonte les produits Sans fil = oui sur
+    les recherches contenant `perceuse` ou `drill`, et dans la catégorie Outillage électroportatif `cat_tbx_10`.
+  - "Demo tbx 2.4 - brushless first, on every search" - inactif, +80, type de moteur = brushless, sur toute recherche. Livré
     désactivé pour être activé depuis l'admin.
+  - "Demo tbx 2.5 - promotions first, on every search" - inactif, +100, Promotion = oui, sur toute
+    recherche, `toolbox_fr` uniquement. Livré désactivé pour l'étape 2.5 de la démo.
 - **Thésaurus**
   - synonymes, un thésaurus par vitrine : `disqueuse` = `meuleuse` (fr), `spanner` = `wrench` (en), `flex` = `winkelschleifer` (de)
   - expansion `visseuse` -> `perceuse`, `tournevis` (`toolbox_fr` uniquement, dans un seul sens)
-- **Catégorie construite par une règle (virtuelle)** - "Univers 18V sans fil" `cat_tbx_85`, 45
-  produits : outils sans fil et batteries 18V.
-- **Recommandations** - 154 produits associés, 190 ventes croisées, 67 montées en gamme, toutes des
-  règles posées à la main. Le storefront affiche les produits associés ("You May Also Like" sur la
-  fiche produit) et la vente croisée (panier), pas la montée en gamme.
-  - `TBX-ELP-PV-001` : associés = trois autres perceuses ; vente croisée = deux batteries ForceMax,
-    un chargeur, deux coffrets de forets, des lunettes de sécurité ; montée en gamme = la même
-    perceuse en kit avec deux batteries 4Ah, et le kit brushless 82 Nm.
+  - livrés désactivés pour les étapes 2.1 et 2.2 de la démo, `toolbox_fr` uniquement : le synonyme
+    `clé anglaise` = `clé à molette` et l'expansion `printemps` vers `tondeuse`, `taille-haie`,
+    `arrosage`, `sécateur`, `terreau`. Leurs noms commencent par "Demo tbx 2.1" et "Demo tbx 2.2".
+- **Catégorie construite par une règle (virtuelle)** - "Rénover sa salle de bain" `cat_tbx_85`, 38
+  produits. Règle : Projet contient Salle de bain. Elle rassemble robinetterie, mastics, peinture
+  pour pièces humides, trépans carrelage, éclairage étanche, fixations et gants, de 7 univers que
+  l'arbre des catégories sépare.
+  - Projet (`tbx_project`) est un filtre à choix multiples posé sur 268 produits : Salle de bain,
+    Repeindre une pièce, Jardin & terrasse, Électricité, Premier logement, Atelier bois. Un produit
+    peut servir plusieurs projets.
+- **Recommandations** - 66 règles sur les catégories et le prix, pour les trois vitrines. Le
+  storefront affiche les trois sortes.
+  - produits associés : 20 règles de famille, priorité 10, puis 11 règles d'univers, priorité 100
+  - vente croisée : 13 associations entre familles
+  - montée en gamme : 22 règles, deux paliers de prix par univers
+  - deux règles de plus, livrées désactivées pour la démo, `toolbox_fr` uniquement, priorité 0 :
+    "Demo tbx 2.11" (produits associés, Mesure & Traçage vers Mesure & Traçage) et "Demo tbx 2.12" (vente
+    croisée, Tournevis vers Embouts de vissage). Les 66 ci-dessus sont les règles actives.
 - **Attributs en autocomplétion** - `tbx_brand`, `tbx_tool_material`, `tbx_paint_color`.
 - **Recherche vectorielle** - la page de recherche vectorielle propose des requêtes mesurées sur
   cette boutique : les premières renvoient 0 depuis la barre de recherche, la dernière est un
@@ -114,7 +144,7 @@ sur leur fiche, 190 dans le panier.
 
 ## Lacunes connues
 
-- "Univers 18V sans fil" n'apparaît pas dans le filtre de catégorie de "Toolbox Bricolage".
+- "Rénover sa salle de bain" n'apparaît pas dans le filtre de catégorie de "Toolbox Bricolage".
 - Aucun produit n'a de variantes, donc pas de sélecteur de taille ou de couleur.
 - L'électroportatif n'a aucune valeur de puissance ; le trier par puissance n'a pas d'effet.
 - Le modèle vectoriel est pensé d'abord pour l'anglais. En français, les phrases courtes marchent :
@@ -125,14 +155,16 @@ sur leur fiche, 190 dans le panier.
   et la même catégorie : `TBX-ELP-SE-008` est "Scie à onglet 216 mm 1500W" en français et "Cordless
   reciprocating saw 18V body only ForceMax" en anglais ; `TBX-OAM-TV-005` est un jeu de 7 tournevis
   isolés en français et un seul tournevis court en anglais.
-- Les recommandations sont des règles, pas un apprentissage sur les données de tracking. Un produit
-  sans règle n'affiche aucun bandeau. Les 67 règles de montée en gamme ne sont affichées nulle part.
+- Les recommandations sont des règles sur les catégories et le prix, pas un apprentissage sur les
+  données de tracking. Elles viennent dans un ordre fixe : un outil de mesure affiche six
+  tournevis, et le panier de la perceuse n'affiche que des batteries. Une règle ne peut pas dire
+  "la même marque" ni "plus cher que ce produit".
 
 ## Sources et reproduction
 
 Chiffres repris de l'ancien script de démo (date de mesure non notée). Nombre de produits par
-catégorie, boosts, thésaurus et nombre de recommandations recomptés dans les fixtures
-(`src/DataFixtures/00_toolbox/`) le 2026-11-02.
+catégorie, boosts et thésaurus recomptés dans les fixtures (`src/DataFixtures/00_toolbox/`) le
+2026-11-02 ; nombre de recommandations et couverture le 2026-12-09.
 
 **Mesuré en direct le 2026-11-27**, sur un chargement neuf de cette branche :
 
@@ -151,5 +183,5 @@ catégorie, boosts, thésaurus et nombre de recommandations recomptés dans les 
 - Un chiffre est **attendu** (lu dans les fixtures de `src/DataFixtures/00_toolbox/`) sauf si cette
   section le dit **mesuré** en direct, avec sa date.
 - Mesurez sur un chargement neuf, ou après la section Remise à zéro du guide de démo. Ce que la démo
-  crée en direct (thésaurus, boosts et réglages nommés dans ses étapes) n'est pas dans les données
-  commitées, et change les résultats de recherche.
+  change en direct (les éléments "Demo" qu'elle active et les réglages nommés dans ses étapes) n'est
+  pas dans l'état commité, et change les résultats de recherche.

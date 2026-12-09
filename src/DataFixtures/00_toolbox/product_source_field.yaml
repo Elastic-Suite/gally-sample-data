@@ -541,3 +541,14 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: false
         isSortable: false
         isUsedForRules: false
+    # Shop by project, across the category tree: one product can serve several projects. The
+    # virtual category "Renover sa salle de bain" (cat_tbx_85) is built on it.
+    product_tbx_project:
+        metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
+        code: tbx_project
+        type: select
+        defaultLabel: 'Project'
+        isSearchable: false
+        isFilterable: true
+        isSortable: false
+        isUsedForRules: true

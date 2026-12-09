@@ -97,23 +97,23 @@ can change one and not the other.
 About 3 minutes, back office only. Change nothing yet: name each area, and say which step of
 part 2 will use it.
 
-1. **Analyze** - what shoppers do in the shop: **Results** and **Search usage**. It comes back in
+1. **Analyze** - what shoppers do in the shop: [**Results**](https://demo.gally.dev/admin/analyze/results) and [**Search usage**](https://demo.gally.dev/admin/analyze/search_usage). It comes back in
    part 4.
 2. **Merchandize** - what the shopper sees, and in which order:
-   - **Categories**: the category tree, the product order, the default sort, and categories built
+   - [**Categories**](https://demo.gally.dev/admin/merchandize/categories): the category tree, the product order, the default sort, and categories built
      from a rule (steps 2.6, 2.7, 2.10).
-   - **Recommenders**: related products and cart suggestions (steps 2.11, 2.12).
-   - **Boosts**: rules that lift some products in search results (steps 2.4, 2.5).
+   - [**Recommenders**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid): related products and cart suggestions (steps 2.11, 2.12).
+   - [**Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid): rules that lift some products in search results (steps 2.4, 2.5).
 3. **Search** - how a search is understood and filtered:
-   - **Configuration > Attributes**: how much each attribute counts in a search, and how its text
+   - [**Configuration > Attributes**](https://demo.gally.dev/admin/search/configuration/attributes): how much each attribute counts in a search, and how its text
      is read (box of step 2.9).
-   - **Facets**: which filters show, in which category, in which order (step 2.8).
-   - **Thesaurus**: synonyms and expansions (steps 2.1, 2.2).
-   - **Vector search**: which attributes feed vector search (box of step 2.3).
+   - [**Facets**](https://demo.gally.dev/admin/search/facets): which filters show, in which category, in which order (step 2.8).
+   - [**Thesaurus**](https://demo.gally.dev/admin/search/thesaurus/grid): synonyms and expansions (steps 2.1, 2.2).
+   - [**Vector search**](https://demo.gally.dev/admin/search/vector): which attributes feed vector search (box of step 2.3).
 4. **Settings** - shop-wide behaviour:
-   - **Attributes**: which attributes are searchable, sortable, or shown in the autocomplete
+   - [**Attributes**](https://demo.gally.dev/admin/settings/attributes): which attributes are searchable, sortable, or shown in the autocomplete
      (step 2.9, box of step 2.7).
-   - **Configurations**: vector search on no result (step 2.3), and the relevance defaults of
+   - [**Configurations**](https://demo.gally.dev/admin/settings/configurations): vector search on no result (step 2.3), and the relevance defaults of
      step 3.3.
 
 There is no catalog selector for the whole back office: each screen has its own. It is called
@@ -145,7 +145,7 @@ Do not undo the change: the next step builds on it.
 
 1. **Before:** search `jumper` - **0 results**. A British shopper says jumper, the catalogue uses
    the American word, sweater. Both words name the same garment.
-2. **Back office:** go to **Search > Thesaurus**, click **Create thesaurus**.
+2. **Back office:** open [**Search > Thesaurus**](https://demo.gally.dev/admin/search/thesaurus/create) - the creation form opens.
 3. Fill in:
    - Name: "Demo jumper", Enable: on
    - Context type: **Localized catalog**, then Localized catalog(s): COM English Catalog
@@ -180,7 +180,7 @@ Do not undo the change: the next step builds on it.
 > - **Say it:** "You decide what a broad word means in your shop. One term, and a whole season answers."
 
 1. **Before:** search `office` - **0 results**.
-2. **Back office:** **Search > Thesaurus**, click **Create thesaurus**.
+2. **Back office:** [**Search > Thesaurus**](https://demo.gally.dev/admin/search/thesaurus/create) - the creation form opens.
 3. Fill in:
    - Name: "Demo office", Enable: on
    - Context type: **Localized catalog**, then Localized catalog(s): COM English Catalog
@@ -197,7 +197,7 @@ its own 4. This is how a merchant builds an occasion, or makes a broad word brin
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> In **Merchandize > Categories**, a category has **Use category name in product search**. Today
+> In [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories), a category has **Use category name in product search**. Today
 > `jewelry` finds nothing, although the category exists. With this setting and a reindex, the
 > category name would become a search word and the jewellery would come back.
 
@@ -213,7 +213,7 @@ its own 4. This is how a merchant builds an occasion, or makes a broad word brin
 
 1. **Before:** search `a belt for my jeans` - **0 results**. Same for `sparkly earrings` and
    `comfortable trousers for summer`.
-2. **Back office:** go to **Settings > Configurations**, tab **Vector Search**.
+2. **Back office:** go to [**Settings > Configurations**](https://demo.gally.dev/admin/settings/configurations/vector_search), tab **Vector Search**.
 3. Set **Configuration applies to:** COM English Catalog.
 4. Turn on **Use on no result**. Click **Save**.
 5. **After:**
@@ -233,7 +233,7 @@ the words you expect; this covers the ones you did not.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> In **Search > Vector search**, the columns **Vectorisable** and
+> In [**Search > Vector search**](https://demo.gally.dev/admin/search/vector), the columns **Vectorisable** and
 > **Prompt** choose which attributes feed vector search, and the text Gally builds from them. Today
 > only **Product Name** is vectorised. Do not tick anything there: a box is saved at once.
 
@@ -249,7 +249,7 @@ the words you expect; this covers the ones you did not.
 
 1. **Before:** search `tank`. Valeria Two-Layer Tank, with the "On Sale" badge, is 8th. Search
    `pants`: Honora Wide Leg Pants, also on sale, is 6th.
-2. **Back office:** go to **Merchandize > Boosts**, click **Create boost**.
+2. **Back office:** open [**Merchandize > Boosts**](https://demo.gally.dev/admin/merchandize/boost/create) - the creation form opens.
 3. Fill in:
    - Name: "Demo sale", Enable: on
    - Localized catalog(s): COM English Catalog
@@ -282,14 +282,14 @@ the words you expect; this covers the ones you did not.
 > - **Impact:** The same message along the whole path, from the first letters typed to the results page.
 > - **Say it:** "One rule, applied wherever you choose - the popup included."
 
-Venia ships one rule, `Boost "Tank dress"`: on searches containing "dress", it lifts the Tank
+Venia ships one rule, `Legacy - Tank products first, in Dresses and searches with dress`: on searches containing "dress", it lifts the Tank
 dresses. It applies to the results page, not to the search box popup.
 
 1. **Before:** type `dress` and stop. The popup products start with Candace Dress, then Angelina
    Tank, Felicia Maxi, Veronica Maxi. Press Enter: the results page shows Angelina, Valentina,
    Alexia Maxi, Karena Halter, Flora, Athena. Alexia and Karena are on sale: the boost of step 2.4
    adds to the Tank dress rule there. The two lists differ.
-2. **Back office:** go to **Merchandize > Boosts**, open **`Boost "Tank dress"`**.
+2. **Back office:** go to [**Merchandize > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Tank), open **`Legacy - Tank products first, in Dresses and searches with dress`**.
 3. In **Request type**, add **Autocomplete**, with the same search limitation. Save.
 4. **After:** type `dress` again. The popup now starts with Angelina, Valentina, Flora, Athena
    Tank Dress and Paulina Draped Tank Dress: the Tank dresses come first.
@@ -313,7 +313,7 @@ dresses. It applies to the results page, not to the search box popup.
 
 1. **Before:** the homepage row "Our selection" shows Gold Omni Bangle Set, Gold Cirque Earrings,
    Silver Cirque Earrings.
-2. **Back office:** go to **Merchandize > Categories**.
+2. **Back office:** go to [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories).
 3. Choose the catalog COM Catalog and the English locale.
 4. Select the **top category** of the tree, **Default Category**.
 5. Check that **Default sorting** is **Position**. Pinning is refused otherwise.
@@ -337,14 +337,14 @@ decides what greets the shopper.
 > - **Say it:** "Each category opens sorted the way its shoppers buy."
 
 1. **Before:** open [Accessories > Jewelry](https://demo.gally.dev/example/com_en/category/cat_5). Gold Omni Bangle Set (78) is first.
-2. **Back office:** **Merchandize > Categories**, select **Default Category > Accessories > Jewelry**.
-3. Set **Default sorting** to **Price**. Save.
+2. **Back office:** [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories), select **Default Category > Accessories > Jewelry**.
+3. Set **Default sorting** to **Price**. Save. If the first save returns an error, save again.
 4. **After:** reload the shop with **F5**. Jewelry opens cheapest first: Gold Sol Earrings and
    Silver Sol Earrings at 48, and Night Out Collection at 156 last.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> In **Settings**, tab **Attributes**, the column **Sortable** turns an attribute into a sort
+> In [**Settings**, tab **Attributes**](https://demo.gally.dev/admin/settings/attributes), the column **Sortable** turns an attribute into a sort
 > option in the shop, for example **Material**. The option would appear at once, but the sort would
 > work only after a reindex.
 
@@ -361,7 +361,7 @@ decides what greets the shopper.
 1. **Before:** open [Accessories](https://demo.gally.dev/example/com_en/category/cat_3). No Brand filter: only 4 of the 24 products have a brand.
    By default, Gally shows a filter only when at least 90 % of the products on the page have that
    attribute, and it recomputes this for every page, search and filter.
-2. **Back office:** go to **Search > Facets**. In the **Categories** panel on the left, under **By
+2. **Back office:** go to [**Search > Facets**](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=accessory_brand). In the **Categories** panel on the left, under **By
    category**, select **Default Category > Accessories**.
 3. On the brand attribute row - labelled **Marque** in the back office:
    - Display: **Displayed**
@@ -383,7 +383,7 @@ decides what greets the shopper.
 > - **Say it:** "You choose which attributes may appear while typing. Gally shows the ones that fit the query."
 
 1. **Before:** type `necklace`. Sections for Color and Material - no brand.
-2. **Back office:** go to **Settings**, tab **Attributes**.
+2. **Back office:** go to [**Settings**, tab **Attributes**](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=accessory_brand).
 3. On the brand attribute (**Marque**), tick **Displayed in autocomplete**. The box is saved at once, with no
    Save button.
 4. **After:** type `necklace` - a new Brand section: Luma 2, Venia 1.
@@ -397,8 +397,8 @@ Brand section, `dress` does not.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> **Searchable** is on this screen. The other columns are on **Search > Configuration >
-> Attributes**, page **Searchable attributes**. Point at the columns, do not tick them: a box is
+> **Searchable** is on this screen. The other columns are on [**Search > Configuration >
+> Attributes**](https://demo.gally.dev/admin/search/configuration/attributes), page **Searchable attributes**. Point at the columns, do not tick them: a box is
 > saved at once.
 >
 > - **Searchable** - this box is ticked for **Marque**. That is why `luma` finds 3 products,
@@ -423,9 +423,9 @@ Brand section, `dress` does not.
 > - **Say it:** "Write the rule once. The category keeps itself up to date."
 
 1. **Before:** open [New Products](https://demo.gally.dev/example/com_en/category/cat_7). 1 product: Venia Stylist Consultation.
-2. **Back office:** **Merchandize > Categories**, select **Default Category > New Products**.
+2. **Back office:** [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories), select **Default Category > New Products**.
 3. Turn on **Virtual category**.
-4. Rule: **Nouveauté** (the new attribute) is equal **true**. Save.
+4. Rule: **Nouveauté** (the new attribute) is equal **true**. Save. If the first save returns an error, save again.
 5. **After:** reload. **12 products**, all with the "New" badge: Night Out Collection, Luna Scarf,
    Angelina and Athena Tank Dress, Selena Pants, and others.
 
@@ -449,8 +449,7 @@ Brand section, `dress` does not.
 
 1. **Before:** open [Claudia Crochet Dress](https://demo.gally.dev/example/com_en/product/VD10) (`VD10`). No recommendation strip: this shop has no
    recommendation rules at all.
-2. **Back office:** go to **Merchandize > Recommenders > Auto recommenders**, click **Create
-   auto recommender**.
+2. **Back office:** open [**Merchandize > Recommenders > Auto recommenders**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/create) - the creation form opens.
 3. Fill in:
    - Enable: on, Name: "Demo related"
    - Localized catalog(s): COM English Catalog
@@ -483,8 +482,7 @@ Brand section, `dress` does not.
 > - **Say it:** "What goes with the cart, suggested at the moment they buy."
 
 1. **Before:** add **Johanna Skirt** to the cart and open the cart. No suggestion strip.
-2. **Back office:** **Merchandize > Recommenders > Auto recommenders**, click **Create auto
-   recommender**.
+2. **Back office:** [**Merchandize > Recommenders > Auto recommenders**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/create) - the creation form opens.
 3. Fill in:
    - Enable: on, Name: "Demo cross-sell"
    - Localized catalog(s): COM English Catalog
@@ -519,6 +517,7 @@ changed.
 
 1. Open the top category, [Default Category](https://demo.gally.dev/example/com_en/category/cat_2), and look at the filters of the whole catalogue (85
    products): Category, Price, Availability, Color, Material, Date_of_manufacture.
+   Skip the last one: it shows a raw code.
    Manufacture_location is not there: its filter comes back as one distance range, 200 km and
    more, with 84 products, so the shop hides it.
 2. Open [Tops](https://demo.gally.dev/example/com_en/category/cat_8) (24 products). Added: Size and Style.
@@ -572,7 +571,7 @@ Do not open Accessories itself here: step 2.8 forced the Brand filter there.
 - Step 3 changes the first letter, which typo tolerance never does. It works because the words
   sound alike (phonetic matching).
 - There is no "did you mean" message. The shopper just gets results.
-- These are shop-wide defaults, in **Settings > Configurations**, tab **Relevance**: **Fuzzy
+- These are shop-wide defaults, in [**Settings > Configurations**](https://demo.gally.dev/admin/settings/configurations/relevance), tab **Relevance**: **Fuzzy
   search**, **Phonetic search**, **Minimum should match**, **Proximity search**. They apply at
   once, but this demo does not change them.
 
@@ -598,7 +597,7 @@ Do not open Accessories itself here: step 2.8 forced the Brand filter there.
 None of the six is on sale, so the boost of step 2.4 does not change this order.
 
 **Point out:** by default the product name weighs ten times more than other fields. The weight of
-each attribute is set in **Search > Configuration > Attributes**, page **Searchable attributes**
+each attribute is set in [**Search > Configuration > Attributes**](https://demo.gally.dev/admin/search/configuration/attributes), page **Searchable attributes**
 (step 2.9), and applies after a reindex.
 
 ### 3.5 Suggested searches
@@ -630,7 +629,7 @@ wrote them.
 > - **Say it:** "One search box for products, categories and articles."
 
 1. Type `dress` and wait - do not press Enter. Under the categories, the popup has a **Blog**
-   section: the articles that match the word, the same ones as in step 3. If the popup shows tabs,
+   section: the articles that match the word, the same ones as the Articles tab in point 3 below. If the popup shows tabs,
    the window is too narrow: click **Blog**.
 2. Press Enter. The results page shows 18 products.
 3. Switch from **Products** to **Articles**. 27 articles, led by "The Cocktail Dress Code, Decoded" and "Finding Your Dress Size Online".
@@ -659,9 +658,11 @@ Every search, product view and add-to-cart in the shop is sent to Gally.
 
 1. In the shop, click the **Gally Insights** button, bottom left. The panel lists the events
    the shop sent.
-2. In the back office, open **Analyze > Search usage**: searches, products viewed, add-to-carts,
+2. In the back office, open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage): searches, products viewed, add-to-carts,
    sessions, and the popular searches table with its conversion rate column.
-3. Open **Analyze > Results**. Choose the catalog, the **Request type** (Search result or Category
+   Show the **Conversion rate** chart: sessions with a search convert at least twice as often as
+   sessions without one.
+3. Open [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results). Choose the catalog, the **Request type** (Search result or Category
    listing), then a search term or a category. It shows the ranking; click a row for that
    product's details. Try `tank`, with the boost of step 2.4 on.
 
@@ -676,7 +677,7 @@ typos, no search that found nothing, nothing older than 180 days.
 ## If something looks wrong
 
 - **A search shows results where the guide says 0** - the previous demo was not reset, or step
-  2.3 is already done. Check Search > Thesaurus and Settings > Configurations, tab Vector
+  2.3 is already done. Check [Search > Thesaurus](https://demo.gally.dev/admin/search/thesaurus/grid) and [Settings > Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), tab Vector
   search.
 - **The sort did not change** - reload with F5.
 - **The popup shows no articles or no suggested searches** - the shop window is 768 pixels wide
@@ -704,7 +705,7 @@ Do not present these as Gally features:
 - the categories in the search box popup (a text match done in the browser)
 - colour swatches, "show more" after five options, the popup waiting for two characters
 - the availability rule and the disabled "add to cart" button
-- upsell: Gally supports upsell rules, but the storefront never shows them, and Venia has none
+- upsell: the product page has an upsell strip, but Venia has no upsell rule, so it stays hidden
 
 ## Things to avoid in this shop
 
@@ -724,17 +725,17 @@ returns the vector search list instead.
 
 Run through this list after the demo, or before it if the starting state check failed.
 
-1. Search > Thesaurus - delete "Demo jumper" and "Demo office".
-2. Settings > Configurations, tab Vector Search, COM English Catalog - Use on no result
+1. [Search > Thesaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo) - delete "Demo jumper" and "Demo office".
+2. [Settings > Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), tab Vector Search, COM English Catalog - Use on no result
    **off**.
-3. Merchandize > Boosts - delete "Demo sale"; `Boost "Tank dress"` request types back to
+3. [Merchandize > Boosts](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo) - delete "Demo sale"; `Legacy - Tank products first, in Dresses and searches with dress` request types back to
    **Category listing** and **Search result** only.
-4. Merchandize > Categories, top category (**Default Category**) - Karena Halter Dress **unpinned**.
-5. Merchandize > Categories, **Default Category > Accessories > Jewelry** - Default sorting **Position**.
-6. Merchandize > Categories, **Default Category > New Products** - Virtual category **off**, rule cleared.
-7. Search > Facets, Categories panel, **Default Category > Accessories**, Marque - Display **Auto**, no position.
-8. Settings, tab Attributes - Marque, Displayed in autocomplete **unticked**.
-9. Merchandize > Recommenders > Auto recommenders - delete "Demo related" and "Demo cross-sell".
+4. [Merchandize > Categories](https://demo.gally.dev/admin/merchandize/categories), top category (**Default Category**) - Karena Halter Dress **unpinned** (**Unpin** button).
+5. [Merchandize > Categories](https://demo.gally.dev/admin/merchandize/categories), **Default Category > Accessories > Jewelry** - Default sorting **Position**.
+6. [Merchandize > Categories](https://demo.gally.dev/admin/merchandize/categories), **Default Category > New Products** - Virtual category **off**, rule cleared.
+7. [Search > Facets](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=accessory_brand), Categories panel, **Default Category > Accessories**, Marque - Display **Auto**, no position.
+8. [Settings, tab Attributes](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=accessory_brand) - Marque, Displayed in autocomplete **unticked**.
+9. [Merchandize > Recommenders > Auto recommenders](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo) - delete "Demo related" and "Demo cross-sell".
 10. In the shop, empty the cart.
 11. Check the starting state again (Before you start, step 4).
 

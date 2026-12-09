@@ -74,7 +74,8 @@ s'appellent "You May Also Like" (fiche produit) et "Goes well with your cart" (p
 
 La fiche produit demande les produits associés et se rabat sur la vente croisée, jusqu'à 6. Le
 panier demande la vente croisée de chaque produit qu'il contient et fusionne les listes, jusqu'à 8.
-La montée en gamme n'est jamais demandée.
+La fiche produit demande aussi la montée en gamme, jusqu'à 6, dans un second
+bandeau.
 
 | Où | Ouvrir ou ajouter | Ce qui s'affiche | Pourquoi |
 |---|---|---|---|
@@ -83,12 +84,12 @@ La montée en gamme n'est jamais demandée.
 
 - **Aucune recommandation :** tous les produits, dans toutes les vitrines Venia et Luma. Les étapes
   2.11 et 2.12 de la démo créent les deux premières règles en direct, sur `com_en` seulement.
-- **Montée en gamme :** affichée nulle part - la boutique ne la demande jamais, et ce catalogue n'a
-  aucune règle de montée en gamme.
+- **Montée en gamme :** la fiche produit la demande, mais ce catalogue n'a aucune règle de montée en
+  gamme, donc le bandeau ne s'affiche jamais.
 
 ## Merchandising configuré
 
-- **Boost "Tank dress"** - actif, +100, `com_en` et `com_fr`. Remonte les produits dont le nom
+- **Legacy - Tank products first, in Dresses and searches with dress** - actif, +100, `com_en` et `com_fr`. Remonte les produits dont le nom
   contient "Tank" sur les recherches contenant "Dress" et dans la catégorie Dresses `cat_14`. Cinq
   robes Tank arrivent en tête dans les deux cas. Ne s'applique pas à `robe`.
 - **Thésaurus**

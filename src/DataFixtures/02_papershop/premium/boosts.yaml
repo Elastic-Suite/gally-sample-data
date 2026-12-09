@@ -7,7 +7,7 @@ include:
 
 Gally\Boost\Entity\Boost:
     llv_boost_eco:
-        name: 'Éco-responsable en tête'
+        name: 'llv - eco products first, in Sélection éco-responsable and searches with papier or paper'
         isActive: true
         fromDate: null
         toDate: null
@@ -15,14 +15,24 @@ Gally\Boost\Entity\Boost:
         model: !php/const Gally\Boost\Service\Model\ConstantScore::MODEL_CONSTANT_SCORE
         modelConfig: '<strval(''{"constant_score_value":"100"}'')>'
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
-    llv_boost_reliure:
-        name: 'Reliure du Nord en tête'
+    llv_boost_exclusive:
+        name: 'Demo llv 2.4 - exclusives first, on every search'
         isActive: false
         fromDate: null
         toDate: null
-        conditionRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"llv_brand","operator":"eq","attribute_type":"select","value":"reliure-du-nord"}]}'')>'
+        conditionRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"llv_is_exclusive","operator":"eq","attribute_type":"boolean","value":true}]}'')>'
         model: !php/const Gally\Boost\Service\Model\ConstantScore::MODEL_CONSTANT_SCORE
         modelConfig: '<strval(''{"constant_score_value":"80"}'')>'
+        localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
+    # Shipped disabled for demo step 2.5: the presenter turns it on.
+    llv_boost_demo:
+        name: 'Demo llv 2.5 - promotions first, on every search'
+        isActive: false
+        fromDate: null
+        toDate: null
+        conditionRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"sale","operator":"eq","attribute_type":"boolean","value":true}]}'')>'
+        model: !php/const Gally\Boost\Service\Model\ConstantScore::MODEL_CONSTANT_SCORE
+        modelConfig: '<strval(''{"constant_score_value":"100"}'')>'
         localizedCatalogs: ['@papershop_fr', '@papershop_en', '@papershop_de']
 
 Gally\Boost\Entity\Boost\RequestType:
@@ -34,8 +44,12 @@ Gally\Boost\Entity\Boost\RequestType:
         boost: '@llv_boost_eco'
         requestType: 'product_search'
         applyToAll: false
-    llv_boost_reliure_product_search:
-        boost: '@llv_boost_reliure'
+    llv_boost_exclusive_product_search:
+        boost: '@llv_boost_exclusive'
+        requestType: 'product_search'
+        applyToAll: true
+    llv_boost_demo_product_search:
+        boost: '@llv_boost_demo'
         requestType: 'product_search'
         applyToAll: true
 

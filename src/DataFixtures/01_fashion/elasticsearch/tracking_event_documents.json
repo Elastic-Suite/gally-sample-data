@@ -195,141 +195,6 @@
         }
       },
       {
-        "@timestamp": "@now:-21d",
-        "id": "tracking_event_11abfebc21fd39c2",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-FRO-RS-001",
-        "child_sku": "FIO-FRO-RS-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_20"
-        },
-        "session_uid": "5ed54356-b929-81ff-854a-7f2b3b9b2783",
-        "session_vid": "6ed26e59-a575-e85b-3f50-58276db8ca16",
-        "group_id": "0",
-        "order": {
-          "order_id": "1000",
-          "total": 1004.2,
-          "price": 199.9,
-          "qty": 2,
-          "row_total": 399.8
-        }
-      },
-      {
-        "@timestamp": "@now:-21d",
-        "id": "tracking_event_5e626ea0657a881b",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-CHA-ES-001",
-        "child_sku": "FIO-CHA-ES-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_20"
-        },
-        "session_uid": "5ed54356-b929-81ff-854a-7f2b3b9b2783",
-        "session_vid": "6ed26e59-a575-e85b-3f50-58276db8ca16",
-        "group_id": "0",
-        "order": {
-          "order_id": "1000",
-          "total": 1004.2,
-          "price": 129.9,
-          "qty": 1,
-          "row_total": 129.9
-        }
-      },
-      {
-        "@timestamp": "@now:-21d",
-        "id": "tracking_event_3b47b6c77e717108",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-ACC-PO-001",
-        "child_sku": "FIO-ACC-PO-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_20"
-        },
-        "session_uid": "5ed54356-b929-81ff-854a-7f2b3b9b2783",
-        "session_vid": "6ed26e59-a575-e85b-3f50-58276db8ca16",
-        "group_id": "0",
-        "order": {
-          "order_id": "1000",
-          "total": 1004.2,
-          "price": 79.9,
-          "qty": 2,
-          "row_total": 159.8
-        }
-      },
-      {
-        "@timestamp": "@now:-21d",
-        "id": "tracking_event_5a533d20031b18bb",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-MAB-BN-001",
-        "child_sku": "FIO-MAB-BN-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_20"
-        },
-        "session_uid": "5ed54356-b929-81ff-854a-7f2b3b9b2783",
-        "session_vid": "6ed26e59-a575-e85b-3f50-58276db8ca16",
-        "group_id": "0",
-        "order": {
-          "order_id": "1000",
-          "total": 1004.2,
-          "price": 149.9,
-          "qty": 2,
-          "row_total": 299.8
-        }
-      },
-      {
-        "@timestamp": "@now:-21d",
-        "id": "tracking_event_61855f1d06b5dfee",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-LIN-CC-001",
-        "child_sku": "FIO-LIN-CC-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_20"
-        },
-        "session_uid": "5ed54356-b929-81ff-854a-7f2b3b9b2783",
-        "session_vid": "6ed26e59-a575-e85b-3f50-58276db8ca16",
-        "group_id": "0",
-        "order": {
-          "order_id": "1000",
-          "total": 1004.2,
-          "price": 14.9,
-          "qty": 1,
-          "row_total": 14.9
-        }
-      },
-      {
         "@timestamp": "@now:-37d",
         "id": "tracking_event_3fb47147020db8a9",
         "event_type": "search",
@@ -940,141 +805,6 @@
         },
         "order": {
           "price": 99.9,
-          "row_total": 199.8
-        }
-      },
-      {
-        "@timestamp": "@now:-6d",
-        "id": "tracking_event_087c0a6c2f005074",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-SPO-BS-001",
-        "child_sku": "FIO-SPO-BS-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_61"
-        },
-        "session_uid": "6d5a4bca-62bb-8234-b0c9-3aa81c0a61bf",
-        "session_vid": "451d5fad-d3f9-50fe-f27d-40a54b7891a3",
-        "group_id": "0",
-        "order": {
-          "order_id": "1002",
-          "total": 531.1,
-          "price": 45.9,
-          "qty": 2,
-          "row_total": 91.8
-        }
-      },
-      {
-        "@timestamp": "@now:-6d",
-        "id": "tracking_event_04d69c933fde3111",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-SPO-LS-001",
-        "child_sku": "FIO-SPO-LS-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_61"
-        },
-        "session_uid": "6d5a4bca-62bb-8234-b0c9-3aa81c0a61bf",
-        "session_vid": "451d5fad-d3f9-50fe-f27d-40a54b7891a3",
-        "group_id": "0",
-        "order": {
-          "order_id": "1002",
-          "total": 531.1,
-          "price": 59.9,
-          "qty": 1,
-          "row_total": 59.9
-        }
-      },
-      {
-        "@timestamp": "@now:-6d",
-        "id": "tracking_event_4679900f7b710c53",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-SPO-VS-001",
-        "child_sku": "FIO-SPO-VS-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_61"
-        },
-        "session_uid": "6d5a4bca-62bb-8234-b0c9-3aa81c0a61bf",
-        "session_vid": "451d5fad-d3f9-50fe-f27d-40a54b7891a3",
-        "group_id": "0",
-        "order": {
-          "order_id": "1002",
-          "total": 531.1,
-          "price": 59.9,
-          "qty": 2,
-          "row_total": 119.8
-        }
-      },
-      {
-        "@timestamp": "@now:-6d",
-        "id": "tracking_event_059b24ee41d419cd",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-SPO-TT-001",
-        "child_sku": "FIO-SPO-TT-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_61"
-        },
-        "session_uid": "6d5a4bca-62bb-8234-b0c9-3aa81c0a61bf",
-        "session_vid": "451d5fad-d3f9-50fe-f27d-40a54b7891a3",
-        "group_id": "0",
-        "order": {
-          "order_id": "1002",
-          "total": 531.1,
-          "price": 29.9,
-          "qty": 2,
-          "row_total": 59.8
-        }
-      },
-      {
-        "@timestamp": "@now:-6d",
-        "id": "tracking_event_1f5e8fdb1a1499a9",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-CHA-BA-001",
-        "child_sku": "FIO-CHA-BA-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_61"
-        },
-        "session_uid": "6d5a4bca-62bb-8234-b0c9-3aa81c0a61bf",
-        "session_vid": "451d5fad-d3f9-50fe-f27d-40a54b7891a3",
-        "group_id": "0",
-        "order": {
-          "order_id": "1002",
-          "total": 531.1,
-          "price": 99.9,
-          "qty": 2,
           "row_total": 199.8
         }
       },
@@ -3636,6 +3366,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-15d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-SPO-TT-003",
+        "context": {
+          "context_type": "search",
+          "context_code": "pull cachemire femme"
+        },
+        "session_uid": "15ae24b8-88a4-5f62-53f1-b76b516f12a0",
+        "session_vid": "2f0737cb-55b4-d593-7287-98c02e93d783",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_c6382f0b829191c1",
+        "child_sku": "FIO-SPO-TT-003",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 39.9,
+          "row_total": 39.9
+        }
+      },
+      {
+        "@timestamp": "@now:-15d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-SPO-TT-003",
+        "context": {
+          "context_type": "search",
+          "context_code": "pull cachemire femme"
+        },
+        "session_uid": "15ae24b8-88a4-5f62-53f1-b76b516f12a0",
+        "session_vid": "2f0737cb-55b4-d593-7287-98c02e93d783",
+        "group_id": "0",
+        "child_sku": "FIO-SPO-TT-003",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_a847ac0bddec0fb0",
+        "order": {
+          "order_id": "1091",
+          "total": 39.9,
+          "price": 39.9,
+          "qty": 1,
+          "row_total": 39.9
+        }
+      },
+      {
         "@timestamp": "@now:-29d",
         "id": "tracking_event_3eba33a5611b5782",
         "event_type": "search",
@@ -3941,33 +3725,6 @@
         }
       },
       {
-        "@timestamp": "@now:-84d",
-        "id": "tracking_event_3211c52f5c302ed5",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-HOM-VB-006",
-        "child_sku": "FIO-HOM-VB-006",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_43"
-        },
-        "session_uid": "0e05e19a-a8a1-a33b-23a8-f9be22ba1f30",
-        "session_vid": "70df3da5-5410-b7fd-92fc-0d415f14aafa",
-        "group_id": "0",
-        "order": {
-          "order_id": "1011",
-          "total": 159.8,
-          "price": 79.9,
-          "qty": 2,
-          "row_total": 159.8
-        }
-      },
-      {
         "@timestamp": "@now:-2d",
         "id": "tracking_event_6a66719b2efd3591",
         "event_type": "search",
@@ -4148,6 +3905,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-88d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-SPO-TT-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "lunettes de soleil"
+        },
+        "session_uid": "02b81b1e-e593-055e-02cb-8b0d14ea00de",
+        "session_vid": "6448e667-7e85-70ec-aff6-96eb7018939e",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_3ba5b587f89686c0",
+        "child_sku": "FIO-SPO-TT-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 35.9,
+          "row_total": 35.9
+        }
+      },
+      {
+        "@timestamp": "@now:-88d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-SPO-TT-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "lunettes de soleil"
+        },
+        "session_uid": "02b81b1e-e593-055e-02cb-8b0d14ea00de",
+        "session_vid": "6448e667-7e85-70ec-aff6-96eb7018939e",
+        "group_id": "0",
+        "child_sku": "FIO-SPO-TT-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_03802c5d69b225ef",
+        "order": {
+          "order_id": "1085",
+          "total": 35.9,
+          "price": 35.9,
+          "qty": 1,
+          "row_total": 35.9
+        }
+      },
+      {
         "@timestamp": "@now:-1d",
         "id": "tracking_event_3d1309eb59e6b87c",
         "event_type": "view",
@@ -4252,33 +4063,6 @@
         },
         "order": {
           "price": 69.9,
-          "row_total": 139.8
-        }
-      },
-      {
-        "@timestamp": "@now:-1d",
-        "id": "tracking_event_4861015761393b32",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-HOM-PC-005",
-        "child_sku": "FIO-HOM-PC-005",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_39"
-        },
-        "session_uid": "7cf9e5de-ba1f-e25f-be2f-697944a3840a",
-        "session_vid": "2f0737cb-55b4-d593-7287-98c02e93d783",
-        "group_id": "0",
-        "order": {
-          "order_id": "1012",
-          "total": 139.8,
-          "price": 69.9,
-          "qty": 2,
           "row_total": 139.8
         }
       },
@@ -4766,33 +4550,6 @@
         }
       },
       {
-        "@timestamp": "@now:-1d",
-        "id": "tracking_event_3b99a91459d6a769",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-FTP-BO-007",
-        "child_sku": "FIO-FTP-BO-007",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_7"
-        },
-        "session_uid": "16462860-3965-5936-dbdc-1a864f3dadc1",
-        "session_vid": "2f0737cb-55b4-d593-7287-98c02e93d783",
-        "group_id": "0",
-        "order": {
-          "order_id": "1014",
-          "total": 45.9,
-          "price": 45.9,
-          "qty": 1,
-          "row_total": 45.9
-        }
-      },
-      {
         "@timestamp": "@now:-11d",
         "id": "tracking_event_05f502a011831e70",
         "event_type": "view",
@@ -4854,33 +4611,6 @@
         },
         "order": {
           "price": 149.9,
-          "row_total": 149.9
-        }
-      },
-      {
-        "@timestamp": "@now:-11d",
-        "id": "tracking_event_5432ca6f229ab6d0",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-CHA-ES-006",
-        "child_sku": "FIO-CHA-ES-006",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_46"
-        },
-        "session_uid": "6007e1e2-501f-8f99-98ff-b00959d93dce",
-        "session_vid": "705a6cd5-d495-3d95-48c9-0f6643498218",
-        "group_id": "0",
-        "order": {
-          "order_id": "1015",
-          "total": 149.9,
-          "price": 149.9,
-          "qty": 1,
           "row_total": 149.9
         }
       },
@@ -5092,6 +4822,60 @@
         "session_uid": "1016641b-6071-0cae-7db9-8b4f4f032538",
         "session_vid": "1134da65-9479-1f25-9e05-3d594bfa9397",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-7d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-SPO-VS-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "\u00e9charpe"
+        },
+        "session_uid": "1016641b-6071-0cae-7db9-8b4f4f032538",
+        "session_vid": "1134da65-9479-1f25-9e05-3d594bfa9397",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_5ce9d349c0e2475d",
+        "child_sku": "FIO-SPO-VS-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 55.9,
+          "row_total": 55.9
+        }
+      },
+      {
+        "@timestamp": "@now:-7d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-SPO-VS-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "\u00e9charpe"
+        },
+        "session_uid": "1016641b-6071-0cae-7db9-8b4f4f032538",
+        "session_vid": "1134da65-9479-1f25-9e05-3d594bfa9397",
+        "group_id": "0",
+        "child_sku": "FIO-SPO-VS-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_6ba9322fc6b80613",
+        "order": {
+          "order_id": "1090",
+          "total": 55.9,
+          "price": 55.9,
+          "qty": 1,
+          "row_total": 55.9
+        }
       },
       {
         "@timestamp": "@now:-13d",
@@ -5425,6 +5209,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-22d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-FTP-BO-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "trench"
+        },
+        "session_uid": "052506e5-7739-8809-dbfb-07da4b0b990f",
+        "session_vid": "6ed26e59-a575-e85b-3f50-58276db8ca16",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_074cf20193ceaff0",
+        "child_sku": "FIO-FTP-BO-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 24.9,
+          "row_total": 24.9
+        }
+      },
+      {
+        "@timestamp": "@now:-22d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-FTP-BO-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "trench"
+        },
+        "session_uid": "052506e5-7739-8809-dbfb-07da4b0b990f",
+        "session_vid": "6ed26e59-a575-e85b-3f50-58276db8ca16",
+        "group_id": "0",
+        "child_sku": "FIO-FTP-BO-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_c3ce396d32bccf05",
+        "order": {
+          "order_id": "1086",
+          "total": 24.9,
+          "price": 24.9,
+          "qty": 1,
+          "row_total": 24.9
+        }
+      },
+      {
         "@timestamp": "@now:-6d",
         "id": "tracking_event_34fcd7976fc27290",
         "event_type": "search",
@@ -5613,6 +5451,60 @@
         "session_uid": "0f097a74-e0b7-2645-02b4-24163bee7b2a",
         "session_vid": "78d85874-d27f-607d-caa9-eeec3be62e9f",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-5d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-LIN-SG-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "jean"
+        },
+        "session_uid": "0f097a74-e0b7-2645-02b4-24163bee7b2a",
+        "session_vid": "78d85874-d27f-607d-caa9-eeec3be62e9f",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_ca056d19e954dec4",
+        "child_sku": "FIO-LIN-SG-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 25.9,
+          "row_total": 25.9
+        }
+      },
+      {
+        "@timestamp": "@now:-5d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-LIN-SG-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "jean"
+        },
+        "session_uid": "0f097a74-e0b7-2645-02b4-24163bee7b2a",
+        "session_vid": "78d85874-d27f-607d-caa9-eeec3be62e9f",
+        "group_id": "0",
+        "child_sku": "FIO-LIN-SG-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_7752986d1291f153",
+        "order": {
+          "order_id": "1088",
+          "total": 25.9,
+          "price": 25.9,
+          "qty": 1,
+          "row_total": 25.9
+        }
       },
       {
         "@timestamp": "@now:-77d",
@@ -6076,6 +5968,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-7d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-LIN-SG-005",
+        "context": {
+          "context_type": "search",
+          "context_code": "soutien-gorge"
+        },
+        "session_uid": "1b8bb6a1-e1ce-ace3-faa3-095348fba748",
+        "session_vid": "1982ce79-05bf-a2de-252a-428e1e065c40",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_9a2020115f19d9fc",
+        "child_sku": "FIO-LIN-SG-005",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 36.9,
+          "row_total": 36.9
+        }
+      },
+      {
+        "@timestamp": "@now:-7d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-LIN-SG-005",
+        "context": {
+          "context_type": "search",
+          "context_code": "soutien-gorge"
+        },
+        "session_uid": "1b8bb6a1-e1ce-ace3-faa3-095348fba748",
+        "session_vid": "1982ce79-05bf-a2de-252a-428e1e065c40",
+        "group_id": "0",
+        "child_sku": "FIO-LIN-SG-005",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_fa35d229288d6fd8",
+        "order": {
+          "order_id": "1094",
+          "total": 36.9,
+          "price": 36.9,
+          "qty": 1,
+          "row_total": 36.9
+        }
+      },
+      {
         "@timestamp": "@now:-41d",
         "id": "tracking_event_0898337b501dd400",
         "event_type": "view",
@@ -6175,33 +6121,6 @@
         },
         "order": {
           "price": 89.9,
-          "row_total": 89.9
-        }
-      },
-      {
-        "@timestamp": "@now:-41d",
-        "id": "tracking_event_5e0b47c7688c6b7e",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-FBA-PA-008",
-        "child_sku": "FIO-FBA-PA-008",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_11"
-        },
-        "session_uid": "32de752f-c952-1440-19bf-140e10e91db5",
-        "session_vid": "1134da65-9479-1f25-9e05-3d594bfa9397",
-        "group_id": "0",
-        "order": {
-          "order_id": "1020",
-          "total": 89.9,
-          "price": 89.9,
-          "qty": 1,
           "row_total": 89.9
         }
       },
@@ -6482,6 +6401,60 @@
         "session_uid": "19822544-b1f1-4c37-da6b-4a2a757a35d3",
         "session_vid": "451d5fad-d3f9-50fe-f27d-40a54b7891a3",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-6d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-FTP-PU-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "sac \u00e0 main cuir"
+        },
+        "session_uid": "19822544-b1f1-4c37-da6b-4a2a757a35d3",
+        "session_vid": "451d5fad-d3f9-50fe-f27d-40a54b7891a3",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_45b1bc83ea283435",
+        "child_sku": "FIO-FTP-PU-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 49.9,
+          "row_total": 49.9
+        }
+      },
+      {
+        "@timestamp": "@now:-6d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-FTP-PU-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "sac \u00e0 main cuir"
+        },
+        "session_uid": "19822544-b1f1-4c37-da6b-4a2a757a35d3",
+        "session_vid": "451d5fad-d3f9-50fe-f27d-40a54b7891a3",
+        "group_id": "0",
+        "child_sku": "FIO-FTP-PU-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_5f4aa747e76f1427",
+        "order": {
+          "order_id": "1093",
+          "total": 49.9,
+          "price": 49.9,
+          "qty": 1,
+          "row_total": 49.9
+        }
       },
       {
         "@timestamp": "@now:-2d",
@@ -7190,33 +7163,6 @@
         }
       },
       {
-        "@timestamp": "@now:-29d",
-        "id": "tracking_event_18a704c87ff92237",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-FRO-RC-008",
-        "child_sku": "FIO-FRO-RC-008",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_17"
-        },
-        "session_uid": "704016aa-93e0-d282-aac0-f6516d052afa",
-        "session_vid": "08271822-dbd3-e8e9-6930-1b020a4ffe67",
-        "group_id": "0",
-        "order": {
-          "order_id": "1023",
-          "total": 45.9,
-          "price": 45.9,
-          "qty": 1,
-          "row_total": 45.9
-        }
-      },
-      {
         "@timestamp": "@now:-24d",
         "id": "tracking_event_3515b0366175065f",
         "event_type": "view",
@@ -7463,33 +7409,6 @@
         },
         "order": {
           "price": 49.9,
-          "row_total": 149.7
-        }
-      },
-      {
-        "@timestamp": "@now:-47d",
-        "id": "tracking_event_4cc3100676bb2b87",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-CHA-MU-002",
-        "child_sku": "FIO-CHA-MU-002",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_48"
-        },
-        "session_uid": "708b9d88-5eb5-b4ae-4b86-4d4437ea3e2d",
-        "session_vid": "596c7c36-3f23-7829-f444-6b2b115b66e4",
-        "group_id": "0",
-        "order": {
-          "order_id": "1024",
-          "total": 149.7,
-          "price": 49.9,
-          "qty": 3,
           "row_total": 149.7
         }
       },
@@ -7752,33 +7671,6 @@
         }
       },
       {
-        "@timestamp": "@now:-4d",
-        "id": "tracking_event_64ad050045a9c7c6",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_fr",
-        "entity_code": "FIO-MAN-ML-004",
-        "child_sku": "FIO-MAN-ML-004",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_23"
-        },
-        "session_uid": "441c5015-345a-4e5d-b6e8-4d7f76c939f6",
-        "session_vid": "667e3124-8029-682c-d156-24c358b430e9",
-        "group_id": "0",
-        "order": {
-          "order_id": "1025",
-          "total": 279.9,
-          "price": 279.9,
-          "qty": 1,
-          "row_total": 279.9
-        }
-      },
-      {
         "@timestamp": "@now:-39d",
         "id": "tracking_event_68bc2c324a710f4f",
         "event_type": "view",
@@ -8006,6 +7898,60 @@
         "session_uid": "07e1569f-a0c6-a059-e2e7-cefd3cc92f2e",
         "session_vid": "58186bf2-2961-f3a4-653a-7fd5617255c2",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-7d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-LIN-BD-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "pull cachemire col V"
+        },
+        "session_uid": "07e1569f-a0c6-a059-e2e7-cefd3cc92f2e",
+        "session_vid": "58186bf2-2961-f3a4-653a-7fd5617255c2",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_76b68ec9fe93e2e4",
+        "child_sku": "FIO-LIN-BD-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 49.9,
+          "row_total": 49.9
+        }
+      },
+      {
+        "@timestamp": "@now:-7d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-LIN-BD-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "pull cachemire col V"
+        },
+        "session_uid": "07e1569f-a0c6-a059-e2e7-cefd3cc92f2e",
+        "session_vid": "58186bf2-2961-f3a4-653a-7fd5617255c2",
+        "group_id": "0",
+        "child_sku": "FIO-LIN-BD-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_167c98b4295b8bf9",
+        "order": {
+          "order_id": "1087",
+          "total": 49.9,
+          "price": 49.9,
+          "qty": 1,
+          "row_total": 49.9
+        }
       },
       {
         "@timestamp": "@now:-8d",
@@ -8424,6 +8370,60 @@
         "session_uid": "0fa776fc-0e40-1b14-6993-ad9453de76fe",
         "session_vid": "0b8ec81d-6a3b-fc4a-c1da-fade22c3f06a",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-22d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-FBA-JE-008",
+        "context": {
+          "context_type": "search",
+          "context_code": "manteau long"
+        },
+        "session_uid": "0fa776fc-0e40-1b14-6993-ad9453de76fe",
+        "session_vid": "0b8ec81d-6a3b-fc4a-c1da-fade22c3f06a",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_3741beacd6a994ce",
+        "child_sku": "FIO-FBA-JE-008",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 62.9,
+          "row_total": 62.9
+        }
+      },
+      {
+        "@timestamp": "@now:-22d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-FBA-JE-008",
+        "context": {
+          "context_type": "search",
+          "context_code": "manteau long"
+        },
+        "session_uid": "0fa776fc-0e40-1b14-6993-ad9453de76fe",
+        "session_vid": "0b8ec81d-6a3b-fc4a-c1da-fade22c3f06a",
+        "group_id": "0",
+        "child_sku": "FIO-FBA-JE-008",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_34b01df76066227b",
+        "order": {
+          "order_id": "1089",
+          "total": 62.9,
+          "price": 62.9,
+          "qty": 1,
+          "row_total": 62.9
+        }
       },
       {
         "@timestamp": "@now:-44d",
@@ -9024,6 +9024,60 @@
         "session_uid": "19757c71-a68c-6d8d-9b92-265e23f8bc7e",
         "session_vid": "78eaecbd-de63-0baa-6434-9ffa432e8133",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-1d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-FBA-PA-005",
+        "context": {
+          "context_type": "search",
+          "context_code": "jean slim femme"
+        },
+        "session_uid": "19757c71-a68c-6d8d-9b92-265e23f8bc7e",
+        "session_vid": "78eaecbd-de63-0baa-6434-9ffa432e8133",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_029a2882bc5df236",
+        "child_sku": "FIO-FBA-PA-005",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 79.9,
+          "row_total": 79.9
+        }
+      },
+      {
+        "@timestamp": "@now:-1d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_fr",
+        "entity_code": "FIO-FBA-PA-005",
+        "context": {
+          "context_type": "search",
+          "context_code": "jean slim femme"
+        },
+        "session_uid": "19757c71-a68c-6d8d-9b92-265e23f8bc7e",
+        "session_vid": "78eaecbd-de63-0baa-6434-9ffa432e8133",
+        "group_id": "0",
+        "child_sku": "FIO-FBA-PA-005",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_5f4c8977cb5fccd5",
+        "order": {
+          "order_id": "1092",
+          "total": 79.9,
+          "price": 79.9,
+          "qty": 1,
+          "row_total": 79.9
+        }
       },
       {
         "@timestamp": "@now:-4d",
@@ -12649,33 +12703,6 @@
         }
       },
       {
-        "@timestamp": "@now:-10d",
-        "id": "tracking_event_1a7044c94fcc9a1d",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-CHA-ES-003",
-        "child_sku": "FIO-CHA-ES-003",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_46"
-        },
-        "session_uid": "434b2286-906b-e03b-e300-c50363c0349e",
-        "session_vid": "6fdce815-5e3a-e571-709d-66710b2e8dc4",
-        "group_id": "0",
-        "order": {
-          "order_id": "1038",
-          "total": 199.8,
-          "price": 99.9,
-          "qty": 2,
-          "row_total": 199.8
-        }
-      },
-      {
         "@timestamp": "@now:-80d",
         "id": "tracking_event_5e177ba71d13e1d6",
         "event_type": "view",
@@ -12741,33 +12768,6 @@
         }
       },
       {
-        "@timestamp": "@now:-80d",
-        "id": "tracking_event_19e6b3fe3cb3d272",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-HOM-TP-004",
-        "child_sku": "FIO-HOM-TP-004",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_36"
-        },
-        "session_uid": "2f52ebfd-6f8b-3476-68ea-8a956a80cd63",
-        "session_vid": "220f85ed-9a34-1c2e-21e4-f4f87f65d453",
-        "group_id": "0",
-        "order": {
-          "order_id": "1039",
-          "total": 107.7,
-          "price": 35.9,
-          "qty": 3,
-          "row_total": 107.7
-        }
-      },
-      {
         "@timestamp": "@now:-27d",
         "id": "tracking_event_7ec4eb1a175c83e9",
         "event_type": "search",
@@ -12807,6 +12807,60 @@
         "session_uid": "091e4585-2f12-8c5c-9790-08570d666408",
         "session_vid": "220f85ed-9a34-1c2e-21e4-f4f87f65d453",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-27d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-LIN-PN-002",
+        "context": {
+          "context_type": "search",
+          "context_code": "black dress long"
+        },
+        "session_uid": "091e4585-2f12-8c5c-9790-08570d666408",
+        "session_vid": "220f85ed-9a34-1c2e-21e4-f4f87f65d453",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_afdfb29c7dbbc1af",
+        "child_sku": "FIO-LIN-PN-002",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 59.9,
+          "row_total": 59.9
+        }
+      },
+      {
+        "@timestamp": "@now:-27d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-LIN-PN-002",
+        "context": {
+          "context_type": "search",
+          "context_code": "black dress long"
+        },
+        "session_uid": "091e4585-2f12-8c5c-9790-08570d666408",
+        "session_vid": "220f85ed-9a34-1c2e-21e4-f4f87f65d453",
+        "group_id": "0",
+        "child_sku": "FIO-LIN-PN-002",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_9652eb2ba9b2ad14",
+        "order": {
+          "order_id": "1097",
+          "total": 59.9,
+          "price": 59.9,
+          "qty": 1,
+          "row_total": 59.9
+        }
       },
       {
         "@timestamp": "@now:-74d",
@@ -12932,6 +12986,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-2d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-FRO-CO-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "handbag Fiora"
+        },
+        "session_uid": "1fa6ab8f-b264-3abf-748e-8b4a66645126",
+        "session_vid": "6d259fca-e424-1027-c566-794e74606aa4",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_66d8002b50584e90",
+        "child_sku": "FIO-FRO-CO-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 59.9,
+          "row_total": 59.9
+        }
+      },
+      {
+        "@timestamp": "@now:-2d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-FRO-CO-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "handbag Fiora"
+        },
+        "session_uid": "1fa6ab8f-b264-3abf-748e-8b4a66645126",
+        "session_vid": "6d259fca-e424-1027-c566-794e74606aa4",
+        "group_id": "0",
+        "child_sku": "FIO-FRO-CO-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_6ac891240f9dbfa5",
+        "order": {
+          "order_id": "1104",
+          "total": 59.9,
+          "price": 59.9,
+          "qty": 1,
+          "row_total": 59.9
+        }
+      },
+      {
         "@timestamp": "@now:-46d",
         "id": "tracking_event_2924c0c91682f2b7",
         "event_type": "view",
@@ -13035,33 +13143,6 @@
         }
       },
       {
-        "@timestamp": "@now:-46d",
-        "id": "tracking_event_55537502459e779b",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-MAB-BG-007",
-        "child_sku": "FIO-MAB-BG-007",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_53"
-        },
-        "session_uid": "2c3ea3d5-c117-8987-54dd-5b1951bc30f1",
-        "session_vid": "6a5d40de-de5d-c855-0449-56c3680e1ab5",
-        "group_id": "0",
-        "order": {
-          "order_id": "1040",
-          "total": 359.7,
-          "price": 119.9,
-          "qty": 3,
-          "row_total": 359.7
-        }
-      },
-      {
         "@timestamp": "@now:-4d",
         "id": "tracking_event_124c005b5aa20678",
         "event_type": "search",
@@ -13142,6 +13223,60 @@
         "session_uid": "1fdb54ae-6f29-e556-affd-a80b3415936d",
         "session_vid": "06d7f682-daa1-c570-895c-2cf8627d02d6",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-1d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-MAN-CP-005",
+        "context": {
+          "context_type": "search",
+          "context_code": "boots ankle"
+        },
+        "session_uid": "1fdb54ae-6f29-e556-affd-a80b3415936d",
+        "session_vid": "06d7f682-daa1-c570-895c-2cf8627d02d6",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_acd08d42dd47c796",
+        "child_sku": "FIO-MAN-CP-005",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 139.9,
+          "row_total": 139.9
+        }
+      },
+      {
+        "@timestamp": "@now:-1d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-MAN-CP-005",
+        "context": {
+          "context_type": "search",
+          "context_code": "boots ankle"
+        },
+        "session_uid": "1fdb54ae-6f29-e556-affd-a80b3415936d",
+        "session_vid": "06d7f682-daa1-c570-895c-2cf8627d02d6",
+        "group_id": "0",
+        "child_sku": "FIO-MAN-CP-005",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_0b848b4a099c9a53",
+        "order": {
+          "order_id": "1105",
+          "total": 139.9,
+          "price": 139.9,
+          "qty": 1,
+          "row_total": 139.9
+        }
       },
       {
         "@timestamp": "@now:-18d",
@@ -13446,33 +13581,6 @@
         },
         "order": {
           "price": 179.9,
-          "row_total": 179.9
-        }
-      },
-      {
-        "@timestamp": "@now:-14d",
-        "id": "tracking_event_143ed42719f03c3a",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-FRO-RS-004",
-        "child_sku": "FIO-FRO-RS-004",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_20"
-        },
-        "session_uid": "2b10816f-a2d1-1091-4774-2ee152e23ba5",
-        "session_vid": "1b61aca4-401e-5af6-2bec-1646761d2594",
-        "group_id": "0",
-        "order": {
-          "order_id": "1042",
-          "total": 179.9,
-          "price": 179.9,
-          "qty": 1,
           "row_total": 179.9
         }
       },
@@ -14161,33 +14269,6 @@
         }
       },
       {
-        "@timestamp": "@now:-26d",
-        "id": "tracking_event_2b79d7c521ae9fa5",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-MAB-BG-007",
-        "child_sku": "FIO-MAB-BG-007",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_53"
-        },
-        "session_uid": "4124e6ad-62f5-53b4-f541-d7cd7dfd7084",
-        "session_vid": "537dd4ec-239c-e1b7-9dff-bf2d7c03448b",
-        "group_id": "0",
-        "order": {
-          "order_id": "1045",
-          "total": 359.7,
-          "price": 119.9,
-          "qty": 3,
-          "row_total": 359.7
-        }
-      },
-      {
         "@timestamp": "@now:-68d",
         "id": "tracking_event_0133f876399dea68",
         "event_type": "view",
@@ -14273,33 +14354,6 @@
         },
         "order": {
           "price": 44.9,
-          "row_total": 89.8
-        }
-      },
-      {
-        "@timestamp": "@now:-68d",
-        "id": "tracking_event_0b31215b4c508c16",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-LIN-SG-006",
-        "child_sku": "FIO-LIN-SG-006",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_28"
-        },
-        "session_uid": "179fad59-3423-d330-6187-d5b433c1bad7",
-        "session_vid": "19d04afd-f5fa-8918-96c7-6c59279e54a2",
-        "group_id": "0",
-        "order": {
-          "order_id": "1046",
-          "total": 89.8,
-          "price": 44.9,
-          "qty": 2,
           "row_total": 89.8
         }
       },
@@ -14858,6 +14912,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-56d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-LIN-SG-002",
+        "context": {
+          "context_type": "search",
+          "context_code": "black dress short"
+        },
+        "session_uid": "25c0f278-585f-e407-81e0-03ba22d2a582",
+        "session_vid": "66e74bd6-4f18-8a9b-40e2-c2f85870b1ca",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_30141f5ed2e2dc69",
+        "child_sku": "FIO-LIN-SG-002",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 35.9,
+          "row_total": 35.9
+        }
+      },
+      {
+        "@timestamp": "@now:-56d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-LIN-SG-002",
+        "context": {
+          "context_type": "search",
+          "context_code": "black dress short"
+        },
+        "session_uid": "25c0f278-585f-e407-81e0-03ba22d2a582",
+        "session_vid": "66e74bd6-4f18-8a9b-40e2-c2f85870b1ca",
+        "group_id": "0",
+        "child_sku": "FIO-LIN-SG-002",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_ffecb96c149f9a2f",
+        "order": {
+          "order_id": "1107",
+          "total": 35.9,
+          "price": 35.9,
+          "qty": 1,
+          "row_total": 35.9
+        }
+      },
+      {
         "@timestamp": "@now:-8d",
         "id": "tracking_event_3431355541e81f18",
         "event_type": "search",
@@ -14916,6 +15024,60 @@
         "session_uid": "07cacf76-2ce4-8c3a-ed89-521d15c7bb56",
         "session_vid": "46c2d630-de72-169a-7961-39791174fee1",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-8d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-MAN-ML-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "black dress long"
+        },
+        "session_uid": "07cacf76-2ce4-8c3a-ed89-521d15c7bb56",
+        "session_vid": "46c2d630-de72-169a-7961-39791174fee1",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_a150be261646f6b7",
+        "child_sku": "FIO-MAN-ML-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 279.9,
+          "row_total": 279.9
+        }
+      },
+      {
+        "@timestamp": "@now:-8d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-MAN-ML-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "black dress long"
+        },
+        "session_uid": "07cacf76-2ce4-8c3a-ed89-521d15c7bb56",
+        "session_vid": "46c2d630-de72-169a-7961-39791174fee1",
+        "group_id": "0",
+        "child_sku": "FIO-MAN-ML-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_35e2a5256ef080a3",
+        "order": {
+          "order_id": "1096",
+          "total": 279.9,
+          "price": 279.9,
+          "qty": 1,
+          "row_total": 279.9
+        }
       },
       {
         "@timestamp": "@now:-75d",
@@ -14984,33 +15146,6 @@
         },
         "order": {
           "price": 55.9,
-          "row_total": 55.9
-        }
-      },
-      {
-        "@timestamp": "@now:-75d",
-        "id": "tracking_event_3261ed7e760b79b9",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-SPO-BS-006",
-        "child_sku": "FIO-SPO-BS-006",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_61"
-        },
-        "session_uid": "3caab328-4faf-9b8a-cc9b-551831982ec3",
-        "session_vid": "15c27af4-60fa-4c32-0649-4a0075fb30f9",
-        "group_id": "0",
-        "order": {
-          "order_id": "1048",
-          "total": 55.9,
-          "price": 55.9,
-          "qty": 1,
           "row_total": 55.9
         }
       },
@@ -15276,33 +15411,6 @@
         }
       },
       {
-        "@timestamp": "@now:-58d",
-        "id": "tracking_event_2dd42c4323d755cd",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-HOM-SH-007",
-        "child_sku": "FIO-HOM-SH-007",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_41"
-        },
-        "session_uid": "079b7646-df0f-4eae-bae7-6b3f742996d3",
-        "session_vid": "03a979e3-ba89-09df-8e28-a2a328e882bd",
-        "group_id": "0",
-        "order": {
-          "order_id": "1050",
-          "total": 59.8,
-          "price": 29.9,
-          "qty": 2,
-          "row_total": 59.8
-        }
-      },
-      {
         "@timestamp": "@now:-40d",
         "id": "tracking_event_626d96454406dcf7",
         "event_type": "search",
@@ -15342,6 +15450,60 @@
         "session_uid": "1c033767-a810-b218-a638-87032dfc9186",
         "session_vid": "25128895-0035-fc53-d23b-faef40e0676c",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-40d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-LIN-CS-001",
+        "context": {
+          "context_type": "search",
+          "context_code": "summer dress"
+        },
+        "session_uid": "1c033767-a810-b218-a638-87032dfc9186",
+        "session_vid": "25128895-0035-fc53-d23b-faef40e0676c",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_8df13caf55737c9d",
+        "child_sku": "FIO-LIN-CS-001",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 22.9,
+          "row_total": 22.9
+        }
+      },
+      {
+        "@timestamp": "@now:-40d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-LIN-CS-001",
+        "context": {
+          "context_type": "search",
+          "context_code": "summer dress"
+        },
+        "session_uid": "1c033767-a810-b218-a638-87032dfc9186",
+        "session_vid": "25128895-0035-fc53-d23b-faef40e0676c",
+        "group_id": "0",
+        "child_sku": "FIO-LIN-CS-001",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_dabd6f94b70b47f3",
+        "order": {
+          "order_id": "1102",
+          "total": 22.9,
+          "price": 22.9,
+          "qty": 1,
+          "row_total": 22.9
+        }
       },
       {
         "@timestamp": "@now:-9d",
@@ -15684,6 +15846,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-32d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-MAN-CP-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "shoulder bag"
+        },
+        "session_uid": "031ad571-accb-f314-6856-05520cf9697d",
+        "session_vid": "1b61aca4-401e-5af6-2bec-1646761d2594",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_1e6a23314f199e9a",
+        "child_sku": "FIO-MAN-CP-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 64.9,
+          "row_total": 64.9
+        }
+      },
+      {
+        "@timestamp": "@now:-32d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-MAN-CP-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "shoulder bag"
+        },
+        "session_uid": "031ad571-accb-f314-6856-05520cf9697d",
+        "session_vid": "1b61aca4-401e-5af6-2bec-1646761d2594",
+        "group_id": "0",
+        "child_sku": "FIO-MAN-CP-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_c59297e5290408be",
+        "order": {
+          "order_id": "1095",
+          "total": 64.9,
+          "price": 64.9,
+          "qty": 1,
+          "row_total": 64.9
+        }
+      },
+      {
         "@timestamp": "@now:-41d",
         "id": "tracking_event_7f8be4f261a10a78",
         "event_type": "search",
@@ -15771,33 +15987,6 @@
         }
       },
       {
-        "@timestamp": "@now:-6d",
-        "id": "tracking_event_14ffcb965c2a9750",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-CHA-BA-006",
-        "child_sku": "FIO-CHA-BA-006",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_45"
-        },
-        "session_uid": "5a6b2ef2-5428-b907-0db8-0e191809213b",
-        "session_vid": "06d3db65-b2fa-33ba-efeb-fae71dfec8ee",
-        "group_id": "0",
-        "order": {
-          "order_id": "1052",
-          "total": 159.8,
-          "price": 79.9,
-          "qty": 2,
-          "row_total": 159.8
-        }
-      },
-      {
         "@timestamp": "@now:-5d",
         "id": "tracking_event_5c3a4b9c3c79a638",
         "event_type": "search",
@@ -15856,6 +16045,60 @@
         "session_uid": "0f86d7fe-9502-eedd-4fc3-63d276d022fb",
         "session_vid": "3e016b40-3c74-c2b1-5682-2dc12438a7ff",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-5d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-ACC-CB-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "black dress"
+        },
+        "session_uid": "0f86d7fe-9502-eedd-4fc3-63d276d022fb",
+        "session_vid": "3e016b40-3c74-c2b1-5682-2dc12438a7ff",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_df060fe131d16062",
+        "child_sku": "FIO-ACC-CB-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 49.9,
+          "row_total": 49.9
+        }
+      },
+      {
+        "@timestamp": "@now:-5d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-ACC-CB-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "black dress"
+        },
+        "session_uid": "0f86d7fe-9502-eedd-4fc3-63d276d022fb",
+        "session_vid": "3e016b40-3c74-c2b1-5682-2dc12438a7ff",
+        "group_id": "0",
+        "child_sku": "FIO-ACC-CB-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_47717a2f6bd93282",
+        "order": {
+          "order_id": "1098",
+          "total": 49.9,
+          "price": 49.9,
+          "qty": 1,
+          "row_total": 49.9
+        }
       },
       {
         "@timestamp": "@now:-31d",
@@ -15940,6 +16183,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-35d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-HOM-CH-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "scarf"
+        },
+        "session_uid": "16c68a75-7f91-3628-e606-a42b7e8a3e14",
+        "session_vid": "116d0622-8036-24f4-435f-45dc3ffb21aa",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_adb234554c391575",
+        "child_sku": "FIO-HOM-CH-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 49.9,
+          "row_total": 49.9
+        }
+      },
+      {
+        "@timestamp": "@now:-35d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-HOM-CH-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "scarf"
+        },
+        "session_uid": "16c68a75-7f91-3628-e606-a42b7e8a3e14",
+        "session_vid": "116d0622-8036-24f4-435f-45dc3ffb21aa",
+        "group_id": "0",
+        "child_sku": "FIO-HOM-CH-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_963a5d2d8648eaa9",
+        "order": {
+          "order_id": "1101",
+          "total": 49.9,
+          "price": 49.9,
+          "qty": 1,
+          "row_total": 49.9
+        }
+      },
+      {
         "@timestamp": "@now:-2d",
         "id": "tracking_event_1400f3b9448546c2",
         "event_type": "view",
@@ -16020,33 +16317,6 @@
         },
         "order": {
           "price": 89.9,
-          "row_total": 269.7
-        }
-      },
-      {
-        "@timestamp": "@now:-2d",
-        "id": "tracking_event_54bf6b930067b9d5",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-CHA-MO-006",
-        "child_sku": "FIO-CHA-MO-006",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_49"
-        },
-        "session_uid": "2d3948c3-70b3-e0fa-d37d-20b100c896e1",
-        "session_vid": "4c4626c7-d388-91f7-2a88-b8ea2ec7f2d6",
-        "group_id": "0",
-        "order": {
-          "order_id": "1053",
-          "total": 269.7,
-          "price": 89.9,
-          "qty": 3,
           "row_total": 269.7
         }
       },
@@ -16245,33 +16515,6 @@
         },
         "order": {
           "price": 89.9,
-          "row_total": 89.9
-        }
-      },
-      {
-        "@timestamp": "@now:-16d",
-        "id": "tracking_event_044b5b260ad27a91",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-CHA-MO-006",
-        "child_sku": "FIO-CHA-MO-006",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_49"
-        },
-        "session_uid": "52cecb48-5dfb-d66f-c20f-922c082613ab",
-        "session_vid": "5c576ade-b958-8a04-6645-208305a3d236",
-        "group_id": "0",
-        "order": {
-          "order_id": "1055",
-          "total": 89.9,
-          "price": 89.9,
-          "qty": 1,
           "row_total": 89.9
         }
       },
@@ -16531,33 +16774,6 @@
         }
       },
       {
-        "@timestamp": "@now:-66d",
-        "id": "tracking_event_6874335b2df3eed4",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-HOM-JE-007",
-        "child_sku": "FIO-HOM-JE-007",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_40"
-        },
-        "session_uid": "275187f1-28e6-d3e5-6b73-15265bb15c23",
-        "session_vid": "5f2424fc-ed01-03b0-8f31-0561177d02fd",
-        "group_id": "0",
-        "order": {
-          "order_id": "1056",
-          "total": 109.8,
-          "price": 54.9,
-          "qty": 2,
-          "row_total": 109.8
-        }
-      },
-      {
         "@timestamp": "@now:-16d",
         "id": "tracking_event_6f0b153738138fc1",
         "event_type": "search",
@@ -16758,33 +16974,6 @@
         },
         "order": {
           "price": 59.9,
-          "row_total": 119.8
-        }
-      },
-      {
-        "@timestamp": "@now:-16d",
-        "id": "tracking_event_644ebb0556ee50d2",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-FTP-CH-007",
-        "child_sku": "FIO-FTP-CH-007",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_6"
-        },
-        "session_uid": "1d3dd5eb-634b-f815-f2b8-46da6a2a688a",
-        "session_vid": "588e397f-434f-f4f2-58aa-c9f635622d87",
-        "group_id": "0",
-        "order": {
-          "order_id": "1057",
-          "total": 119.8,
-          "price": 59.9,
-          "qty": 2,
           "row_total": 119.8
         }
       },
@@ -17315,6 +17504,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-12d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-LIN-SG-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "cocktail dress"
+        },
+        "session_uid": "346ef6b5-5ec9-da9b-9096-2f1f1588e634",
+        "session_vid": "10fece50-f38a-b722-8f15-4a8842af3ade",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_2fdec1ccd39c0efa",
+        "child_sku": "FIO-LIN-SG-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 44.9,
+          "row_total": 44.9
+        }
+      },
+      {
+        "@timestamp": "@now:-12d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-LIN-SG-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "cocktail dress"
+        },
+        "session_uid": "346ef6b5-5ec9-da9b-9096-2f1f1588e634",
+        "session_vid": "10fece50-f38a-b722-8f15-4a8842af3ade",
+        "group_id": "0",
+        "child_sku": "FIO-LIN-SG-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_800b2367edf1546b",
+        "order": {
+          "order_id": "1108",
+          "total": 44.9,
+          "price": 44.9,
+          "qty": 1,
+          "row_total": 44.9
+        }
+      },
+      {
         "@timestamp": "@now:-28d",
         "id": "tracking_event_230b87c82da76811",
         "event_type": "search",
@@ -17593,6 +17836,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-1d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-MAN-ML-001",
+        "context": {
+          "context_type": "search",
+          "context_code": "evening dress sequins"
+        },
+        "session_uid": "1d388d6e-2fa4-ea40-24ca-00a5571e1f90",
+        "session_vid": "25128895-0035-fc53-d23b-faef40e0676c",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_bef1a3c4eb228515",
+        "child_sku": "FIO-MAN-ML-001",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 299.9,
+          "row_total": 299.9
+        }
+      },
+      {
+        "@timestamp": "@now:-1d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-MAN-ML-001",
+        "context": {
+          "context_type": "search",
+          "context_code": "evening dress sequins"
+        },
+        "session_uid": "1d388d6e-2fa4-ea40-24ca-00a5571e1f90",
+        "session_vid": "25128895-0035-fc53-d23b-faef40e0676c",
+        "group_id": "0",
+        "child_sku": "FIO-MAN-ML-001",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_77f64149d7edd32b",
+        "order": {
+          "order_id": "1103",
+          "total": 299.9,
+          "price": 299.9,
+          "qty": 1,
+          "row_total": 299.9
+        }
+      },
+      {
         "@timestamp": "@now:-11d",
         "id": "tracking_event_212561132de7f590",
         "event_type": "view",
@@ -17798,6 +18095,60 @@
         "session_uid": "1434f0b1-21a0-d4c2-85e8-6e753db11e00",
         "session_vid": "6d259fca-e424-1027-c566-794e74606aa4",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-32d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-SPO-SJ-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "black dress short"
+        },
+        "session_uid": "1434f0b1-21a0-d4c2-85e8-6e753db11e00",
+        "session_vid": "6d259fca-e424-1027-c566-794e74606aa4",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_bff9dc1bb6307b06",
+        "child_sku": "FIO-SPO-SJ-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 35.9,
+          "row_total": 35.9
+        }
+      },
+      {
+        "@timestamp": "@now:-32d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-SPO-SJ-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "black dress short"
+        },
+        "session_uid": "1434f0b1-21a0-d4c2-85e8-6e753db11e00",
+        "session_vid": "6d259fca-e424-1027-c566-794e74606aa4",
+        "group_id": "0",
+        "child_sku": "FIO-SPO-SJ-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_a00e33953eee7640",
+        "order": {
+          "order_id": "1100",
+          "total": 35.9,
+          "price": 35.9,
+          "qty": 1,
+          "row_total": 35.9
+        }
       },
       {
         "@timestamp": "@now:-3d",
@@ -18053,6 +18404,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-27d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-HOM-SH-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "wool coat"
+        },
+        "session_uid": "2504eaf0-2d7d-1328-4db2-4cf05493b8bc",
+        "session_vid": "710607f3-deef-8bbe-7d34-8c1d470a4c3a",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_efb099cd08e25b7b",
+        "child_sku": "FIO-HOM-SH-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 55.9,
+          "row_total": 55.9
+        }
+      },
+      {
+        "@timestamp": "@now:-27d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-HOM-SH-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "wool coat"
+        },
+        "session_uid": "2504eaf0-2d7d-1328-4db2-4cf05493b8bc",
+        "session_vid": "710607f3-deef-8bbe-7d34-8c1d470a4c3a",
+        "group_id": "0",
+        "child_sku": "FIO-HOM-SH-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_98ed60a1eea239fe",
+        "order": {
+          "order_id": "1106",
+          "total": 55.9,
+          "price": 55.9,
+          "qty": 1,
+          "row_total": 55.9
+        }
+      },
+      {
         "@timestamp": "@now:-66d",
         "id": "tracking_event_4ed0665c01632d71",
         "event_type": "search",
@@ -18155,33 +18560,6 @@
         },
         "order": {
           "price": 24.9,
-          "row_total": 49.8
-        }
-      },
-      {
-        "@timestamp": "@now:-19d",
-        "id": "tracking_event_4d45a01751a0aa34",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_en",
-        "entity_code": "FIO-FTP-BO-006",
-        "child_sku": "FIO-FTP-BO-006",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_7"
-        },
-        "session_uid": "4336c5ea-cdcf-f92a-feea-b20c17b03846",
-        "session_vid": "07730b2e-bc85-b08d-f0bc-cac753431b80",
-        "group_id": "0",
-        "order": {
-          "order_id": "1062",
-          "total": 49.8,
-          "price": 24.9,
-          "qty": 2,
           "row_total": 49.8
         }
       },
@@ -18326,6 +18704,60 @@
         "session_uid": "12ac2299-7526-291f-dc78-134342067a23",
         "session_vid": "710607f3-deef-8bbe-7d34-8c1d470a4c3a",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-24d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-SPO-LS-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "leather bag crossbody"
+        },
+        "session_uid": "12ac2299-7526-291f-dc78-134342067a23",
+        "session_vid": "710607f3-deef-8bbe-7d34-8c1d470a4c3a",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_759800982dc0430b",
+        "child_sku": "FIO-SPO-LS-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 35.9,
+          "row_total": 35.9
+        }
+      },
+      {
+        "@timestamp": "@now:-24d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_en",
+        "entity_code": "FIO-SPO-LS-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "leather bag crossbody"
+        },
+        "session_uid": "12ac2299-7526-291f-dc78-134342067a23",
+        "session_vid": "710607f3-deef-8bbe-7d34-8c1d470a4c3a",
+        "group_id": "0",
+        "child_sku": "FIO-SPO-LS-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_d796bccffcbc49f6",
+        "order": {
+          "order_id": "1099",
+          "total": 35.9,
+          "price": 35.9,
+          "qty": 1,
+          "row_total": 35.9
+        }
       },
       {
         "@timestamp": "@now:-200d",
@@ -18562,141 +18994,6 @@
         },
         "order": {
           "price": 14.9,
-          "row_total": 29.8
-        }
-      },
-      {
-        "@timestamp": "@now:-64d",
-        "id": "tracking_event_593ed6667db8a47f",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-FRO-RS-001",
-        "child_sku": "FIO-FRO-RS-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_20"
-        },
-        "session_uid": "14380420-c1be-9b5b-368a-08bf61c54fa7",
-        "session_vid": "152d325b-76e8-a4f5-4581-8d5a6eca5160",
-        "group_id": "0",
-        "order": {
-          "order_id": "1063",
-          "total": 1398.9,
-          "price": 199.9,
-          "qty": 3,
-          "row_total": 599.7
-        }
-      },
-      {
-        "@timestamp": "@now:-64d",
-        "id": "tracking_event_4fd12c6421e6f00a",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-CHA-ES-001",
-        "child_sku": "FIO-CHA-ES-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_20"
-        },
-        "session_uid": "14380420-c1be-9b5b-368a-08bf61c54fa7",
-        "session_vid": "152d325b-76e8-a4f5-4581-8d5a6eca5160",
-        "group_id": "0",
-        "order": {
-          "order_id": "1063",
-          "total": 1398.9,
-          "price": 129.9,
-          "qty": 3,
-          "row_total": 389.7
-        }
-      },
-      {
-        "@timestamp": "@now:-64d",
-        "id": "tracking_event_031670d96ca3bdbf",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-ACC-PO-001",
-        "child_sku": "FIO-ACC-PO-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_20"
-        },
-        "session_uid": "14380420-c1be-9b5b-368a-08bf61c54fa7",
-        "session_vid": "152d325b-76e8-a4f5-4581-8d5a6eca5160",
-        "group_id": "0",
-        "order": {
-          "order_id": "1063",
-          "total": 1398.9,
-          "price": 79.9,
-          "qty": 1,
-          "row_total": 79.9
-        }
-      },
-      {
-        "@timestamp": "@now:-64d",
-        "id": "tracking_event_7996169553d1cdd7",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-MAB-BN-001",
-        "child_sku": "FIO-MAB-BN-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_20"
-        },
-        "session_uid": "14380420-c1be-9b5b-368a-08bf61c54fa7",
-        "session_vid": "152d325b-76e8-a4f5-4581-8d5a6eca5160",
-        "group_id": "0",
-        "order": {
-          "order_id": "1063",
-          "total": 1398.9,
-          "price": 149.9,
-          "qty": 2,
-          "row_total": 299.8
-        }
-      },
-      {
-        "@timestamp": "@now:-64d",
-        "id": "tracking_event_270804a25416baec",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-LIN-CC-001",
-        "child_sku": "FIO-LIN-CC-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_20"
-        },
-        "session_uid": "14380420-c1be-9b5b-368a-08bf61c54fa7",
-        "session_vid": "152d325b-76e8-a4f5-4581-8d5a6eca5160",
-        "group_id": "0",
-        "order": {
-          "order_id": "1063",
-          "total": 1398.9,
-          "price": 14.9,
-          "qty": 2,
           "row_total": 29.8
         }
       },
@@ -19270,141 +19567,6 @@
         },
         "order": {
           "price": 99.9,
-          "row_total": 199.8
-        }
-      },
-      {
-        "@timestamp": "@now:-88d",
-        "id": "tracking_event_3324cbd56191a1ba",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-SPO-BS-001",
-        "child_sku": "FIO-SPO-BS-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_61"
-        },
-        "session_uid": "1de6844a-bd5d-8ee1-7cd6-05e74a1d7c12",
-        "session_vid": "2c1e30c3-9dc0-cedd-4d43-665f4d01ab23",
-        "group_id": "0",
-        "order": {
-          "order_id": "1065",
-          "total": 561,
-          "price": 45.9,
-          "qty": 2,
-          "row_total": 91.8
-        }
-      },
-      {
-        "@timestamp": "@now:-88d",
-        "id": "tracking_event_617fa64923671ed2",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-SPO-LS-001",
-        "child_sku": "FIO-SPO-LS-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_61"
-        },
-        "session_uid": "1de6844a-bd5d-8ee1-7cd6-05e74a1d7c12",
-        "session_vid": "2c1e30c3-9dc0-cedd-4d43-665f4d01ab23",
-        "group_id": "0",
-        "order": {
-          "order_id": "1065",
-          "total": 561,
-          "price": 59.9,
-          "qty": 2,
-          "row_total": 119.8
-        }
-      },
-      {
-        "@timestamp": "@now:-88d",
-        "id": "tracking_event_5712af0c5c96e0d5",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-SPO-VS-001",
-        "child_sku": "FIO-SPO-VS-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_61"
-        },
-        "session_uid": "1de6844a-bd5d-8ee1-7cd6-05e74a1d7c12",
-        "session_vid": "2c1e30c3-9dc0-cedd-4d43-665f4d01ab23",
-        "group_id": "0",
-        "order": {
-          "order_id": "1065",
-          "total": 561,
-          "price": 59.9,
-          "qty": 1,
-          "row_total": 59.9
-        }
-      },
-      {
-        "@timestamp": "@now:-88d",
-        "id": "tracking_event_110c12f3791d101a",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-SPO-TT-001",
-        "child_sku": "FIO-SPO-TT-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_61"
-        },
-        "session_uid": "1de6844a-bd5d-8ee1-7cd6-05e74a1d7c12",
-        "session_vid": "2c1e30c3-9dc0-cedd-4d43-665f4d01ab23",
-        "group_id": "0",
-        "order": {
-          "order_id": "1065",
-          "total": 561,
-          "price": 29.9,
-          "qty": 3,
-          "row_total": 89.7
-        }
-      },
-      {
-        "@timestamp": "@now:-88d",
-        "id": "tracking_event_38d98f352ed21eea",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-CHA-BA-001",
-        "child_sku": "FIO-CHA-BA-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_61"
-        },
-        "session_uid": "1de6844a-bd5d-8ee1-7cd6-05e74a1d7c12",
-        "session_vid": "2c1e30c3-9dc0-cedd-4d43-665f4d01ab23",
-        "group_id": "0",
-        "order": {
-          "order_id": "1065",
-          "total": 561,
-          "price": 99.9,
-          "qty": 2,
           "row_total": 199.8
         }
       },
@@ -21445,141 +21607,6 @@
         }
       },
       {
-        "@timestamp": "@now:-29d",
-        "id": "tracking_event_1cdf32cf2a5b1e0c",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-HOM-TP-001",
-        "child_sku": "FIO-HOM-TP-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_36"
-        },
-        "session_uid": "6904ea94-475f-10e4-38a8-e3264e1960fb",
-        "session_vid": "537c5e50-736b-1fc5-13e0-eee52596008c",
-        "group_id": "0",
-        "order": {
-          "order_id": "1071",
-          "total": 1424,
-          "price": 19.9,
-          "qty": 3,
-          "row_total": 59.7
-        }
-      },
-      {
-        "@timestamp": "@now:-29d",
-        "id": "tracking_event_7acde2e114a59489",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-HOM-JE-001",
-        "child_sku": "FIO-HOM-JE-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_36"
-        },
-        "session_uid": "6904ea94-475f-10e4-38a8-e3264e1960fb",
-        "session_vid": "537c5e50-736b-1fc5-13e0-eee52596008c",
-        "group_id": "0",
-        "order": {
-          "order_id": "1071",
-          "total": 1424,
-          "price": 79.9,
-          "qty": 2,
-          "row_total": 159.8
-        }
-      },
-      {
-        "@timestamp": "@now:-29d",
-        "id": "tracking_event_60a815f320dedbf8",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-HOM-PS-001",
-        "child_sku": "FIO-HOM-PS-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_36"
-        },
-        "session_uid": "6904ea94-475f-10e4-38a8-e3264e1960fb",
-        "session_vid": "537c5e50-736b-1fc5-13e0-eee52596008c",
-        "group_id": "0",
-        "order": {
-          "order_id": "1071",
-          "total": 1424,
-          "price": 79.9,
-          "qty": 1,
-          "row_total": 79.9
-        }
-      },
-      {
-        "@timestamp": "@now:-29d",
-        "id": "tracking_event_0f9563285dfe28d0",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-CHA-BA-003",
-        "child_sku": "FIO-CHA-BA-003",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_36"
-        },
-        "session_uid": "6904ea94-475f-10e4-38a8-e3264e1960fb",
-        "session_vid": "537c5e50-736b-1fc5-13e0-eee52596008c",
-        "group_id": "0",
-        "order": {
-          "order_id": "1071",
-          "total": 1424,
-          "price": 74.9,
-          "qty": 1,
-          "row_total": 74.9
-        }
-      },
-      {
-        "@timestamp": "@now:-29d",
-        "id": "tracking_event_0468f0e254eb46d8",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-MAN-BC-001",
-        "child_sku": "FIO-MAN-BC-001",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_36"
-        },
-        "session_uid": "6904ea94-475f-10e4-38a8-e3264e1960fb",
-        "session_vid": "537c5e50-736b-1fc5-13e0-eee52596008c",
-        "group_id": "0",
-        "order": {
-          "order_id": "1071",
-          "total": 1424,
-          "price": 349.9,
-          "qty": 3,
-          "row_total": 1049.7
-        }
-      },
-      {
         "@timestamp": "@now:-70d",
         "id": "tracking_event_56fbde350a907dcb",
         "event_type": "search",
@@ -21942,6 +21969,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-7d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-CHA-MU-005",
+        "context": {
+          "context_type": "search",
+          "context_code": "Cocktailkleid"
+        },
+        "session_uid": "0c0a09fa-8360-2dda-abf2-28a41e9e7362",
+        "session_vid": "4483e904-cf75-99e4-5358-08c44034b044",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_977aad74ecaa70b6",
+        "child_sku": "FIO-CHA-MU-005",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 109.9,
+          "row_total": 109.9
+        }
+      },
+      {
+        "@timestamp": "@now:-7d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-CHA-MU-005",
+        "context": {
+          "context_type": "search",
+          "context_code": "Cocktailkleid"
+        },
+        "session_uid": "0c0a09fa-8360-2dda-abf2-28a41e9e7362",
+        "session_vid": "4483e904-cf75-99e4-5358-08c44034b044",
+        "group_id": "0",
+        "child_sku": "FIO-CHA-MU-005",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_572280ee3cfb9c21",
+        "order": {
+          "order_id": "1113",
+          "total": 109.9,
+          "price": 109.9,
+          "qty": 1,
+          "row_total": 109.9
+        }
+      },
+      {
         "@timestamp": "@now:-25d",
         "id": "tracking_event_6b647655507a34c2",
         "event_type": "search",
@@ -22153,33 +22234,6 @@
         },
         "order": {
           "price": 49.9,
-          "row_total": 49.9
-        }
-      },
-      {
-        "@timestamp": "@now:-2d",
-        "id": "tracking_event_21573a69055d15e4",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-HOM-PC-004",
-        "child_sku": "FIO-HOM-PC-004",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_39"
-        },
-        "session_uid": "32a41af7-a34a-4b8d-1bea-4a6f4cd1c1ff",
-        "session_vid": "63589268-b6a2-179c-b1d2-1cbd130aa286",
-        "group_id": "0",
-        "order": {
-          "order_id": "1072",
-          "total": 49.9,
-          "price": 49.9,
-          "qty": 1,
           "row_total": 49.9
         }
       },
@@ -22462,6 +22516,60 @@
         "session_uid": "115b33d4-c0c4-edc4-851c-df10324da43a",
         "session_vid": "7e78c908-ee24-d8d1-4209-ddbb10e142a2",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-2d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-LIN-SG-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "Kleid"
+        },
+        "session_uid": "115b33d4-c0c4-edc4-851c-df10324da43a",
+        "session_vid": "7e78c908-ee24-d8d1-4209-ddbb10e142a2",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_e594000d614eec5a",
+        "child_sku": "FIO-LIN-SG-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 59.9,
+          "row_total": 59.9
+        }
+      },
+      {
+        "@timestamp": "@now:-2d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-LIN-SG-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "Kleid"
+        },
+        "session_uid": "115b33d4-c0c4-edc4-851c-df10324da43a",
+        "session_vid": "7e78c908-ee24-d8d1-4209-ddbb10e142a2",
+        "group_id": "0",
+        "child_sku": "FIO-LIN-SG-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_75ab69a222874c04",
+        "order": {
+          "order_id": "1116",
+          "total": 59.9,
+          "price": 59.9,
+          "qty": 1,
+          "row_total": 59.9
+        }
       },
       {
         "@timestamp": "@now:-32d",
@@ -22801,33 +22909,6 @@
         }
       },
       {
-        "@timestamp": "@now:-27d",
-        "id": "tracking_event_4ff826362ceef689",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-MAB-BG-004",
-        "child_sku": "FIO-MAB-BG-004",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_53"
-        },
-        "session_uid": "26f05713-025a-dfd4-aaf0-22e862bd8ea3",
-        "session_vid": "7bcd7a22-5ca6-fc1d-b05f-f12c6ae1e1cb",
-        "group_id": "0",
-        "order": {
-          "order_id": "1074",
-          "total": 69.9,
-          "price": 69.9,
-          "qty": 1,
-          "row_total": 69.9
-        }
-      },
-      {
         "@timestamp": "@now:-22d",
         "id": "tracking_event_144a20fc5aecd216",
         "event_type": "search",
@@ -22930,6 +23011,60 @@
         "session_uid": "03b4265b-b964-a11d-93a2-aba134d165e5",
         "session_vid": "7e78c908-ee24-d8d1-4209-ddbb10e142a2",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-26d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-MAB-BF-002",
+        "context": {
+          "context_type": "search",
+          "context_code": "Schal"
+        },
+        "session_uid": "03b4265b-b964-a11d-93a2-aba134d165e5",
+        "session_vid": "7e78c908-ee24-d8d1-4209-ddbb10e142a2",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_4f8c0d17d4c120ea",
+        "child_sku": "FIO-MAB-BF-002",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 19.9,
+          "row_total": 19.9
+        }
+      },
+      {
+        "@timestamp": "@now:-26d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-MAB-BF-002",
+        "context": {
+          "context_type": "search",
+          "context_code": "Schal"
+        },
+        "session_uid": "03b4265b-b964-a11d-93a2-aba134d165e5",
+        "session_vid": "7e78c908-ee24-d8d1-4209-ddbb10e142a2",
+        "group_id": "0",
+        "child_sku": "FIO-MAB-BF-002",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_4b09c824f2635651",
+        "order": {
+          "order_id": "1109",
+          "total": 19.9,
+          "price": 19.9,
+          "qty": 1,
+          "row_total": 19.9
+        }
       },
       {
         "@timestamp": "@now:-57d",
@@ -23094,33 +23229,6 @@
         },
         "order": {
           "price": 49.9,
-          "row_total": 149.7
-        }
-      },
-      {
-        "@timestamp": "@now:-18d",
-        "id": "tracking_event_3a7270d1796d7645",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-FRO-RM-007",
-        "child_sku": "FIO-FRO-RM-007",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_18"
-        },
-        "session_uid": "1e27e6fd-87a1-f520-471e-4edc65bfe79d",
-        "session_vid": "0066a27a-85ae-ca78-773f-92a541fd06f8",
-        "group_id": "0",
-        "order": {
-          "order_id": "1075",
-          "total": 149.7,
-          "price": 49.9,
-          "qty": 3,
           "row_total": 149.7
         }
       },
@@ -23459,33 +23567,6 @@
         },
         "order": {
           "price": 229.9,
-          "row_total": 689.7
-        }
-      },
-      {
-        "@timestamp": "@now:-20d",
-        "id": "tracking_event_32cc07d674e5476d",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-MAN-DO-005",
-        "child_sku": "FIO-MAN-DO-005",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_25"
-        },
-        "session_uid": "4b9802dd-20bc-a62a-0712-51311a251a12",
-        "session_vid": "5579bbaf-3f89-ab91-7631-f76d561e91d5",
-        "group_id": "0",
-        "order": {
-          "order_id": "1076",
-          "total": 689.7,
-          "price": 229.9,
-          "qty": 3,
           "row_total": 689.7
         }
       },
@@ -24142,6 +24223,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-6d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-FRO-RC-008",
+        "context": {
+          "context_type": "search",
+          "context_code": "Sneaker"
+        },
+        "session_uid": "0fc29902-1913-435c-6723-ea666b2dd336",
+        "session_vid": "4483e904-cf75-99e4-5358-08c44034b044",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_0eedf32fb4f5645d",
+        "child_sku": "FIO-FRO-RC-008",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 45.9,
+          "row_total": 45.9
+        }
+      },
+      {
+        "@timestamp": "@now:-6d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-FRO-RC-008",
+        "context": {
+          "context_type": "search",
+          "context_code": "Sneaker"
+        },
+        "session_uid": "0fc29902-1913-435c-6723-ea666b2dd336",
+        "session_vid": "4483e904-cf75-99e4-5358-08c44034b044",
+        "group_id": "0",
+        "child_sku": "FIO-FRO-RC-008",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_a0740ec63597c254",
+        "order": {
+          "order_id": "1115",
+          "total": 45.9,
+          "price": 45.9,
+          "qty": 1,
+          "row_total": 45.9
+        }
+      },
+      {
         "@timestamp": "@now:-45d",
         "id": "tracking_event_31c9b8095fd3b6cd",
         "event_type": "search",
@@ -24403,6 +24538,60 @@
         "session_uid": "142a1639-f4af-b686-4c30-22257c76b8a5",
         "session_vid": "74d35531-7b6b-8234-e919-ccd75abe9b6c",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-3d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-CHA-BT-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "Handtasche Leder"
+        },
+        "session_uid": "142a1639-f4af-b686-4c30-22257c76b8a5",
+        "session_vid": "74d35531-7b6b-8234-e919-ccd75abe9b6c",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_9c6af1329274e063",
+        "child_sku": "FIO-CHA-BT-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 89.9,
+          "row_total": 89.9
+        }
+      },
+      {
+        "@timestamp": "@now:-3d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-CHA-BT-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "Handtasche Leder"
+        },
+        "session_uid": "142a1639-f4af-b686-4c30-22257c76b8a5",
+        "session_vid": "74d35531-7b6b-8234-e919-ccd75abe9b6c",
+        "group_id": "0",
+        "child_sku": "FIO-CHA-BT-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_1de9102a21f5828a",
+        "order": {
+          "order_id": "1117",
+          "total": 89.9,
+          "price": 89.9,
+          "qty": 1,
+          "row_total": 89.9
+        }
       },
       {
         "@timestamp": "@now:-3d",
@@ -24792,6 +24981,60 @@
         "session_uid": "0842ead2-cb9e-b8c7-2be1-511c74a388d0",
         "session_vid": "41439952-8ca6-53c0-f448-04a119dffc6b",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-53d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-LIN-PN-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "Kleid"
+        },
+        "session_uid": "0842ead2-cb9e-b8c7-2be1-511c74a388d0",
+        "session_vid": "41439952-8ca6-53c0-f448-04a119dffc6b",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_04899b84bc168178",
+        "child_sku": "FIO-LIN-PN-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 89.9,
+          "row_total": 89.9
+        }
+      },
+      {
+        "@timestamp": "@now:-53d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-LIN-PN-007",
+        "context": {
+          "context_type": "search",
+          "context_code": "Kleid"
+        },
+        "session_uid": "0842ead2-cb9e-b8c7-2be1-511c74a388d0",
+        "session_vid": "41439952-8ca6-53c0-f448-04a119dffc6b",
+        "group_id": "0",
+        "child_sku": "FIO-LIN-PN-007",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_e9691c805484eacc",
+        "order": {
+          "order_id": "1111",
+          "total": 89.9,
+          "price": 89.9,
+          "qty": 1,
+          "row_total": 89.9
+        }
       },
       {
         "@timestamp": "@now:-59d",
@@ -25373,6 +25616,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-2d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-FRO-CO-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "Geldb\u00f6rse"
+        },
+        "session_uid": "0f3c0a82-fb34-ebd5-60bd-6aae725dc65f",
+        "session_vid": "11b7301a-73c0-a8a6-7a58-7116794b6f69",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_8e22f854d2d2352d",
+        "child_sku": "FIO-FRO-CO-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 119.9,
+          "row_total": 119.9
+        }
+      },
+      {
+        "@timestamp": "@now:-2d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-FRO-CO-004",
+        "context": {
+          "context_type": "search",
+          "context_code": "Geldb\u00f6rse"
+        },
+        "session_uid": "0f3c0a82-fb34-ebd5-60bd-6aae725dc65f",
+        "session_vid": "11b7301a-73c0-a8a6-7a58-7116794b6f69",
+        "group_id": "0",
+        "child_sku": "FIO-FRO-CO-004",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_b38cd2a0f8063e37",
+        "order": {
+          "order_id": "1114",
+          "total": 119.9,
+          "price": 119.9,
+          "qty": 1,
+          "row_total": 119.9
+        }
+      },
+      {
         "@timestamp": "@now:-21d",
         "id": "tracking_event_1c886c9f32634652",
         "event_type": "search",
@@ -25895,6 +26192,60 @@
         "group_id": "0"
       },
       {
+        "@timestamp": "@now:-69d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-ACC-EF-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "Reisetasche"
+        },
+        "session_uid": "0aafe37a-db5a-81c2-d9ad-86b5316ae8a6",
+        "session_vid": "105552fa-f01f-45db-a3c3-56d230289492",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_7876eb9831b7a7f7",
+        "child_sku": "FIO-ACC-EF-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 15.9,
+          "row_total": 15.9
+        }
+      },
+      {
+        "@timestamp": "@now:-69d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-ACC-EF-006",
+        "context": {
+          "context_type": "search",
+          "context_code": "Reisetasche"
+        },
+        "session_uid": "0aafe37a-db5a-81c2-d9ad-86b5316ae8a6",
+        "session_vid": "105552fa-f01f-45db-a3c3-56d230289492",
+        "group_id": "0",
+        "child_sku": "FIO-ACC-EF-006",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_51e7062e58c6731f",
+        "order": {
+          "order_id": "1112",
+          "total": 15.9,
+          "price": 15.9,
+          "qty": 1,
+          "row_total": 15.9
+        }
+      },
+      {
         "@timestamp": "@now:-10d",
         "id": "tracking_event_75f9ebb359721174",
         "event_type": "view",
@@ -25956,33 +26307,6 @@
         },
         "order": {
           "price": 119.9,
-          "row_total": 239.8
-        }
-      },
-      {
-        "@timestamp": "@now:-10d",
-        "id": "tracking_event_6d7dc75467729e7f",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-HOM-PS-003",
-        "child_sku": "FIO-HOM-PS-003",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_37"
-        },
-        "session_uid": "3dd4b7fe-6f0b-c55c-75df-b9c266aa72db",
-        "session_vid": "2c1e30c3-9dc0-cedd-4d43-665f4d01ab23",
-        "group_id": "0",
-        "order": {
-          "order_id": "1081",
-          "total": 239.8,
-          "price": 119.9,
-          "qty": 2,
           "row_total": 239.8
         }
       },
@@ -27021,33 +27345,6 @@
         }
       },
       {
-        "@timestamp": "@now:-10d",
-        "id": "tracking_event_71ffb26871ecc791",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "fashion_de",
-        "entity_code": "FIO-FRO-RM-007",
-        "child_sku": "FIO-FRO-RM-007",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_fio_18"
-        },
-        "session_uid": "687a9538-c296-ffad-9a4f-264f0f7dc80e",
-        "session_vid": "3a8d8d07-7ab1-211a-ae46-6f9963830d68",
-        "group_id": "0",
-        "order": {
-          "order_id": "1083",
-          "total": 99.8,
-          "price": 49.9,
-          "qty": 2,
-          "row_total": 99.8
-        }
-      },
-      {
         "@timestamp": "@now:-23d",
         "id": "tracking_event_78fe29db0567f019",
         "event_type": "search",
@@ -27169,6 +27466,60 @@
         "session_uid": "060db70b-20dd-492a-c383-8861650fd6cd",
         "session_vid": "75ea3c2f-2618-5d76-a96d-2e5b2c24d328",
         "group_id": "0"
+      },
+      {
+        "@timestamp": "@now:-8d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-SPO-VS-002",
+        "context": {
+          "context_type": "search",
+          "context_code": "Handtasche Leder"
+        },
+        "session_uid": "060db70b-20dd-492a-c383-8861650fd6cd",
+        "session_vid": "75ea3c2f-2618-5d76-a96d-2e5b2c24d328",
+        "group_id": "0",
+        "event_type": "add_to_cart",
+        "id": "tracking_event_1e44140bae004da3",
+        "child_sku": "FIO-SPO-VS-002",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "cart": {
+          "qty": 1
+        },
+        "order": {
+          "price": 69.9,
+          "row_total": 69.9
+        }
+      },
+      {
+        "@timestamp": "@now:-8d",
+        "metadata_code": "product",
+        "localized_catalog_code": "fashion_de",
+        "entity_code": "FIO-SPO-VS-002",
+        "context": {
+          "context_type": "search",
+          "context_code": "Handtasche Leder"
+        },
+        "session_uid": "060db70b-20dd-492a-c383-8861650fd6cd",
+        "session_vid": "75ea3c2f-2618-5d76-a96d-2e5b2c24d328",
+        "group_id": "0",
+        "child_sku": "FIO-SPO-VS-002",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "event_type": "order",
+        "id": "tracking_event_5aebed591ceee6bd",
+        "order": {
+          "order_id": "1110",
+          "total": 69.9,
+          "price": 69.9,
+          "qty": 1,
+          "row_total": 69.9
+        }
       },
       {
         "@timestamp": "@now:-69d",
