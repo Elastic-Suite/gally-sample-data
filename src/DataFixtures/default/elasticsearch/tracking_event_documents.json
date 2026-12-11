@@ -304,6 +304,32 @@
         }
       },
       {
+        "@timestamp": "2025-12-01 15:47:00",
+        "metadata_code": "product",
+        "localized_catalog_code": "com_en",
+        "entity_code": "VP11",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "context": {
+          "context_type": "search",
+          "context_code": "pants"
+        },
+        "session_uid": "2fd3d558-1b9c-4489-8e7c-c61bf28e9ef0",
+        "session_vid": "f6710a7f-9612-4203-817a-743248b5d310",
+        "group_id": "0",
+        "event_type": "order",
+        "id": "tracking_event_fdf15af4183934a0",
+        "order": {
+          "order_id": "206",
+          "total": 122.37,
+          "price": 40.79,
+          "qty": 3,
+          "row_total": 122.37
+        }
+      },
+      {
         "@timestamp": "2025-12-01 17:28:00",
         "id": "tracking_event_7e88b46d1a3d4479",
         "event_type": "search",
@@ -570,6 +596,32 @@
         }
       },
       {
+        "@timestamp": "2025-12-02 06:08:00",
+        "metadata_code": "product",
+        "localized_catalog_code": "com_en",
+        "entity_code": "VT10",
+        "source": {
+          "event_type": "view",
+          "metadata_code": "product"
+        },
+        "context": {
+          "context_type": "search",
+          "context_code": "jacket"
+        },
+        "session_uid": "00fed88d-f4fe-4cd3-9bc5-34e89f25bff7",
+        "session_vid": "f6710a7f-9612-4203-817a-743248b5d310",
+        "group_id": "0",
+        "event_type": "order",
+        "id": "tracking_event_5fc8b91977f39768",
+        "order": {
+          "order_id": "205",
+          "total": 20.45,
+          "price": 20.45,
+          "qty": 1,
+          "row_total": 20.45
+        }
+      },
+      {
         "@timestamp": "2025-12-02 07:09:00",
         "id": "tracking_event_cde07aec2f5d4733",
         "event_type": "search",
@@ -775,32 +827,6 @@
         },
         "order": {
           "price": 27.36,
-          "row_total": 54.72
-        }
-      },
-      {
-        "@timestamp": "2025-12-01 13:29:00",
-        "id": "tracking_event_35282d7b938f45ff",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "com_en",
-        "entity_code": "VT11",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_7"
-        },
-        "session_uid": "b374e42f-5802-4ba3-9665-3588a50f74d9",
-        "session_vid": "91f04421-6002-4ee5-8a1d-78182441d99d",
-        "group_id": "0",
-        "order": {
-          "order_id": "121",
-          "total": 67.64,
-          "price": 27.36,
-          "qty": 2,
           "row_total": 54.72
         }
       },
@@ -1049,32 +1075,6 @@
         },
         "order": {
           "price": 25.5,
-          "row_total": 51.0
-        }
-      },
-      {
-        "@timestamp": "2025-12-01 13:44:00",
-        "id": "tracking_event_f053442430a94d76",
-        "event_type": "order",
-        "metadata_code": "product",
-        "localized_catalog_code": "com_en",
-        "entity_code": "VSK02",
-        "source": {
-          "event_type": "view",
-          "metadata_code": "product"
-        },
-        "context": {
-          "context_type": "category",
-          "context_code": "cat_3"
-        },
-        "session_uid": "40356c48-b23f-40b9-aa76-458956d1d118",
-        "session_vid": "940645a2-e0a6-4533-b22d-849589cdb6d3",
-        "group_id": "0",
-        "order": {
-          "order_id": "116",
-          "total": 63.1,
-          "price": 25.5,
-          "qty": 2,
           "row_total": 51.0
         }
       },

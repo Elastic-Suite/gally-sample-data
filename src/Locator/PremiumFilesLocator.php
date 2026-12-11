@@ -37,7 +37,24 @@ final class PremiumFilesLocator implements FixtureLocatorInterface
             $files = array_filter($files, [$this, 'filterPremiumFixtures']);
         }
 
-        return $files;
+        return $this->putLegacyPremiumFirst(array_values($files));
+    }
+
+    /**
+     * Alice creates the objects of the last file it reads first, so a file read first gets the
+     * highest ids. The back office lists boosts and thesauri by id: reading the legacy catalogs'
+     * premium files first puts their boosts and thesauri at the bottom of those lists. Only these
+     * files move, so every other entity keeps its id.
+     *
+     * @param string[] $files
+     *
+     * @return string[]
+     */
+    private function putLegacyPremiumFirst(array $files): array
+    {
+        $legacy = array_filter($files, static fn (string $file): bool => str_contains($file, '/DataFixtures/default/premium/'));
+
+        return array_values(array_merge($legacy, array_diff($files, $legacy)));
     }
 
     protected function getExtraBundlesCleaned(): array

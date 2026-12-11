@@ -16,6 +16,7 @@ Gally\Metadata\Entity\SourceField:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
         code: accessory_brand
         type: select
+        defaultLabel: 'Accessory brand'
         isSearchable: true
         weight: 1
         isSpellchecked: true
@@ -955,6 +956,7 @@ Gally\Metadata\Entity\SourceField:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
         code: date_of_manufacture
         type: date
+        defaultLabel: 'Date of manufacture'
         weight: 1
         isSearchable: true
         isSpellchecked: false
@@ -965,6 +967,7 @@ Gally\Metadata\Entity\SourceField:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
         code: manufacture_location
         type: location
+        defaultLabel: 'Manufacture location'
         weight: 1
         isSearchable: false
         isSpellchecked: false

@@ -1,6 +1,6 @@
 [Français](../fr/demo-toolbox.md)
 
-# Gally demo guide - Toolbox Bricolage
+# Gally demo guide - Hardware
 
 > Demo script. For this shop's facts and numbers, see [`catalog-toolbox.md`](catalog-toolbox.md).
 
@@ -11,8 +11,10 @@ something in the back office, reload the shop, and show what appeared.
 - **The question it answers:** "what do I control, and what do I get without doing anything?"
 - **You need:** basic Gally knowledge (what a catalog, a facet and a boost are) and a local stack
   with the sample data loaded.
-- **Shop used:** Toolbox Bricolage (`toolbox_fr`): power tools, hand tools, paint, garden and
-  safety gear, in French. Its facts and references are in [`catalog-toolbox.md`](catalog-toolbox.md).
+- **Shop used:** Hardware (`toolbox_en`), the English shop of the Hardware catalog: power tools,
+  hand tools, paint, garden and safety gear, in English. Its facts and references are in
+  [`catalog-toolbox.md`](catalog-toolbox.md). The French demo runs on the French shop, with its
+  own words.
 - **Length:** about 30 minutes, or 20 without part 3 **(estimated)**.
 
 The guide has four parts:
@@ -28,17 +30,21 @@ The guide has four parts:
 
 ## Before you start
 
-1. Open the shop: `https://demo.gally.dev/example/toolbox_fr`. The homepage must load.
+1. Open the shop: `https://demo.gally.dev/example/toolbox_en`. The homepage must load.
 2. Open the back office: `https://demo.gally.dev/`. Log in with `admin@example.com` /
    `apassword`.
 3. Put the two windows side by side. Keep the shop window **wider than 768 pixels**: narrower,
    the search popup switches to tabs (Products, Blog, Suggestions) and shows only the Products tab
    until you click another one.
 4. Check the starting state in the shop:
-   - search `clé anglaise` - **2 results**, the Torx and Allen key sets
-   - search `printemps` - **0 results**
-   - search `gants jardinage` - **0 results**
-   - the homepage row "Notre sélection" starts with Ponceuse à bande 900W 75 x 533 mm
+   - search `faucet` - **27 results**, and none of them is a tap
+   - search `lawn care` - **0 results**
+   - search `protect my hearing` - **0 results**
+   - the homepage row "Our selection" starts with Corded belt sander 900W 75×533 mm
+
+   The synonym, the expansion, the promotion boost and the two recommender rules of steps 2.1,
+   2.2, 2.5, 2.11 and 2.12 ship disabled, with names starting with "Demo". Each step turns one on.
+   The English demo has its own synonym and expansion, with "en" in their names.
 
    If any of these differ, a previous demo was not undone. Go to [Reset](#reset) first.
 
@@ -48,6 +54,9 @@ Good to know:
 - **Three things need a full reload (F5):** the sort options, the category menu and the list of
   shops. The shop reads them once per browser tab.
 - **Back office labels are in English** in this guide, as the back office shows them.
+- **Some settings are saved per language.** The default sort (2.7), the virtual category (2.10)
+  and the vector search setting (2.3) apply to one localized catalog. Pick the English one,
+  Hardware, where the back office asks.
 - **Do the steps in order, and keep every change.** Each step was checked with all the previous
   ones still in place. The order matters: for example, step 2.3 gives results to every search that
   had none, so the "0 results" steps come before it. Undo everything at the end, with [Reset](#reset).
@@ -69,24 +78,24 @@ can change one and not the other.
 | Step | Where | Action | What the audience sees |
 |---|---|---|---|
 | [1](#part-1---the-back-office) | back office | tour the menus | where each setting lives |
-| [2.1](#21-create-a-synonym) | back office | create a synonym | 2 wrong results become 3 wrenches |
-| [2.2](#22-create-an-expansion) | back office | create an expansion | 0 results become 15 garden products |
-| [2.3](#23-answer-searches-nobody-planned-for) | back office | turn on vector search on no result | short phrases find gloves and glasses |
+| [2.1](#21-enable-a-prepared-synonym) | back office | enable a prepared synonym | 27 wrong results become the taps |
+| [2.2](#22-enable-a-prepared-expansion) | back office | enable a prepared expansion | 0 results become 8 garden products |
+| [2.3](#23-answer-searches-nobody-planned-for) | back office | turn on vector search on no result | short phrases find glasses, gloves and boots |
 | [2.4](#24-enable-a-prepared-boost) | back office | enable a prepared boost | brushless tools take the top |
-| [2.5](#25-create-a-boost) | back office | create a boost | products on promotion take the top |
+| [2.5](#25-enable-the-prepared-promotion-boost) | back office | enable a prepared boost | products on promotion take the top |
 | [2.6](#26-pin-a-product-on-the-homepage) | back office | pin a product | the homepage changes |
 | [2.7](#27-change-a-categorys-default-sort) | back office | change a category's default sort | the category opens by price |
 | [2.8](#28-force-a-facet-and-move-it-first) | back office | force a facet and move it | a hidden filter appears first |
 | [2.9](#29-add-an-attribute-to-the-search-box) | back office | add an attribute to autocomplete | a new section in the search box |
-| [2.10](#210-make-a-category-virtual) | back office | make a category virtual | an empty category gets 32 products |
-| [2.11](#211-create-related-products-for-a-whole-category) | back office | create related products for a category | every measuring tool shows others |
-| [2.12](#212-create-a-cross-sell-for-the-cart) | back office | create a cross-sell between categories | any screwdriver suggests bits |
+| [2.10](#210-make-a-category-virtual) | back office | make a category virtual | an empty category gets 31 products |
+| [2.11](#211-enable-prepared-related-products-for-a-whole-category) | back office | enable a prepared related-products rule for a category | every measuring tool shows others |
+| [2.12](#212-enable-a-prepared-cross-sell-for-the-cart) | back office | enable a prepared cross-sell between categories | any screwdriver suggests bits |
 | [3.1](#31-filters-that-follow-the-category) | shop | open four categories | different filters in each, with no setting |
 | [3.2](#32-counts-that-stay-complete) | shop | tick a brand | counts that stay complete |
 | [3.3](#33-typos-and-sound-alikes) | shop | search with typos | the right products anyway |
-| [3.4](#34-the-name-counts-more-than-the-description) | shop | search `carrelage` | names ranked above descriptions |
-| [3.5](#35-suggested-searches) | shop | type `sci` | suggested searches from real shoppers |
-| [3.6](#36-one-search-box-several-kinds-of-content) | shop | type, then search `peinture` | products and articles from one search box |
+| [3.4](#34-the-name-counts-more-than-the-description) | shop | search `tile` | names ranked above descriptions |
+| [3.5](#35-suggested-searches) | shop | type `dri` | suggested searches from real shoppers |
+| [3.6](#36-one-search-box-several-kinds-of-content) | shop | type, then search `paint` | products and articles from one search box |
 | [4](#part-4---the-other-direction) | both | open Analyze | the shop's activity in the back office |
 
 ---
@@ -96,29 +105,29 @@ can change one and not the other.
 About 3 minutes, back office only. Change nothing yet: name each area, and say which step of
 part 2 will use it.
 
-1. **Analyze** - what shoppers do in the shop: **Results** and **Search usage**. It comes back in
+1. **Analyze** - what shoppers do in the shop: [**Results**](https://demo.gally.dev/admin/analyze/results) and [**Search usage**](https://demo.gally.dev/admin/analyze/search_usage). It comes back in
    part 4.
 2. **Merchandize** - what the shopper sees, and in which order:
-   - **Categories**: the category tree, the product order, the default sort, and categories built
+   - [**Categories**](https://demo.gally.dev/admin/merchandize/categories): the category tree, the product order, the default sort, and categories built
      from a rule (steps 2.6, 2.7, 2.10).
-   - **Recommenders**: related products and cart suggestions (steps 2.11, 2.12).
-   - **Boosts**: rules that lift some products in search results (steps 2.4, 2.5).
+   - [**Recommenders**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid): related products and cart suggestions (steps 2.11, 2.12).
+   - [**Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid): rules that lift some products in search results (steps 2.4, 2.5).
 3. **Search** - how a search is understood and filtered:
-   - **Configuration > Attributes**: how much each attribute counts in a search, and how its text
+   - [**Configuration > Attributes**](https://demo.gally.dev/admin/search/configuration/attributes): how much each attribute counts in a search, and how its text
      is read (box of step 2.9).
-   - **Facets**: which filters show, in which category, in which order (step 2.8).
-   - **Thesaurus**: synonyms and expansions (steps 2.1, 2.2).
-   - **Vector search**: which attributes feed vector search (box of step 2.3).
+   - [**Facets**](https://demo.gally.dev/admin/search/facets): which filters show, in which category, in which order (step 2.8).
+   - [**Thesaurus**](https://demo.gally.dev/admin/search/thesaurus/grid): synonyms and expansions (steps 2.1, 2.2).
+   - [**Vector search**](https://demo.gally.dev/admin/search/vector): which attributes feed vector search (box of step 2.3).
 4. **Settings** - shop-wide behaviour:
-   - **Attributes**: which attributes are searchable, sortable, or shown in the autocomplete
+   - [**Attributes**](https://demo.gally.dev/admin/settings/attributes): which attributes are searchable, sortable, or shown in the autocomplete
      (step 2.9, box of step 2.7).
-   - **Configurations**: vector search on no result (step 2.3), and the relevance defaults of
+   - [**Configurations**](https://demo.gally.dev/admin/settings/configurations): vector search on no result (step 2.3), and the relevance defaults of
      step 3.3.
 
 There is no catalog selector for the whole back office: each screen has its own. It is called
 **Choose a catalog** on Categories and Search usage, **Configuration applies to:** on
-Configurations, and **Localized catalog** on Results. Here, always pick Toolbox Bricolage, in
-French.
+Configurations, and **Localized catalog** on Results. Here, always pick Hardware, in
+English ("Hardware - Hardware (en)" in a list of localized catalogs).
 
 ---
 
@@ -132,7 +141,7 @@ Every step follows the same pattern:
 
 Do not undo the change: the next step builds on it.
 
-### 2.1 Create a synonym
+### 2.1 Enable a prepared synonym
 
 > [!NOTE]
 > 💡 **In short**
@@ -142,34 +151,34 @@ Do not undo the change: the next step builds on it.
 > - **Impact:** Fewer searches with no result, without touching the product data.
 > - **Say it:** "Shoppers don't speak your catalog's language. One synonym, and the dead end becomes a sale."
 
-1. **Before:** search `clé anglaise` - **2 results**, and both are wrong: Jeu de 9 clés Torx and
-   Jeu de 9 clés Allen. Shoppers say clé anglaise, the catalogue says clé à molette. Both words
-   name the same tool.
-2. **Back office:** go to **Search > Thesaurus**, click **Create thesaurus**.
-3. Fill in:
-   - Name: anything, for example "Demo clé anglaise"
-   - Enable: on
-   - Context type: **Localized catalog**, then Localized catalog(s): Toolbox Français
+1. **Before:** search `faucet` - **27 results**, and none of them is a tap. A face visor, a
+   respirator, its filters, a circuit breaker and a rasp come first. American shoppers say faucet,
+   the catalog says tap. Both words name the same thing.
+2. **Back office:** open [**Search > Thesaurus**](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20tbx%202.1%20en). Open **"Demo tbx 2.1 en: faucet = tap"**.
+   It is shipped disabled. It is set to:
+   - Context type: **Localized catalog**, then Localized catalog(s): Hardware (en)
    - Thesaurus type: **Synonym**
-   - Synonyms: `clé anglaise`, `clé à molette`
-4. Click **Create**.
-5. **After:** search `clé anglaise` - **3 results**, the three adjustable wrenches: Clé à molette
-   300 mm ouverture 36 mm, Clé à molette 250 mm chromée FluxPro, Clé à molette 250 mm ouverture
-   30 mm. Search `clé à molette` - the same three wrenches, in a different order.
+   - Synonyms: `faucet`, `tap`
+3. Turn on **Enable**. Save.
+4. **After:** search `faucet` - **7 results**, the three mixer taps first: Basin mixer tap tall
+   spout chrome FluxPro, Basin mixer tap low spout chrome FluxPro, Kitchen sink mixer tap swan
+   neck chrome FluxPro. Search `tap` - the same 7, in the same order.
 
 **Point out:**
 
 - No developer and no reindex. It applies on save.
 - A synonym joins words that mean exactly the same thing, in the shop's language: a familiar
   word, a regional word, an abbreviation. It works in every direction.
-- A broad word that should bring narrower ones (`luminaire` for bulbs and spots) is not a
-  synonym. As a synonym, `ampoule` would also bring spots and floodlights. That is an expansion -
+- The shop already ships one: "tbx en: spanner = wrench", the British word and the American one.
+  That is why `spanner` finds the 9 wrenches.
+- A broad word that should bring narrower ones (`lighting` for bulbs and spots) is not a
+  synonym. As a synonym, `bulb` would also bring spots and floodlights. That is an expansion -
   next step.
-- Do not use a thesaurus to translate (`drill` = `perceuse`). Each language has its own catalog
+- Do not use a thesaurus to translate (`perceuse` = `drill`). Each language has its own catalog
   and its own thesaurus.
-- The thesaurus matches the exact words: search `clé` alone still gives the same 18 results.
+- The thesaurus matches the exact words: search `wrench` alone still gives the same 9 results.
 
-### 2.2 Create an expansion
+### 2.2 Enable a prepared expansion
 
 > [!NOTE]
 > 💡 **In short**
@@ -179,29 +188,28 @@ Do not undo the change: the next step builds on it.
 > - **Impact:** The merchant builds a theme or a season from the search box, without creating a category.
 > - **Say it:** "You decide what a broad word means in your shop. One term, and a whole season answers."
 
-1. **Before:** search `printemps` - **0 results**.
-2. **Back office:** **Search > Thesaurus**, click **Create thesaurus**.
-3. Fill in:
-   - Name: "Demo printemps", Enable: on
-   - Context type: **Localized catalog**, then Localized catalog(s): Toolbox Français
+1. **Before:** search `lawn care` - **0 results**.
+2. **Back office:** open [**Search > Thesaurus**](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20tbx%202.2%20en). Open
+   **"Demo tbx 2.2 en: lawn care + lawnmower, hedge trimmer, ..."**. It is shipped disabled. It is set to:
+   - Context type: **Localized catalog**, then Localized catalog(s): Hardware (en)
    - Thesaurus type: **Expansion**
-   - Reference term: `printemps`
-   - Expansion terms: `tondeuse`, `taille-haie`, `arrosage`, `sécateur`, `terreau`
-4. Click **Create**.
-5. **After:** search `printemps` - **15 results**, 12 of them from the garden range: potting soil,
-   secateurs, a watering lance, a watering timer, mowers.
+   - Reference term: `lawn care`
+   - Expansion terms: `lawnmower`, `hedge trimmer`, `sprinkler`, `secateurs`, `compost`
+3. Turn on **Enable**. Save.
+4. **After:** search `lawn care` - **8 results**: secateurs, potting compost, a sprinkler, two
+   lawnmowers, a hedge trimmer, then two 36V batteries that fit the mowers.
 
-**Point out:** an expansion goes one way. `printemps` brings the mowers; `tondeuse` still returns
-its own 5. This is how a merchant prepares a season, or makes a broad word bring the narrower
+**Point out:** an expansion goes one way. `lawn care` brings the mowers; `lawnmower` still returns
+its own 4. This is how a merchant prepares a season, or makes a broad word bring the narrower
 ones.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> In **Merchandize > Categories**, a category has **Use category name in
-> product search**. Today `robinetterie` finds nothing, although the category
-> Robinetterie exists, with 6 products: mixer taps, a stop valve, a shower hose. With this
-> setting and a reindex, the category name would become a search word and its products would
-> come back.
+> In [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories), a category has **Use category name in
+> product search**. Today `hearing protection` finds 2 wrong products, a welding apron and a
+> surface pump, although the category Safety & PPE > Hearing Protection exists, with 4 products.
+> With this setting and a reindex, the category name would become a search word and its products
+> would come back.
 
 ### 2.3 Answer searches nobody planned for
 
@@ -213,30 +221,30 @@ ones.
 > - **Impact:** The empty results page almost disappears, with no word list to maintain.
 > - **Say it:** "When the words don't match, Gally searches by meaning. The shopper never hits a blank page."
 
-1. **Before:** search `gants jardinage` - **0 results**. Same for `lunettes bricolage` and
-   `lunettes soudure`.
-2. **Back office:** go to **Settings > Configurations**, tab **Vector Search**.
-3. Set **Configuration applies to:** Toolbox Français.
+1. **Before:** search `replace a light switch` - **0 results**. Same for `protect my hearing` and
+   `get rid of rust`.
+2. **Back office:** go to [**Settings > Configurations**](https://demo.gally.dev/admin/settings/configurations/vector_search), tab **Vector Search**.
+3. Set **Configuration applies to:** Hardware, the English one.
 4. Turn on **Use on no result**. Click **Save**.
 5. **After:**
-   - `gants jardinage` - three pairs of gloves first
-   - `lunettes bricolage` - three pairs of safety glasses first
-   - `lunettes soudure` - safety glasses first
+   - `replace a light switch` - Two-way light switch, then Wi-Fi smart light switch
+   - `protect my hearing` - the two ear defenders, then ear plugs
+   - `get rid of rust` - the two anti-rust metal paints first
 
 **Point out:** when keyword search finds nothing, Gally searches by meaning. The thesaurus covers
 the words you expect; this covers the ones you did not.
 
 **Careful:**
 
-- Use only short noun phrases like these. Full sentences ("réparer une fuite", "peindre une
-  chambre") give unrelated first rows here.
-- The count shows about 100 products, whatever the phrase: it is the **K value** of the same form, not a
-  number of relevant products. Talk about the first row, not the number.
+- Use a need, not a product name: a word swap belongs in the thesaurus. Try any other phrase
+  before the demo: `cut tiles for the bathroom` brings composite deck tiles first.
+- The count shows about 100 products (measured 2026-12-11). It is not a number of relevant
+  products. Talk about the first row, not the number.
 - From now on, no search shows "0 results". Every step that starts from 0 comes before this one.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> In **Search > Vector search**, the columns **Vectorisable** and
+> In [**Search > Vector search**](https://demo.gally.dev/admin/search/vector), the columns **Vectorisable** and
 > **Prompt** choose which attributes feed vector search, and the text Gally builds from them. Do not
 > tick anything there: a box is saved at once.
 
@@ -250,19 +258,19 @@ the words you expect; this covers the ones you did not.
 > - **Impact:** Campaigns start and stop on time, with no rework.
 > - **Say it:** "Prepare your campaign ahead, switch it on the day, switch it off after."
 
-1. **Before:** search `sans fil` - 44 products, no brushless tool in the first eight.
-2. **Back office:** **Merchandize > Boosts**. Open **"Brushless en tête"**. It is shipped
+1. **Before:** search `cordless` - 41 products, no brushless tool in the first twenty.
+2. **Back office:** [**Merchandize > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20tbx%202.4). Open **"Demo tbx 2.4: brushless first"**. It is shipped
    disabled.
 3. Turn on **Enable**. Save.
-4. **After:** search `sans fil` - the first six are all the brushless tools.
-5. Search `meuleuse` - Meuleuse Brushless goes from 8th to 1st.
+4. **After:** search `cordless` - the first six are all the brushless tools.
+5. Search `grinder` - Cordless angle grinder 18V Brushless goes from 9th to 1st.
 
 **Point out:** a rule can wait, disabled or with dates, and go live at the right time.
 
-**Careful:** use `sans fil` or `meuleuse`. On `scie` or `ponceuse` nothing changes - no brushless
+**Careful:** use `cordless` or `grinder`. On `saw` or `sander` nothing changes - no brushless
 model there.
 
-### 2.5 Create a boost
+### 2.5 Enable the prepared promotion boost
 
 > [!NOTE]
 > 💡 **In short**
@@ -272,30 +280,29 @@ model there.
 > - **Impact:** Commercial priorities show in every result list, without sorting each one by hand.
 > - **Say it:** "Relevance decides what matches. You decide what comes first."
 
-1. **Before:** search `coffret`. The first two products on promotion are 5th and 19th. Search `scie`:
-   no promotion in the first eight.
-2. **Back office:** go to **Merchandize > Boosts**, click **Create boost**.
-3. Fill in:
-   - Name: "Demo promotions", Enable: on
-   - Localized catalog(s): Toolbox Français
+1. **Before:** search `set`. The first two products on promotion are 7th and 10th. Search `saw`:
+   no promotion in the first six.
+2. **Back office:** open [**Merchandize > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20tbx%202.5). Open **"Demo tbx 2.5: promotions first"**.
+   It is shipped disabled. It is set to:
+   - Localized catalog(s): Bricolage (fr), Hardware (en), Heimwerken (de)
    - Request type: **Search result**, All search terms
-   - Virtual rule: **Add condition > Attribute condition**, **Promotion** is equal **true**
+   - Virtual rule: **Attribute condition**, **On sale** is equal **true**
    - Model: **Constant score**, Boost value (%): 100
-4. Click **Create**.
-5. **After:** search `coffret` - Coffret 25 forets HSS and Coffret 9 scies cloches, both with the
-   "En promo" badge, are 1st and 2nd.
-6. Search `scie` - Scie à onglet radiale 1800W and Scie circulaire sur table 1500W, both on
-   promotion, are 1st and 2nd.
+3. Turn on **Enable**. Save.
+4. **After:** search `set` - the first six are all on promotion, with the "On Sale" badge:
+   Insulated screwdriver set 7 pcs 1000V and Pliers set 3 pcs lead.
+5. Search `saw` - Sliding mitre saw 216 mm 1800W and Table saw 1500 W, both on promotion, are
+   1st and 2nd.
 
 **Point out:**
 
-- The form has a **Preview** block: choose the localized catalog and a search term, then click
+- The edit page has a **Preview** block: choose the localized catalog and a search term, then click
   **Preview** to check the rule before saving.
 - The boost multiplies the score, it does not override it: products that barely match the search
   stay low even on promotion.
-- Boosts add up. The "Brushless en tête" boost of step 2.4 is still on: a brushless tool on
-  promotion gets both. On `sans fil`, two drill kits on promotion now come 5th and 6th, among the
-  brushless tools.
+- Boosts add up. The "Demo tbx 2.4: brushless first" boost of step 2.4 is still on: a brushless tool on
+  promotion gets both. On `cordless`, the brushless drill kit on promotion is now 1st, and two
+  drill kits on promotion come 3rd and 4th, among the brushless tools.
 
 ### 2.6 Pin a product on the homepage
 
@@ -307,19 +314,19 @@ model there.
 > - **Impact:** Manual control where it matters, automatic everywhere else.
 > - **Say it:** "Put this product exactly here. Gally keeps ordering the rest."
 
-1. **Before:** the homepage row "Notre sélection" shows Ponceuse à bande 900W, Ponceuse vibrante
-   1/3 de feuille 220W, Ponceuse excentrique filaire 400W.
-2. **Back office:** go to **Merchandize > Categories**.
-3. Choose the catalog Toolbox Bricolage and the French locale.
-4. Select the **top category** (**Toolbox Bricolage**) of the tree.
+1. **Before:** the homepage row "Our selection" shows Corded belt sander 900W, Corded orbital
+   sander ⅓ sheet 220W, Corded random orbit sander 400W.
+2. **Back office:** go to [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories).
+3. Choose the catalog Hardware and the English locale.
+4. Select the **top category** (**Hardware**) of the tree.
 5. Check that **Default sorting** is **Position**. Pinning is refused otherwise.
    The pin applies to every language of the shop.
-6. In the product list, find **Perceuse-visseuse Brushless Kit 2x5Ah** (`TBX-ELP-PV-004`).
+6. In the product list, find **Cordless drill/driver 18V brushless 82 Nm kit 2×5Ah ForceMax** (`TBX-ELP-PV-004`).
 7. Click **Pin** and move it to the first place. Click **Save**.
-8. **After:** reload the homepage. The drill opens the "Notre sélection" row, with its promotion
-   badge.
+8. **After:** reload the homepage. The drill opens the "Our selection" row, with its "On Sale"
+   badge: €249.90 instead of €279.90.
 
-**Point out:** the homepage row is the whole catalogue in its merchandised order. The merchant
+**Point out:** the homepage row is the whole catalog in its merchandised order. The merchant
 decides what greets the shopper.
 
 ### 2.7 Change a category's default sort
@@ -332,17 +339,18 @@ decides what greets the shopper.
 > - **Impact:** Each category opens on what sells it best.
 > - **Say it:** "Each category opens sorted the way its shoppers buy."
 
-1. **Before:** open [Outillage électroportatif > Scies électriques](https://demo.gally.dev/example/toolbox_fr/category/cat_tbx_15). Scie circulaire TurboTec (139.90 €) is first.
-2. **Back office:** **Merchandize > Categories**, select **Toolbox Bricolage > Outillage électroportatif > Scies électriques**.
-3. Set **Default sorting** to **Price**. Save.
-4. **After:** reload the shop with **F5**. Scies électriques opens cheapest first: Scie sauteuse
-   filaire at 69.90 €, and Scie à onglet radiale at 269.90 € last.
+1. **Before:** open [Power Tools > Power Saws](https://demo.gally.dev/example/toolbox_en/category/cat_tbx_15). Cordless circular saw 18V 165 mm TurboTec (€139.90) is first.
+2. **Back office:** [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories), choose the catalog Hardware and the **English** locale, then select **Hardware > Power Tools > Power Saws**.
+3. Set **Default sorting** to **Price**. Save. If the first save returns an error, save again.
+   The setting is saved per language: on the French locale, it would change the French shop only.
+4. **After:** reload the shop with **F5**. Power Saws opens cheapest first: Corded jigsaw 720W
+   at €69.90, and Sliding mitre saw 216 mm 1800W at €269.90 last.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> In **Settings**, tab **Attributes**, the column **Sortable** turns an
-> attribute into a sort option in the shop, for example the maximum torque of a drill, **Couple
-> max (Nm)**. The option would appear at once, but the sort would work only after a reindex.
+> In [**Settings**, tab **Attributes**](https://demo.gally.dev/admin/settings/attributes), the column **Sortable** turns an
+> attribute into a sort option in the shop, for example the maximum torque of a drill, **Max
+> torque (Nm)**. The option would appear at once, but the sort would work only after a reindex.
 
 ### 2.8 Force a facet and move it first
 
@@ -354,22 +362,22 @@ decides what greets the shopper.
 > - **Impact:** The merchant puts forward the filter that sells the brand or helps the shopper choose.
 > - **Say it:** "Gally picks the filters by itself. You can still force the one that matters to you, at the top."
 
-1. **Before:** the whole catalogue has no "Marque" filter. Only 388 of 525 products have a brand
+1. **Before:** the whole catalog has no "Brand" filter. Only 388 of 525 products have a brand
    (74 %): hand tools and accessories have none. By default, Gally shows a filter only when at
    least 90 % of the products on the page have that attribute, and it recomputes this for every
    page, search and filter.
-2. **Back office:** go to **Search > Facets**. In the **Categories** panel on the left, under **By
-   category**, select the top category, **Toolbox Bricolage**.
-3. On the **Marque** row:
+2. **Back office:** go to [**Search > Facets**](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=tbx_brand). In the **Categories** panel on the left, under **By
+   category**, select the top category **Hardware**.
+3. On the **Brand** row:
    - Display: **Displayed**
    - Position: **1**
 
    There is no Save button: each change is saved at once.
-4. **After:** reload. "Marque" is the first filter: ForceMax 71, VoltSafe 55, AtelierPro 50,
+4. **After:** reload. "Brand" is the first filter: ForceMax 71, VoltSafe 55, AtelierPro 50,
    FixMaster 48, and the others.
 
 **Point out:** Gally hid it by default. The merchant decided brands sell, and put them first. The
-setting applies to this category only.
+setting applies to this category only, in every language.
 
 ### 2.9 Add an attribute to the search box
 
@@ -381,29 +389,29 @@ setting applies to this category only.
 > - **Impact:** Shoppers refine while typing: fewer steps to the product.
 > - **Say it:** "You choose which attributes may appear while typing. Gally shows the ones that fit the query."
 
-1. **Before:** type `visseuse`. No voltage section.
-2. **Back office:** go to **Settings**, tab **Attributes**.
-3. On **Tension**, tick **Displayed in autocomplete**. The box is saved at once, with no
+1. **Before:** type `driver`. A single section, Brand. No voltage section.
+2. **Back office:** go to [**Settings**, tab **Attributes**](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=tbx_voltage).
+3. On **Voltage**, tick **Displayed in autocomplete**. The box is saved at once, with no
    Save button.
-4. **After:** type `visseuse` - a new section Tension: 18V 10, 12V 2, 230V 2.
-5. Type `meuleuse` - the same section with 18V 4, 230V 3. The values follow the query.
+4. **After:** type `driver` - a new section Voltage: 18V 9, 12V 2.
+5. Type `grinder` - the same section with 18V 4, 230V 4. The values follow the query.
 
 **Point out:** the merchant chooses which attributes may appear. Gally picks the ones that fit the
-query, and their values: `peinture` shows a Couleur section, `clé` shows Matériau instead. Both
-also show Tension, with the values of their own products: 230V 1 for `peinture`, 18V 3 and 230V 2
-for `clé`.
+query, and their values: `paint` and `wrench` show Voltage with the values of their own
+products, 230V 1 for `paint`, 18V 2 for `wrench`. The Brand section follows too: PeintExpress
+first for `paint`, ForceMax for `wrench`.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> **Searchable** is on this screen. The other columns are on **Search > Configuration >
-> Attributes**, page **Searchable attributes**. Point at the columns, do not tick them: a box is
+> **Searchable** is on this screen. The other columns are on [**Search > Configuration >
+> Attributes**](https://demo.gally.dev/admin/search/configuration/attributes), page **Searchable attributes**. Point at the columns, do not tick them: a box is
 > saved at once.
 >
-> - **Searchable** - this box is ticked for **Couleur**. That is why `brun` finds 2 wood
->   products, Lasure bois extérieur chêne clair and Huile pour teck: the word is in no product
+> - **Searchable** - this box is ticked for **Colour**. That is why `brown` finds 2 wood
+>   products, Teak and exotic wood oil and Exterior wood stain light oak: the word is in no product
 >   name or description, only in that attribute. Try it live: it is a search in the shop,
 >   nothing to click here.
-> - **Search weight** - how much a match in this attribute counts. Raise **Marque**, and
+> - **Search weight** - how much a match in this attribute counts. Raise **Brand**, and
 >   `forcemax` would put the ForceMax tools above the accessories that only list ForceMax as a
 >   compatible brand.
 > - **Used in spellcheck** - the attribute's words feed the typo correction.
@@ -421,23 +429,26 @@ for `clé`.
 > - **Impact:** Theme, new-arrival and collection pages that maintain themselves.
 > - **Say it:** "Write the rule once. The category keeps itself up to date."
 
-1. **Before:** open [Outils sans fil](https://demo.gally.dev/example/toolbox_fr/category/cat_tbx_86), the last item of the top menu. The page is
-   empty: "0 produit dans cette catégorie", then "Aucun produit trouvé". Say: "The merchant
+1. **Before:** open [Cordless tools](https://demo.gally.dev/example/toolbox_en/category/cat_tbx_86), the last item of the top menu. The page is
+   empty: "0 products in this category", then "No products found". Say: "The merchant
    created the shelf. Nothing is in it yet."
-2. **Back office:** **Merchandize > Categories**, select **Toolbox Bricolage > Outils sans fil**.
-3. Turn on **Virtual category**.
-4. Rule: **Sans fil** is equal **true**. Save.
-5. **After:** reload. **32 products**, all cordless power tools from Outillage électroportatif:
-   Ponceuse excentrique sans fil ForceMax 18V 125 mm, Scie circulaire sans fil TurboTec 18V 165 mm,
-   Scie sabre sans fil ForceMax 18V first, then more saws, grinders and hammer drills.
+2. **Back office:** [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories), choose the **English** locale, then select **Hardware > Cordless tools**.
+3. Turn on **Virtual category**. The rule appears, already filled in: **Cordless** is equal
+   **true**. Say: "The merchandiser prepared the rule. Switching it on is all it takes."
+4. Save. If the first save returns an error, save again.
+   Like the sort of step 2.7, this is saved per language.
+5. **After:** reload. **31 products**, all cordless power tools from Power Tools:
+   Cordless random orbit sander 18V 125 mm ForceMax, Cordless circular saw 18V 165 mm TurboTec,
+   Cordless reciprocating saw 18V ForceMax first, then more saws, grinders and rotary hammers.
 
 **Point out:**
 
-- The shop already has one such category: "Univers 18V sans fil", with a close rule: Sans fil, or
-  an 18V battery.
+- The shop already has one on a richer criterion: [Bathroom makeover](https://demo.gally.dev/example/toolbox_en/category/cat_tbx_85),
+  built on the Project attribute. Its 38 products come from 7 universes - plumbing, paint,
+  electrics, hardware - a page the category tree cannot make.
 - The rule keeps the category up to date: a new cordless tool joins it on its own.
 
-### 2.11 Create related products for a whole category
+### 2.11 Enable prepared related products for a whole category
 
 > [!NOTE]
 > 💡 **In short**
@@ -447,24 +458,23 @@ for `clé`.
 > - **Impact:** Every product page suggests something, for the work of one rule: more pages viewed, bigger baskets.
 > - **Say it:** "One rule, and every product in the category recommends others."
 
-1. **Before:** open [Mètre ruban 5 m](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-ME-001) (`TBX-OAM-ME-001`). No recommendation strip: the
-   measuring tools have no rule.
-2. **Back office:** go to **Merchandize > Recommenders > Auto recommenders**, click **Create
-   auto recommender**.
-3. Fill in:
-   - Enable: on, Name: "Demo related"
-   - Localized catalog(s): Toolbox Français
+1. **Before:** open [Tape measure 5 m](https://demo.gally.dev/example/toolbox_en/product/TBX-OAM-ME-001) (`TBX-OAM-ME-001`). The "In the same aisle" strip shows six
+   screwdrivers: measuring tools have no rule of their own, so the shop's general rule for hand
+   tools fills the strip.
+2. **Back office:** open [**Merchandize > Recommenders > Auto recommenders**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20tbx%202.11). Open
+   **"Demo tbx 2.11: related within Mesure & Traçage"**. Mesure & Traçage is the French name of
+   Measuring & Marking. It is shipped disabled. It is set to:
+   - Localized catalog(s): Bricolage (fr), Hardware (en), Heimwerken (de)
    - Applied to: **Related product**
-4. Source rule engine - which products get the recommendation:
-   1. Click **Add condition**, then **Attribute condition**.
-   2. Attribute: **Catégorie**. Operator: **is equal**.
-   3. In the category tree, pick **Toolbox Bricolage > Outillage à main > Mesure & Traçage**.
-5. Target rule engine - what is recommended: the same condition, the same category.
-6. Click **Create**.
-7. **After:** reload the tape measure. A strip shows six other measuring tools: Mètre ruban 8 m,
-   two spirit levels, a laser level, a laser rangefinder, a square.
-8. Open **Détecteur de métaux** - it gets six measuring tools too.
-9. Open **Scie égoïne**, a hand saw - nothing changed.
+   - Source rule engine - which products get the recommendation: **Category** is equal
+     **Hardware > Hand Tools > Measuring & Marking**.
+   - Target rule engine - what is recommended: the same condition, the same category.
+3. Turn on **Enable**. Save.
+4. **After:** reload the tape measure. The strip now shows six other measuring tools: Tape measure 8 m,
+   two spirit levels, a laser level, a laser distance meter, a square.
+5. Open **Metal and live cable detector** - it gets six measuring tools too.
+6. Open **Handsaw universal 500 mm**, a hand saw - nothing changed: it shows five other hand saws, from its own
+   family rule, then a screwdriver set from the universe fallback.
 
 **Point out:**
 
@@ -472,8 +482,10 @@ for `clé`.
   its own.
 - These are rules, not learned from shoppers. The list comes in a fixed order, minus the
   product being viewed - "the same shelf", not a personal recommendation.
+- The demo rule wins over the general one: it has priority 0, what a rule created in the back
+  office gets, and the lowest priority runs first. The shipped general rules have priority 100.
 
-### 2.12 Create a cross-sell for the cart
+### 2.12 Enable a prepared cross-sell for the cart
 
 > [!NOTE]
 > 💡 **In short**
@@ -483,20 +495,19 @@ for `clé`.
 > - **Impact:** A higher average basket, at the moment the shopper is buying.
 > - **Say it:** "What goes with the cart, suggested at the moment they buy."
 
-1. **Before:** add [a screwdriver](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-TV-001) (`TBX-OAM-TV-001`) to the cart and open the cart. No suggestion
+1. **Before:** add [a screwdriver set](https://demo.gally.dev/example/toolbox_en/product/TBX-OAM-TV-001) (`TBX-OAM-TV-001`) to the cart and open the cart. No suggestion
    strip.
-2. **Back office:** **Merchandize > Recommenders > Auto recommenders**, click **Create auto
-   recommender**.
-3. Fill in:
-   - Enable: on, Name: "Demo cross-sell"
-   - Localized catalog(s): Toolbox Français
+2. **Back office:** open [**Merchandize > Recommenders > Auto recommenders**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20tbx%202.12). Open
+   **"Demo tbx 2.12: cross-sell Tournevis to Embouts de vissage"**. Tournevis and Embouts de
+   vissage are the French names of Screwdrivers and Screwdriver Bits. It is shipped disabled. It is set to:
+   - Localized catalog(s): Bricolage (fr), Hardware (en), Heimwerken (de)
    - Applied to: **Cross-sell**
-4. Source rule engine: **Catégorie** is equal **Toolbox Bricolage > Outillage à main > Tournevis**.
-5. Target rule engine: **Catégorie** is equal **Toolbox Bricolage > Accessoires & Consommables > Embouts de vissage**.
-6. Click **Create**.
-7. **After:** reload the cart. A "Complète bien votre panier" strip shows eight bit sets and holders: Coffret
-   32 embouts, the PH2, PZ2, T20 and T25 sets, a bit holder, and others.
-8. Replace the screwdriver with [another one](https://demo.gally.dev/example/toolbox_fr/product/TBX-OAM-TV-004) (`TBX-OAM-TV-004`) - the same eight. Any screwdriver
+   - Source rule engine: **Category** is equal **Hardware > Hand Tools > Screwdrivers**.
+   - Target rule engine: **Category** is equal **Hardware > Accessories & Consumables > Screwdriver Bits**.
+3. Turn on **Enable**. Save.
+4. **After:** reload the cart. A "Don't forget" strip shows eight bit sets and holders: 32-piece
+   screwdriver bit set, the PH2, PZ2, T20 and T25 packs, a bit holder, and others.
+5. Replace the screwdriver set with [another screwdriver](https://demo.gally.dev/example/toolbox_en/product/TBX-OAM-TV-004) (`TBX-OAM-TV-004`) - the same eight. Any screwdriver
    gets them.
 
 **Point out:** drills are not used here on purpose: every drill already has its own cross-sell
@@ -520,16 +531,16 @@ changed.
 > - **Impact:** Relevant filters on every page, with no setup per category.
 > - **Say it:** "Nobody configured these filters. Gally picks them for each page."
 
-1. Open the top category, [Toolbox Bricolage](https://demo.gally.dev/example/toolbox_fr/category/cat_tbx_1) (525 products). First comes Marque, the filter forced
-   in step 2.8. The others are Gally's choice: Catégorie, Prix, Disponibilité, Nouveauté, En
-   promotion.
-2. Open [Outillage électroportatif](https://demo.gally.dev/example/toolbox_fr/category/cat_tbx_10) (61 products). Added: Tension, Type de moteur, Vitesses,
-   Sans fil. Marque is still there, but after Sans fil: the setting of step 2.8 applies to the top
+1. Open the top category, [Hardware](https://demo.gally.dev/example/toolbox_en/category/cat_tbx_1) (525 products). First comes Brand, the filter forced
+   in step 2.8. The others are Gally's choice: Category, Price, Availability, New, On
+   sale.
+2. Open [Power Tools](https://demo.gally.dev/example/toolbox_en/category/cat_tbx_10) (61 products). Added: Motor type, Speed settings, Cordless,
+   Voltage. Brand is still there, but after Cordless: the setting of step 2.8 applies to the top
    category only, and here the 90 % rule shows it.
-3. Open [Peinture & Décoration > Peintures murales](https://demo.gally.dev/example/toolbox_fr/category/cat_tbx_32) (10 products). Those are gone. Added: Couleur, Finition, Rendement,
-   Séchage rapide. No Marque here: all ten are PeintExpress, so the shop hides it.
-4. Open [Sécurité & EPI](https://demo.gally.dev/example/toolbox_fr/category/cat_tbx_68) (35 products). Added: Tailles disponibles, Haute visibilité, Niveau de
-   confort.
+3. Open [Paint & Decoration > Wall Paints](https://demo.gally.dev/example/toolbox_en/category/cat_tbx_32) (10 products). Those are gone. Added: Colour, Finish (paint), Coverage (m²/L),
+   Quick dry. No Brand here: all ten are PeintExpress, so the shop hides it.
+4. Open [Safety & PPE](https://demo.gally.dev/example/toolbox_en/category/cat_tbx_68) (35 products). Added: Size range, High visibility, Comfort
+   level.
 
 **Point out:** the 90 % rule of step 2.8 at work. Nobody configured these filters: Gally picks
 them for every page, search and filter. A shop with power tools and paint gets different filters
@@ -545,15 +556,15 @@ for each, for free.
 > - **Impact:** Shoppers combine choices freely and always see where the products are.
 > - **Say it:** "Tick a brand, and the other brands are still there with their counts."
 
-1. Open [Outillage électroportatif](https://demo.gally.dev/example/toolbox_fr/category/cat_tbx_10) (61 products).
-2. In **Marque**, tick **TurboTec**.
+1. Open [Power Tools](https://demo.gally.dev/example/toolbox_en/category/cat_tbx_10) (61 products).
+2. In **Brand**, tick **TurboTec**.
 
 **You should see:**
 
 - 9 products.
-- The Marque filter still lists every brand with its full count: ForceMax 50, TurboTec 9,
+- The Brand filter still lists every brand with its full count: ForceMax 50, TurboTec 9,
   AtelierPro 1. The shopper can add a second brand.
-- Tension now counts only the TurboTec products: 18V 8, 12V 1.
+- Voltage now counts only the TurboTec products: 18V 8, 12V 1.
 
 ### 3.3 Typos and sound-alikes
 
@@ -565,10 +576,11 @@ for each, for free.
 > - **Impact:** Typos stop costing sales.
 > - **Say it:** "Shoppers type badly. Gally understands them anyway."
 
-1. Search `ponseuse` - the sanders, with the same top three as `ponceuse`: Ponceuse girafe, on
-   promotion, then Ponceuse multifonction delta and Ponceuse excentrique filaire.
-2. Search `meleuse` - the same 12 results as `meuleuse`.
-3. Search `kable` - the same 6 results as `cable`.
+1. Search `hamer` - the same 15 results as `hammer`, in the same order: Cordless rotary hammer
+   18V SDS+ Brushless first, then Club hammer and Claw hammer.
+2. Search `chissel` - the same 9 results as `chisel`.
+3. Search `kompost` - 4 results, with Universal potting compost first. `compost` finds only that
+   one product; the three others are composite deck tiles, a word that sounds close.
 
 **Point out:**
 
@@ -576,7 +588,7 @@ for each, for free.
 - Step 3 changes the first letter, which typo tolerance never does. It works because the words
   sound alike (phonetic matching).
 - There is no "did you mean" message. The shopper just gets results.
-- These are shop-wide defaults, in **Settings > Configurations**, tab **Relevance**: **Fuzzy
+- These are shop-wide defaults, in [**Settings > Configurations**](https://demo.gally.dev/admin/settings/configurations/relevance), tab **Relevance**: **Fuzzy
   search**, **Phonetic search**, **Minimum should match**, **Proximity search**. They apply at
   once, but this demo does not change them.
 
@@ -590,21 +602,21 @@ for each, for free.
 > - **Impact:** The most obvious products come first.
 > - **Say it:** "A match in the name counts more than one in the description: the obvious product comes first."
 
-1. Search `carrelage` - 10 products.
+1. Search `tile` - 12 products.
 
-The promotion boost of step 2.5 applies to every search, but the order below holds. Niveau laser
-croix vert, on promotion, mentions tiling only in its description: it comes 5th, first of those
+The promotion boost of step 2.5 applies to every search, but the order below holds. Green cross
+laser level, on promotion, mentions tiling only in its description: it comes 7th, first of those
 six products.
 
 **You should see:**
 
-- First, four products whose name matches: Disque diamant carrelage, then three tile hole saws
-  (Trépan Ø 55, Trépan Ø 35, Coffret 4 trépans).
-- Last, six products that mention tiling only in their description, such as Maillet caoutchouc
-  and Mastic silicone.
+- First, six products whose name matches: Tile diamond disc 125 mm, three tile core drills and
+  drill sets, then two packs of composite deck tiles.
+- Last, six products that mention tiles only in their description, such as Rubber mallet 500 g
+  and EVA foam knee pads.
 
 **Point out:** by default the product name weighs ten times more than other fields. The weight of
-each attribute is set in **Search > Configuration > Attributes**, page **Searchable attributes**
+each attribute is set in [**Search > Configuration > Attributes**](https://demo.gally.dev/admin/search/configuration/attributes), page **Searchable attributes**
 (step 2.9), and applies after a reindex.
 
 ### 3.5 Suggested searches
@@ -617,7 +629,7 @@ each attribute is set in **Search > Configuration > Attributes**, page **Searcha
 > - **Impact:** Shoppers are led to searches that work, and nobody has to maintain the list.
 > - **Say it:** "These suggestions come from your own shoppers. No typos, no dead ends."
 
-1. Type `sci` and wait - do not press Enter. Section **Recherches populaires** (popular searches): "scie à onglet", "scie circulaire", "scie sabre" and
+1. Type `dri` and wait - do not press Enter. Section **Popular search terms**: "cordless drill compact", "cordless drill 18V", "hammer drill" and
    others.
 
 In a narrow window, the suggested searches are under the **Suggestions** tab.
@@ -635,11 +647,11 @@ wrote them.
 > - **Impact:** Content that helps the shopper choose is found from the same box, and leads to products.
 > - **Say it:** "One search box for products, categories and articles."
 
-1. Type `peinture` and wait - do not press Enter. Under the categories, the popup has a **Blog**
-   section: the articles that match the word, the same ones as in step 3. If the popup shows tabs,
+1. Type `paint` and wait - do not press Enter. Under the categories, the popup has a **Blog**
+   section: the articles that match the word, the same ones as the Articles tab in point 3 below. If the popup shows tabs,
    the window is too narrow: click **Blog**.
-2. Press Enter. The results page shows 49 products.
-3. Switch from **Products** to **Articles**. 2 articles, led by "Quel rouleau pour quelle peinture" and "Peindre un mur sans laisser de traces".
+2. Press Enter. The results page shows 51 products.
+3. Switch from **Products** to **Articles**. 3 articles, led by "Which roller for which paint" and "Painting a wall without leaving marks".
 
 **Point out:**
 
@@ -663,13 +675,17 @@ wrote them.
 
 Every search, product view and add-to-cart in the shop is sent to Gally.
 
-1. In the shop, click the **Gally Insights** button, bottom left. The panel "Ce que Gally sait"
+1. In the shop, click the **Gally Insights** button, bottom left. The panel "What Gally knows"
    lists the events the shop sent.
-2. In the back office, open **Analyze > Search usage**: searches, products viewed, add-to-carts,
-   sessions, and the popular searches table with its conversion rate column.
-3. Open **Analyze > Results**. Choose the catalog, the **Request type** (Search result or Category
+2. In the back office, open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage), with Hardware in English: searches, products viewed, add-to-carts,
+   sessions, and the popular searches table with its conversion rate column. It starts with
+   hammer drill, cordless drill and drill. The searches with no result include coffee machine,
+   laser cutter and robot mower.
+   Show the **Conversion rate** chart: sessions with a search convert at least twice as often as
+   sessions without one.
+3. Open [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results). Choose the catalog, the **Request type** (Search result or Category
    listing), then a search term or a category. It shows the ranking; click a row for that
-   product's details. Try `sans fil`, with the boost of step 2.4 on.
+   product's details. Try `cordless`, with the boost of step 2.4 on.
 
 **Careful:** events are processed every minute, but the delay before the dashboard shows them was
 not measured. Run a few searches before the demo rather than counting on it live.
@@ -682,9 +698,9 @@ typos, no search that found nothing, nothing older than 180 days.
 ## If something looks wrong
 
 - **A search shows results where the guide says 0** - the previous demo was not reset, or step
-  2.3 is already done. Check Search > Thesaurus and Settings > Configurations, tab Vector
-  search.
-- **The sort did not change** - reload with F5.
+  2.3 is already done. Check [Search > Thesaurus](https://demo.gally.dev/admin/search/thesaurus/grid) and [Settings > Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), tab Vector
+  search, for Hardware in English and for the general scope.
+- **The sort did not change** - reload with F5, and check that the English locale was selected.
 - **The popup shows no articles or no suggested searches** - the shop window is 768 pixels wide
   or less, so the popup uses tabs. Widen the window, or click **Blog** or **Suggestions**.
 - **A boost changes nothing** - check the search term. Each boost step names the term to use.
@@ -698,7 +714,7 @@ reloading all sample data, which also erases every change of this demo. Each one
 without clicking, in the step on the same subject:
 
 - vectorised attributes and their prompts - step [2.3](#23-answer-searches-nobody-planned-for)
-- using the category name in product search - step [2.2](#22-create-an-expansion)
+- using the category name in product search - step [2.2](#22-enable-a-prepared-expansion)
 - making an attribute sortable - step [2.7](#27-change-a-categorys-default-sort)
 - searchable attributes, search weight, spellcheck, span queries, analyzer - step [2.9](#29-add-an-attribute-to-the-search-box)
 - relevance settings (they apply at once, but part 3 relies on the defaults) - step [3.3](#33-typos-and-sound-alikes)
@@ -711,34 +727,33 @@ Do not present these as Gally features:
 - the categories in the search box popup (a text match done in the browser)
 - colour swatches, "show more" after five options, the popup waiting for two characters
 - the availability rule and the disabled "add to cart" button
-- upsell: Gally has upsell rules, but the storefront never shows them
+- the titles of the recommendation strips, chosen by the storefront for each shop
 
 ## Things to avoid in this shop
 
-- **Switching the shop to English** - some products have a different name there:
-  `TBX-ELP-PO-004` is a belt sander in French and a sheet sander in English.
-- **The "Univers 18V sans fil" count in the menu** - it reads 0, although the page lists the
-  products. Click through.
-- **Misspelling `perceuse` while showing "Sans fil d'abord"** - that shipped boost fires when the
-  search contains "perceuse", so `perseuse` finds drills but without the boost.
-- **The Tension section on `batterie`** - it shows 18V and 12V only; battery voltage is in a
+- **Switching the shop to French during the demo** - the English thesauri, the sort of step 2.7
+  and the virtual category of step 2.10 are set on the English shop only. The French shop keeps
+  its own starting state.
+- **Misspelling `drill` while showing "tbx: cordless first in Power tools"** - that shipped boost fires when the
+  search contains "drill" (or "perceuse"), so `dril` finds drills but without the boost.
+- **The Voltage section on `battery`** - it shows 18V and 12V only; battery voltage is in a
   separate attribute, so the 36V batteries do not appear there.
 
 ## Reset
 
 Run through this list after the demo, or before it if the starting state check failed.
 
-1. Search > Thesaurus - delete "Demo clé anglaise" and "Demo printemps".
-2. Settings > Configurations, tab Vector Search, Toolbox Français - Use on no result
+1. [Search > Thesaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20tbx) - "Demo tbx 2.1 en: faucet = tap" and "Demo tbx 2.2 en: lawn care + lawnmower, hedge trimmer, ..." **disabled**.
+2. [Settings > Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), tab Vector Search, Hardware in English - Use on no result
    **off**.
-3. Merchandize > Boosts - delete "Demo promotions"; "Brushless en tête" **disabled**.
-4. Merchandize > Categories, top category (**Toolbox Bricolage**) - Perceuse-visseuse Brushless Kit 2x5Ah **unpinned**.
-5. Merchandize > Categories, **Toolbox Bricolage > Outillage électroportatif > Scies électriques** - Default sorting **Position**.
-6. Merchandize > Categories, **Toolbox Bricolage > Outils sans fil** - Virtual category **off**, rule cleared.
-7. Search > Facets, Categories panel, top category (**Toolbox Bricolage**), Marque - Display **Auto**, no position.
-8. Settings, tab Attributes - Tension, Displayed in autocomplete
+3. [Merchandize > Boosts](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20tbx) - "Demo tbx 2.5: promotions first" **disabled**; ["Demo tbx 2.4: brushless first"](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20tbx%202.4) **disabled**.
+4. [Merchandize > Categories](https://demo.gally.dev/admin/merchandize/categories), top category (**Hardware**) - Cordless drill/driver 18V brushless 82 Nm kit 2×5Ah ForceMax **unpinned** (**Unpin** button).
+5. [Merchandize > Categories](https://demo.gally.dev/admin/merchandize/categories), English locale, **Hardware > Power Tools > Power Saws** - Default sorting **Position**.
+6. [Merchandize > Categories](https://demo.gally.dev/admin/merchandize/categories), English locale, **Hardware > Cordless tools** - Virtual category **off**. Keep the rule: it is part of the starting state.
+7. [Search > Facets](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=tbx_brand), Categories panel, top category (**Hardware**), Brand - Display **Auto**, no position.
+8. [Settings, tab Attributes](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=tbx_voltage) - Voltage, Displayed in autocomplete
    **unticked**.
-9. Merchandize > Recommenders > Auto recommenders - delete "Demo related" and "Demo cross-sell".
+9. [Merchandize > Recommenders > Auto recommenders](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20tbx) - "Demo tbx 2.11: related within Mesure & Traçage" and "Demo tbx 2.12: cross-sell Tournevis to Embouts de vissage" **disabled**.
 10. In the shop, empty the cart.
 11. Check the starting state again (Before you start, step 4).
 
@@ -747,11 +762,11 @@ behaves exactly as before.
 
 ---
 
-Every step, count and product name was checked on a live instance on 2026-11-02, through the back
-office API: the steps in this order, each change kept, then the reset. Step 2.1 was measured on
-its own, from the starting state: the cumulative run used another synonym, and no later step
-searches a word that `clé anglaise` changes. On 2026-11-09, a Playwright script went through the papershop guide on the back office and
-shop screens, and the screen labels in this guide were corrected from that run. The French screens
-were checked; the English labels are translations.
-It was re-checked on 2026-12-03 on a local stack: back-office screens read-only, and part 2
-applied with part 3 measured, then reset. The other sample shops are described in their data sheets - see [`README.md`](README.md).
+Every step, count and product name was measured on 2026-12-11 on a local stack, on the English
+shop `toolbox_en`, through the API: the steps in this order, each change kept, then the reset.
+The English synonym and expansion were measured as temporary copies of the shipped ones. A
+Playwright pass on the English shop read the strip titles, the search popup sections, the
+popular searches, the empty category page, and the vector search count (about 100;
+the step 2.3 phrases were measured again on 2026-12-11). The back office screen labels come from the earlier runs of this guide on the
+French shop (2026-11-02, 2026-11-09, 2026-12-03); the English back office labels were not
+re-read. The other sample shops are described in their data sheets - see [`README.md`](README.md).

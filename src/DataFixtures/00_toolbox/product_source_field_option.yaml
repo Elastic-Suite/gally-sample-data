@@ -27,6 +27,31 @@ Gally\Metadata\Entity\SourceFieldOption:
         source_field: '@product_tbx_tool_material'
         position: 4
         defaultLabel: 'Bi-matière'
+    product_tbx_tool_material_option_acier_carbone:
+        code: 'acier-carbone'
+        source_field: '@product_tbx_tool_material'
+        position: 5
+        defaultLabel: 'Acier carbone'
+    product_tbx_tool_material_option_aluminium:
+        code: 'aluminium'
+        source_field: '@product_tbx_tool_material'
+        position: 6
+        defaultLabel: 'Aluminium'
+    product_tbx_tool_material_option_bois:
+        code: 'bois'
+        source_field: '@product_tbx_tool_material'
+        position: 7
+        defaultLabel: 'Bois'
+    product_tbx_tool_material_option_laiton:
+        code: 'laiton'
+        source_field: '@product_tbx_tool_material'
+        position: 8
+        defaultLabel: 'Laiton'
+    product_tbx_tool_material_option_caoutchouc:
+        code: 'caoutchouc'
+        source_field: '@product_tbx_tool_material'
+        position: 9
+        defaultLabel: 'Caoutchouc'
     product_tbx_tool_finish_option_chrome:
         code: 'chrome'
         source_field: '@product_tbx_tool_finish'
@@ -217,10 +242,20 @@ Gally\Metadata\Entity\SourceFieldOption:
         source_field: '@product_tbx_speed_settings'
         position: 1
         defaultLabel: '2 vitesses'
+    product_tbx_speed_settings_option_3_vitesses:
+        code: '3-vitesses'
+        source_field: '@product_tbx_speed_settings'
+        position: 2
+        defaultLabel: '3 vitesses'
+    product_tbx_speed_settings_option_4_vitesses:
+        code: '4-vitesses'
+        source_field: '@product_tbx_speed_settings'
+        position: 3
+        defaultLabel: '4 vitesses'
     product_tbx_speed_settings_option_variateur_electronique:
         code: 'variateur-electronique'
         source_field: '@product_tbx_speed_settings'
-        position: 2
+        position: 4
         defaultLabel: 'Variateur électronique'
     product_tbx_battery_voltage_option_12v:
         code: '12v'
@@ -312,6 +347,11 @@ Gally\Metadata\Entity\SourceFieldOption:
         source_field: '@product_tbx_accessory_material'
         position: 6
         defaultLabel: 'Acier'
+    product_tbx_accessory_material_option_carbure_de_silicium:
+        code: 'carbure-de-silicium'
+        source_field: '@product_tbx_accessory_material'
+        position: 7
+        defaultLabel: 'Carbure de silicium'
     product_tbx_compatible_brands_option_forcemax:
         code: 'forcemax'
         source_field: '@product_tbx_compatible_brands'
@@ -337,50 +377,90 @@ Gally\Metadata\Entity\SourceFieldOption:
         source_field: '@product_tbx_pack_quantity'
         position: 1
         defaultLabel: '3'
+    product_tbx_pack_quantity_option_4:
+        code: '4'
+        source_field: '@product_tbx_pack_quantity'
+        position: 2
+        defaultLabel: '4'
     product_tbx_pack_quantity_option_5:
         code: '5'
         source_field: '@product_tbx_pack_quantity'
-        position: 2
+        position: 3
         defaultLabel: '5'
     product_tbx_pack_quantity_option_6:
         code: '6'
         source_field: '@product_tbx_pack_quantity'
-        position: 3
+        position: 4
         defaultLabel: '6'
+    product_tbx_pack_quantity_option_7:
+        code: '7'
+        source_field: '@product_tbx_pack_quantity'
+        position: 5
+        defaultLabel: '7'
     product_tbx_pack_quantity_option_8:
         code: '8'
         source_field: '@product_tbx_pack_quantity'
-        position: 4
+        position: 6
         defaultLabel: '8'
+    product_tbx_pack_quantity_option_9:
+        code: '9'
+        source_field: '@product_tbx_pack_quantity'
+        position: 7
+        defaultLabel: '9'
     product_tbx_pack_quantity_option_10:
         code: '10'
         source_field: '@product_tbx_pack_quantity'
-        position: 5
+        position: 8
         defaultLabel: '10'
+    product_tbx_pack_quantity_option_12:
+        code: '12'
+        source_field: '@product_tbx_pack_quantity'
+        position: 9
+        defaultLabel: '12'
     product_tbx_pack_quantity_option_15:
         code: '15'
         source_field: '@product_tbx_pack_quantity'
-        position: 6
+        position: 10
         defaultLabel: '15'
+    product_tbx_pack_quantity_option_19:
+        code: '19'
+        source_field: '@product_tbx_pack_quantity'
+        position: 11
+        defaultLabel: '19'
     product_tbx_pack_quantity_option_20:
         code: '20'
         source_field: '@product_tbx_pack_quantity'
-        position: 7
+        position: 12
         defaultLabel: '20'
     product_tbx_pack_quantity_option_25:
         code: '25'
         source_field: '@product_tbx_pack_quantity'
-        position: 8
+        position: 13
         defaultLabel: '25'
+    product_tbx_pack_quantity_option_30:
+        code: '30'
+        source_field: '@product_tbx_pack_quantity'
+        position: 14
+        defaultLabel: '30'
+    product_tbx_pack_quantity_option_32:
+        code: '32'
+        source_field: '@product_tbx_pack_quantity'
+        position: 15
+        defaultLabel: '32'
     product_tbx_pack_quantity_option_50:
         code: '50'
         source_field: '@product_tbx_pack_quantity'
-        position: 9
+        position: 16
         defaultLabel: '50'
+    product_tbx_pack_quantity_option_60:
+        code: '60'
+        source_field: '@product_tbx_pack_quantity'
+        position: 17
+        defaultLabel: '60'
     product_tbx_pack_quantity_option_100:
         code: '100'
         source_field: '@product_tbx_pack_quantity'
-        position: 10
+        position: 18
         defaultLabel: '100'
     product_tbx_paint_color_option_blanc:
         code: 'blanc'
@@ -527,25 +607,30 @@ Gally\Metadata\Entity\SourceFieldOption:
         source_field: '@product_tbx_ip_rating'
         position: 0
         defaultLabel: 'IP20'
+    product_tbx_ip_rating_option_ip30:
+        code: 'ip30'
+        source_field: '@product_tbx_ip_rating'
+        position: 1
+        defaultLabel: 'IP30'
     product_tbx_ip_rating_option_ip44:
         code: 'ip44'
         source_field: '@product_tbx_ip_rating'
-        position: 1
+        position: 2
         defaultLabel: 'IP44'
     product_tbx_ip_rating_option_ip54:
         code: 'ip54'
         source_field: '@product_tbx_ip_rating'
-        position: 2
+        position: 3
         defaultLabel: 'IP54'
     product_tbx_ip_rating_option_ip65:
         code: 'ip65'
         source_field: '@product_tbx_ip_rating'
-        position: 3
+        position: 4
         defaultLabel: 'IP65'
     product_tbx_ip_rating_option_ip67:
         code: 'ip67'
         source_field: '@product_tbx_ip_rating'
-        position: 4
+        position: 5
         defaultLabel: 'IP67'
     product_tbx_elec_color_option_blanc:
         code: 'blanc'
@@ -572,6 +657,21 @@ Gally\Metadata\Entity\SourceFieldOption:
         source_field: '@product_tbx_elec_color'
         position: 4
         defaultLabel: 'Inox brossé'
+    product_tbx_elec_color_option_bleu:
+        code: 'bleu'
+        source_field: '@product_tbx_elec_color'
+        position: 5
+        defaultLabel: 'Bleu'
+    product_tbx_elec_color_option_rouge:
+        code: 'rouge'
+        source_field: '@product_tbx_elec_color'
+        position: 6
+        defaultLabel: 'Rouge'
+    product_tbx_elec_color_option_vert_jaune:
+        code: 'vert-jaune'
+        source_field: '@product_tbx_elec_color'
+        position: 7
+        defaultLabel: 'Vert/jaune'
     product_tbx_fastener_material_option_acier_zingue:
         code: 'acier-zingue'
         source_field: '@product_tbx_fastener_material'
@@ -597,6 +697,11 @@ Gally\Metadata\Entity\SourceFieldOption:
         source_field: '@product_tbx_fastener_material'
         position: 4
         defaultLabel: 'Nylon'
+    product_tbx_fastener_material_option_acier_phosphate:
+        code: 'acier-phosphate'
+        source_field: '@product_tbx_fastener_material'
+        position: 5
+        defaultLabel: 'Acier phosphaté'
     product_tbx_fastener_head_option_plate:
         code: 'plate'
         source_field: '@product_tbx_fastener_head'
@@ -717,6 +822,61 @@ Gally\Metadata\Entity\SourceFieldOption:
         source_field: '@product_tbx_protection_norm'
         position: 5
         defaultLabel: 'EN343'
+    product_tbx_protection_norm_option_en149:
+        code: 'en149'
+        source_field: '@product_tbx_protection_norm'
+        position: 6
+        defaultLabel: 'EN149'
+    product_tbx_protection_norm_option_en140:
+        code: 'en140'
+        source_field: '@product_tbx_protection_norm'
+        position: 7
+        defaultLabel: 'EN140'
+    product_tbx_protection_norm_option_en14387:
+        code: 'en14387'
+        source_field: '@product_tbx_protection_norm'
+        position: 8
+        defaultLabel: 'EN14387'
+    product_tbx_protection_norm_option_en812:
+        code: 'en812'
+        source_field: '@product_tbx_protection_norm'
+        position: 9
+        defaultLabel: 'EN812'
+    product_tbx_protection_norm_option_en374:
+        code: 'en374'
+        source_field: '@product_tbx_protection_norm'
+        position: 10
+        defaultLabel: 'EN374'
+    product_tbx_protection_norm_option_en420:
+        code: 'en420'
+        source_field: '@product_tbx_protection_norm'
+        position: 11
+        defaultLabel: 'EN420'
+    product_tbx_protection_norm_option_en60903:
+        code: 'en60903'
+        source_field: '@product_tbx_protection_norm'
+        position: 12
+        defaultLabel: 'EN60903'
+    product_tbx_protection_norm_option_en_iso_20471:
+        code: 'en-iso-20471'
+        source_field: '@product_tbx_protection_norm'
+        position: 13
+        defaultLabel: 'EN ISO 20471'
+    product_tbx_protection_norm_option_en13034:
+        code: 'en13034'
+        source_field: '@product_tbx_protection_norm'
+        position: 14
+        defaultLabel: 'EN13034'
+    product_tbx_protection_norm_option_en_iso_13982:
+        code: 'en-iso-13982'
+        source_field: '@product_tbx_protection_norm'
+        position: 15
+        defaultLabel: 'EN ISO 13982'
+    product_tbx_protection_norm_option_en_iso_11611:
+        code: 'en-iso-11611'
+        source_field: '@product_tbx_protection_norm'
+        position: 16
+        defaultLabel: 'EN ISO 11611'
     product_tbx_size_range_option_xs:
         code: 'xs'
         source_field: '@product_tbx_size_range'
@@ -832,3 +992,33 @@ Gally\Metadata\Entity\SourceFieldOption:
         source_field: '@product_tbx_brand'
         position: 8
         defaultLabel: 'BricoSafe'
+    product_tbx_project_option_salle_de_bain:
+        code: 'salle-de-bain'
+        source_field: '@product_tbx_project'
+        position: 0
+        defaultLabel: 'Bathroom'
+    product_tbx_project_option_peinture:
+        code: 'peinture'
+        source_field: '@product_tbx_project'
+        position: 1
+        defaultLabel: 'Paint a room'
+    product_tbx_project_option_jardin:
+        code: 'jardin'
+        source_field: '@product_tbx_project'
+        position: 2
+        defaultLabel: 'Garden & patio'
+    product_tbx_project_option_electricite:
+        code: 'electricite'
+        source_field: '@product_tbx_project'
+        position: 3
+        defaultLabel: 'Electrics'
+    product_tbx_project_option_premier_logement:
+        code: 'premier-logement'
+        source_field: '@product_tbx_project'
+        position: 4
+        defaultLabel: 'First home'
+    product_tbx_project_option_atelier_bois:
+        code: 'atelier-bois'
+        source_field: '@product_tbx_project'
+        position: 5
+        defaultLabel: 'Woodworking'

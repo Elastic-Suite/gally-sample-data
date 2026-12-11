@@ -13,11 +13,11 @@
         "meta_title": "Choisir sa robe de soir\u00e9e",
         "tags": [
           {
-            "value": "fio_dress",
+            "value": "fsh_dress",
             "label": "Robe"
           },
           {
-            "value": "fio_occasions",
+            "value": "fsh_occasions",
             "label": "Occasions"
           }
         ],
@@ -26,21 +26,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "fio_style_guide",
+          "value": "fsh_style_guide",
           "label": "Guide de style"
         },
         "author": {
-          "value": "fio_camille_laurent",
+          "value": "fsh_camille_laurent",
           "label": "Camille Laurent"
         },
         "published_at": "@now:-3d",
         "reading_time": 7,
         "is_featured": true,
-        "image": "\/fashion\/f\/i\/fio-fro-rs-001.jpg",
+        "image": "\/fashion\/f\/s\/fsh-fro-rs-001.jpg",
         "related_skus": [
-          "FIO-FRO-RS-001",
-          "FIO-FRO-RS-005",
-          "FIO-FRO-RS-008"
+          "FSH-FRO-RS-001",
+          "FSH-FRO-RS-005",
+          "FSH-FRO-RS-008"
         ]
       },
       {
@@ -54,11 +54,11 @@
         "meta_title": "Les couleurs de la saison, et celles qui restent",
         "tags": [
           {
-            "value": "fio_fashion",
+            "value": "fsh_fashion",
             "label": "Mode"
           },
           {
-            "value": "fio_colors",
+            "value": "fsh_colors",
             "label": "Couleurs"
           }
         ],
@@ -67,21 +67,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "fio_trends",
+          "value": "fsh_trends",
           "label": "Tendances"
         },
         "author": {
-          "value": "fio_lea_moreau",
+          "value": "fsh_lea_moreau",
           "label": "L\u00e9a Moreau"
         },
         "published_at": "@now:-8d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-bl-009.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-bl-009.jpg",
         "related_skus": [
-          "FIO-FTP-BL-009",
-          "FIO-FTP-BL-005",
-          "FIO-FTP-BL-001"
+          "FSH-FTP-BL-009",
+          "FSH-FTP-BL-005",
+          "FSH-FTP-BL-001"
         ]
       },
       {
@@ -95,11 +95,11 @@
         "meta_title": "Soie, coton, lin : reconna\u00eetre une bonne mati\u00e8re",
         "tags": [
           {
-            "value": "fio_silk",
+            "value": "fsh_silk",
             "label": "Soie"
           },
           {
-            "value": "fio_materials",
+            "value": "fsh_materials",
             "label": "Mati\u00e8res"
           }
         ],
@@ -108,21 +108,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "fio_materials",
+          "value": "fsh_materials",
           "label": "Mati\u00e8res"
         },
         "author": {
-          "value": "fio_julien_faure",
+          "value": "fsh_julien_faure",
           "label": "Julien Faure"
         },
         "published_at": "@now:-13d",
         "reading_time": 6,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-ch-001.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-ch-001.jpg",
         "related_skus": [
-          "FIO-FTP-CH-001",
-          "FIO-FTP-CH-005",
-          "FIO-FTP-CH-004"
+          "FSH-FTP-CH-001",
+          "FSH-FTP-CH-005",
+          "FSH-FTP-CH-004"
         ]
       },
       {
@@ -136,11 +136,11 @@
         "meta_title": "Laver un pull en laine sans le r\u00e9tr\u00e9cir",
         "tags": [
           {
-            "value": "fio_care",
+            "value": "fsh_care",
             "label": "Entretien"
           },
           {
-            "value": "fio_washing",
+            "value": "fsh_washing",
             "label": "Lavage"
           }
         ],
@@ -149,21 +149,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "fio_care",
+          "value": "fsh_care",
           "label": "Entretien"
         },
         "author": {
-          "value": "fio_sofia_marchetti",
+          "value": "fsh_sofia_marchetti",
           "label": "Sofia Marchetti"
         },
         "published_at": "@now:-18d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-ma-005.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-ma-005.jpg",
         "related_skus": [
-          "FIO-FTP-MA-005",
-          "FIO-FTP-MA-001",
-          "FIO-FTP-MA-004"
+          "FSH-FTP-MA-005",
+          "FSH-FTP-MA-001",
+          "FSH-FTP-MA-004"
         ]
       },
       {
@@ -177,11 +177,11 @@
         "meta_title": "Trouver sa taille sans essayer",
         "tags": [
           {
-            "value": "fio_sizing",
+            "value": "fsh_sizing",
             "label": "Tailles"
           },
           {
-            "value": "fio_dress",
+            "value": "fsh_dress",
             "label": "Robe"
           }
         ],
@@ -190,21 +190,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "fio_fit_sizing",
+          "value": "fsh_fit_sizing",
           "label": "Coupe et taille"
         },
         "author": {
-          "value": "fio_noemie_girard",
+          "value": "fsh_noemie_girard",
           "label": "No\u00e9mie Girard"
         },
         "published_at": "@now:-24d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "\/fashion\/f\/i\/fio-fro-rm-003.jpg",
+        "image": "\/fashion\/f\/s\/fsh-fro-rm-003.jpg",
         "related_skus": [
-          "FIO-FRO-RM-003",
-          "FIO-FRO-RM-007",
-          "FIO-FRO-RM-006"
+          "FSH-FRO-RM-003",
+          "FSH-FRO-RM-007",
+          "FSH-FRO-RM-006"
         ]
       },
       {
@@ -218,11 +218,11 @@
         "meta_title": "Le sac qui va avec tout",
         "tags": [
           {
-            "value": "fio_accessories",
+            "value": "fsh_accessories",
             "label": "Accessoires"
           },
           {
-            "value": "fio_leather_goods",
+            "value": "fsh_leather_goods",
             "label": "Maroquinerie"
           }
         ],
@@ -231,21 +231,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "fio_accessories",
+          "value": "fsh_accessories",
           "label": "Accessoires"
         },
         "author": {
-          "value": "fio_camille_laurent",
+          "value": "fsh_camille_laurent",
           "label": "Camille Laurent"
         },
         "published_at": "@now:-30d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-acc-po-003.jpg",
+        "image": "\/fashion\/f\/s\/fsh-acc-po-003.jpg",
         "related_skus": [
-          "FIO-ACC-PO-003",
-          "FIO-ACC-PO-007",
-          "FIO-ACC-SM-001"
+          "FSH-ACC-PO-003",
+          "FSH-ACC-PO-007",
+          "FSH-ACC-SM-001"
         ]
       },
       {
@@ -259,11 +259,11 @@
         "meta_title": "Un jean qui dure dix ans",
         "tags": [
           {
-            "value": "fio_sustainability",
+            "value": "fsh_sustainability",
             "label": "Durabilit\u00e9"
           },
           {
-            "value": "fio_materials",
+            "value": "fsh_materials",
             "label": "Mati\u00e8res"
           }
         ],
@@ -272,21 +272,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "fio_sustainability",
+          "value": "fsh_sustainability",
           "label": "Durabilit\u00e9"
         },
         "author": {
-          "value": "fio_lea_moreau",
+          "value": "fsh_lea_moreau",
           "label": "L\u00e9a Moreau"
         },
         "published_at": "@now:-36d",
         "reading_time": 7,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-fba-je-002.jpg",
+        "image": "\/fashion\/f\/s\/fsh-fba-je-002.jpg",
         "related_skus": [
-          "FIO-FBA-JE-002",
-          "FIO-FBA-JE-006",
-          "FIO-FBA-JE-007"
+          "FSH-FBA-JE-002",
+          "FSH-FBA-JE-006",
+          "FSH-FBA-JE-007"
         ]
       },
       {
@@ -300,11 +300,11 @@
         "meta_title": "Le blazer, trois fa\u00e7ons",
         "tags": [
           {
-            "value": "fio_tailoring",
+            "value": "fsh_tailoring",
             "label": "Tailleur"
           },
           {
-            "value": "fio_layering",
+            "value": "fsh_layering",
             "label": "Superposition"
           }
         ],
@@ -313,21 +313,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "fio_style_guide",
+          "value": "fsh_style_guide",
           "label": "Guide de style"
         },
         "author": {
-          "value": "fio_julien_faure",
+          "value": "fsh_julien_faure",
           "label": "Julien Faure"
         },
         "published_at": "@now:-42d",
         "reading_time": 6,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-hom-vb-003.jpg",
+        "image": "\/fashion\/f\/s\/fsh-hom-vb-003.jpg",
         "related_skus": [
-          "FIO-HOM-VB-003",
-          "FIO-HOM-VB-007",
-          "FIO-HOM-VB-006"
+          "FSH-HOM-VB-003",
+          "FSH-HOM-VB-007",
+          "FSH-HOM-VB-006"
         ]
       },
       {
@@ -341,11 +341,11 @@
         "meta_title": "Quelles couleurs vous vont vraiment",
         "tags": [
           {
-            "value": "fio_colors",
+            "value": "fsh_colors",
             "label": "Couleurs"
           },
           {
-            "value": "fio_fashion",
+            "value": "fsh_fashion",
             "label": "Mode"
           }
         ],
@@ -354,21 +354,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "fio_color",
+          "value": "fsh_color",
           "label": "Couleur"
         },
         "author": {
-          "value": "fio_sofia_marchetti",
+          "value": "fsh_sofia_marchetti",
           "label": "Sofia Marchetti"
         },
         "published_at": "@now:-48d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-pu-005.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-pu-005.jpg",
         "related_skus": [
-          "FIO-FTP-PU-005",
-          "FIO-FTP-PU-001",
-          "FIO-FTP-PU-008"
+          "FSH-FTP-PU-005",
+          "FSH-FTP-PU-001",
+          "FSH-FTP-PU-008"
         ]
       },
       {
@@ -382,11 +382,11 @@
         "meta_title": "S'habiller pour un mariage sans se tromper",
         "tags": [
           {
-            "value": "fio_occasions",
+            "value": "fsh_occasions",
             "label": "Occasions"
           },
           {
-            "value": "fio_dress",
+            "value": "fsh_dress",
             "label": "Robe"
           }
         ],
@@ -395,21 +395,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "fio_occasions",
+          "value": "fsh_occasions",
           "label": "Occasions"
         },
         "author": {
-          "value": "fio_noemie_girard",
+          "value": "fsh_noemie_girard",
           "label": "No\u00e9mie Girard"
         },
         "published_at": "@now:-55d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-fro-co-004.jpg",
+        "image": "\/fashion\/f\/s\/fsh-fro-co-004.jpg",
         "related_skus": [
-          "FIO-FRO-CO-004",
-          "FIO-FRO-CO-008",
-          "FIO-FRO-CO-005"
+          "FSH-FRO-CO-004",
+          "FSH-FRO-CO-008",
+          "FSH-FRO-CO-005"
         ]
       },
       {
@@ -423,11 +423,11 @@
         "meta_title": "Laine, cachemire, m\u00e9lange : quel manteau",
         "tags": [
           {
-            "value": "fio_wool",
+            "value": "fsh_wool",
             "label": "Laine"
           },
           {
-            "value": "fio_linen",
+            "value": "fsh_linen",
             "label": "Lin"
           }
         ],
@@ -436,21 +436,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "fio_materials",
+          "value": "fsh_materials",
           "label": "Mati\u00e8res"
         },
         "author": {
-          "value": "fio_camille_laurent",
+          "value": "fsh_camille_laurent",
           "label": "Camille Laurent"
         },
         "published_at": "@now:-62d",
         "reading_time": 8,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-man-ml-002.jpg",
+        "image": "\/fashion\/f\/s\/fsh-man-ml-002.jpg",
         "related_skus": [
-          "FIO-MAN-ML-002",
-          "FIO-MAN-ML-006",
-          "FIO-MAN-TR-004"
+          "FSH-MAN-ML-002",
+          "FSH-MAN-ML-006",
+          "FSH-MAN-TR-004"
         ]
       },
       {
@@ -464,11 +464,11 @@
         "meta_title": "Entretenir ses chaussures en cuir",
         "tags": [
           {
-            "value": "fio_care",
+            "value": "fsh_care",
             "label": "Entretien"
           },
           {
-            "value": "fio_leather_goods",
+            "value": "fsh_leather_goods",
             "label": "Maroquinerie"
           }
         ],
@@ -477,21 +477,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "fio_care",
+          "value": "fsh_care",
           "label": "Entretien"
         },
         "author": {
-          "value": "fio_lea_moreau",
+          "value": "fsh_lea_moreau",
           "label": "L\u00e9a Moreau"
         },
         "published_at": "@now:-70d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-cha-bl-001.jpg",
+        "image": "\/fashion\/f\/s\/fsh-cha-bl-001.jpg",
         "related_skus": [
-          "FIO-CHA-BL-001",
-          "FIO-CHA-BL-005",
-          "FIO-CHA-ES-003"
+          "FSH-CHA-BL-001",
+          "FSH-CHA-BL-005",
+          "FSH-CHA-ES-003"
         ]
       },
       {
@@ -505,11 +505,11 @@
         "meta_title": "Bien choisir la taille de ses baskets",
         "tags": [
           {
-            "value": "fio_sizing",
+            "value": "fsh_sizing",
             "label": "Tailles"
           },
           {
-            "value": "fio_sneakers",
+            "value": "fsh_sneakers",
             "label": "Baskets"
           }
         ],
@@ -518,21 +518,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "fio_fit_sizing",
+          "value": "fsh_fit_sizing",
           "label": "Coupe et taille"
         },
         "author": {
-          "value": "fio_julien_faure",
+          "value": "fsh_julien_faure",
           "label": "Julien Faure"
         },
         "published_at": "@now:-78d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-cha-ba-007.jpg",
+        "image": "\/fashion\/f\/s\/fsh-cha-ba-007.jpg",
         "related_skus": [
-          "FIO-CHA-BA-007",
-          "FIO-CHA-BA-003",
-          "FIO-CHA-BA-002"
+          "FSH-CHA-BA-007",
+          "FSH-CHA-BA-003",
+          "FSH-CHA-BA-002"
         ]
       },
       {
@@ -546,11 +546,11 @@
         "meta_title": "Le retour de la veste en jean",
         "tags": [
           {
-            "value": "fio_denim",
+            "value": "fsh_denim",
             "label": "Denim"
           },
           {
-            "value": "fio_fashion",
+            "value": "fsh_fashion",
             "label": "Mode"
           }
         ],
@@ -559,21 +559,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "fio_trends",
+          "value": "fsh_trends",
           "label": "Tendances"
         },
         "author": {
-          "value": "fio_sofia_marchetti",
+          "value": "fsh_sofia_marchetti",
           "label": "Sofia Marchetti"
         },
         "published_at": "@now:-86d",
         "reading_time": 5,
         "is_featured": true,
-        "image": "\/fashion\/f\/i\/fio-man-bc-007.jpg",
+        "image": "\/fashion\/f\/s\/fsh-man-bc-007.jpg",
         "related_skus": [
-          "FIO-MAN-BC-007",
-          "FIO-MAN-BC-003",
-          "FIO-MAN-VJ-004"
+          "FSH-MAN-BC-007",
+          "FSH-MAN-BC-003",
+          "FSH-MAN-VJ-004"
         ]
       },
       {
@@ -587,11 +587,11 @@
         "meta_title": "Construire un vestiaire minimal",
         "tags": [
           {
-            "value": "fio_sustainability",
+            "value": "fsh_sustainability",
             "label": "Durabilit\u00e9"
           },
           {
-            "value": "fio_capsule_wardrobe",
+            "value": "fsh_capsule_wardrobe",
             "label": "Vestiaire minimal"
           }
         ],
@@ -600,21 +600,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "fio_sustainability",
+          "value": "fsh_sustainability",
           "label": "Durabilit\u00e9"
         },
         "author": {
-          "value": "fio_noemie_girard",
+          "value": "fsh_noemie_girard",
           "label": "No\u00e9mie Girard"
         },
         "published_at": "@now:-94d",
         "reading_time": 6,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-ts-009.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-ts-009.jpg",
         "related_skus": [
-          "FIO-FTP-TS-009",
-          "FIO-FTP-TS-001",
-          "FIO-FTP-TS-005"
+          "FSH-FTP-TS-009",
+          "FSH-FTP-TS-001",
+          "FSH-FTP-TS-005"
         ]
       }
     ]
@@ -633,11 +633,11 @@
         "meta_title": "Choosing an evening dress",
         "tags": [
           {
-            "value": "fio_dress",
+            "value": "fsh_dress",
             "label": "Dress"
           },
           {
-            "value": "fio_occasions",
+            "value": "fsh_occasions",
             "label": "Occasions"
           }
         ],
@@ -646,21 +646,21 @@
           "label": "Buying Guide"
         },
         "topic": {
-          "value": "fio_style_guide",
+          "value": "fsh_style_guide",
           "label": "Style Guide"
         },
         "author": {
-          "value": "fio_camille_laurent",
+          "value": "fsh_camille_laurent",
           "label": "Camille Laurent"
         },
         "published_at": "@now:-3d",
         "reading_time": 7,
         "is_featured": true,
-        "image": "\/fashion\/f\/i\/fio-fro-rs-001.jpg",
+        "image": "\/fashion\/f\/s\/fsh-fro-rs-001.jpg",
         "related_skus": [
-          "FIO-FRO-RS-001",
-          "FIO-FRO-RS-005",
-          "FIO-FRO-RS-008"
+          "FSH-FRO-RS-001",
+          "FSH-FRO-RS-005",
+          "FSH-FRO-RS-008"
         ]
       },
       {
@@ -674,11 +674,11 @@
         "meta_title": "The colours of the season, and the ones that stay",
         "tags": [
           {
-            "value": "fio_fashion",
+            "value": "fsh_fashion",
             "label": "Fashion"
           },
           {
-            "value": "fio_colors",
+            "value": "fsh_colors",
             "label": "Colours"
           }
         ],
@@ -687,21 +687,21 @@
           "label": "Blog Post"
         },
         "topic": {
-          "value": "fio_trends",
+          "value": "fsh_trends",
           "label": "Trends"
         },
         "author": {
-          "value": "fio_lea_moreau",
+          "value": "fsh_lea_moreau",
           "label": "L\u00e9a Moreau"
         },
         "published_at": "@now:-8d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-bl-009.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-bl-009.jpg",
         "related_skus": [
-          "FIO-FTP-BL-009",
-          "FIO-FTP-BL-005",
-          "FIO-FTP-BL-001"
+          "FSH-FTP-BL-009",
+          "FSH-FTP-BL-005",
+          "FSH-FTP-BL-001"
         ]
       },
       {
@@ -715,11 +715,11 @@
         "meta_title": "Silk, cotton, linen: spotting a good fabric",
         "tags": [
           {
-            "value": "fio_silk",
+            "value": "fsh_silk",
             "label": "Silk"
           },
           {
-            "value": "fio_materials",
+            "value": "fsh_materials",
             "label": "Materials"
           }
         ],
@@ -728,21 +728,21 @@
           "label": "Buying Guide"
         },
         "topic": {
-          "value": "fio_materials",
+          "value": "fsh_materials",
           "label": "Materials"
         },
         "author": {
-          "value": "fio_julien_faure",
+          "value": "fsh_julien_faure",
           "label": "Julien Faure"
         },
         "published_at": "@now:-13d",
         "reading_time": 6,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-ch-001.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-ch-001.jpg",
         "related_skus": [
-          "FIO-FTP-CH-001",
-          "FIO-FTP-CH-005",
-          "FIO-FTP-CH-004"
+          "FSH-FTP-CH-001",
+          "FSH-FTP-CH-005",
+          "FSH-FTP-CH-004"
         ]
       },
       {
@@ -756,11 +756,11 @@
         "meta_title": "Washing a wool jumper without shrinking it",
         "tags": [
           {
-            "value": "fio_care",
+            "value": "fsh_care",
             "label": "Care"
           },
           {
-            "value": "fio_washing",
+            "value": "fsh_washing",
             "label": "Washing"
           }
         ],
@@ -769,21 +769,21 @@
           "label": "Blog Post"
         },
         "topic": {
-          "value": "fio_care",
+          "value": "fsh_care",
           "label": "Garment Care"
         },
         "author": {
-          "value": "fio_sofia_marchetti",
+          "value": "fsh_sofia_marchetti",
           "label": "Sofia Marchetti"
         },
         "published_at": "@now:-18d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-ma-005.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-ma-005.jpg",
         "related_skus": [
-          "FIO-FTP-MA-005",
-          "FIO-FTP-MA-001",
-          "FIO-FTP-MA-004"
+          "FSH-FTP-MA-005",
+          "FSH-FTP-MA-001",
+          "FSH-FTP-MA-004"
         ]
       },
       {
@@ -797,11 +797,11 @@
         "meta_title": "Finding your size without trying it on",
         "tags": [
           {
-            "value": "fio_sizing",
+            "value": "fsh_sizing",
             "label": "Sizing"
           },
           {
-            "value": "fio_dress",
+            "value": "fsh_dress",
             "label": "Dress"
           }
         ],
@@ -810,21 +810,21 @@
           "label": "Buying Guide"
         },
         "topic": {
-          "value": "fio_fit_sizing",
+          "value": "fsh_fit_sizing",
           "label": "Fit & Sizing"
         },
         "author": {
-          "value": "fio_noemie_girard",
+          "value": "fsh_noemie_girard",
           "label": "No\u00e9mie Girard"
         },
         "published_at": "@now:-24d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "\/fashion\/f\/i\/fio-fro-rm-003.jpg",
+        "image": "\/fashion\/f\/s\/fsh-fro-rm-003.jpg",
         "related_skus": [
-          "FIO-FRO-RM-003",
-          "FIO-FRO-RM-007",
-          "FIO-FRO-RM-006"
+          "FSH-FRO-RM-003",
+          "FSH-FRO-RM-007",
+          "FSH-FRO-RM-006"
         ]
       },
       {
@@ -838,11 +838,11 @@
         "meta_title": "The bag that goes with everything",
         "tags": [
           {
-            "value": "fio_accessories",
+            "value": "fsh_accessories",
             "label": "Accessories"
           },
           {
-            "value": "fio_leather_goods",
+            "value": "fsh_leather_goods",
             "label": "Leather goods"
           }
         ],
@@ -851,21 +851,21 @@
           "label": "Blog Post"
         },
         "topic": {
-          "value": "fio_accessories",
+          "value": "fsh_accessories",
           "label": "Accessories"
         },
         "author": {
-          "value": "fio_camille_laurent",
+          "value": "fsh_camille_laurent",
           "label": "Camille Laurent"
         },
         "published_at": "@now:-30d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-acc-po-003.jpg",
+        "image": "\/fashion\/f\/s\/fsh-acc-po-003.jpg",
         "related_skus": [
-          "FIO-ACC-PO-003",
-          "FIO-ACC-PO-007",
-          "FIO-ACC-SM-001"
+          "FSH-ACC-PO-003",
+          "FSH-ACC-PO-007",
+          "FSH-ACC-SM-001"
         ]
       },
       {
@@ -879,11 +879,11 @@
         "meta_title": "A pair of jeans that lasts ten years",
         "tags": [
           {
-            "value": "fio_sustainability",
+            "value": "fsh_sustainability",
             "label": "Sustainability"
           },
           {
-            "value": "fio_materials",
+            "value": "fsh_materials",
             "label": "Materials"
           }
         ],
@@ -892,21 +892,21 @@
           "label": "Buying Guide"
         },
         "topic": {
-          "value": "fio_sustainability",
+          "value": "fsh_sustainability",
           "label": "Sustainability"
         },
         "author": {
-          "value": "fio_lea_moreau",
+          "value": "fsh_lea_moreau",
           "label": "L\u00e9a Moreau"
         },
         "published_at": "@now:-36d",
         "reading_time": 7,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-fba-je-002.jpg",
+        "image": "\/fashion\/f\/s\/fsh-fba-je-002.jpg",
         "related_skus": [
-          "FIO-FBA-JE-002",
-          "FIO-FBA-JE-006",
-          "FIO-FBA-JE-007"
+          "FSH-FBA-JE-002",
+          "FSH-FBA-JE-006",
+          "FSH-FBA-JE-007"
         ]
       },
       {
@@ -920,11 +920,11 @@
         "meta_title": "The blazer, three ways",
         "tags": [
           {
-            "value": "fio_tailoring",
+            "value": "fsh_tailoring",
             "label": "Tailoring"
           },
           {
-            "value": "fio_layering",
+            "value": "fsh_layering",
             "label": "Layering"
           }
         ],
@@ -933,21 +933,21 @@
           "label": "Blog Post"
         },
         "topic": {
-          "value": "fio_style_guide",
+          "value": "fsh_style_guide",
           "label": "Style Guide"
         },
         "author": {
-          "value": "fio_julien_faure",
+          "value": "fsh_julien_faure",
           "label": "Julien Faure"
         },
         "published_at": "@now:-42d",
         "reading_time": 6,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-hom-vb-003.jpg",
+        "image": "\/fashion\/f\/s\/fsh-hom-vb-003.jpg",
         "related_skus": [
-          "FIO-HOM-VB-003",
-          "FIO-HOM-VB-007",
-          "FIO-HOM-VB-006"
+          "FSH-HOM-VB-003",
+          "FSH-HOM-VB-007",
+          "FSH-HOM-VB-006"
         ]
       },
       {
@@ -961,11 +961,11 @@
         "meta_title": "Which colours actually suit you",
         "tags": [
           {
-            "value": "fio_colors",
+            "value": "fsh_colors",
             "label": "Colours"
           },
           {
-            "value": "fio_fashion",
+            "value": "fsh_fashion",
             "label": "Fashion"
           }
         ],
@@ -974,21 +974,21 @@
           "label": "Buying Guide"
         },
         "topic": {
-          "value": "fio_color",
+          "value": "fsh_color",
           "label": "Colour"
         },
         "author": {
-          "value": "fio_sofia_marchetti",
+          "value": "fsh_sofia_marchetti",
           "label": "Sofia Marchetti"
         },
         "published_at": "@now:-48d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-pu-005.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-pu-005.jpg",
         "related_skus": [
-          "FIO-FTP-PU-005",
-          "FIO-FTP-PU-001",
-          "FIO-FTP-PU-008"
+          "FSH-FTP-PU-005",
+          "FSH-FTP-PU-001",
+          "FSH-FTP-PU-008"
         ]
       },
       {
@@ -1002,11 +1002,11 @@
         "meta_title": "Dressing for a wedding and getting it right",
         "tags": [
           {
-            "value": "fio_occasions",
+            "value": "fsh_occasions",
             "label": "Occasions"
           },
           {
-            "value": "fio_dress",
+            "value": "fsh_dress",
             "label": "Dress"
           }
         ],
@@ -1015,21 +1015,21 @@
           "label": "Blog Post"
         },
         "topic": {
-          "value": "fio_occasions",
+          "value": "fsh_occasions",
           "label": "Occasions"
         },
         "author": {
-          "value": "fio_noemie_girard",
+          "value": "fsh_noemie_girard",
           "label": "No\u00e9mie Girard"
         },
         "published_at": "@now:-55d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-fro-co-004.jpg",
+        "image": "\/fashion\/f\/s\/fsh-fro-co-004.jpg",
         "related_skus": [
-          "FIO-FRO-CO-004",
-          "FIO-FRO-CO-008",
-          "FIO-FRO-CO-005"
+          "FSH-FRO-CO-004",
+          "FSH-FRO-CO-008",
+          "FSH-FRO-CO-005"
         ]
       },
       {
@@ -1043,11 +1043,11 @@
         "meta_title": "Wool, cashmere, blends: which coat",
         "tags": [
           {
-            "value": "fio_wool",
+            "value": "fsh_wool",
             "label": "Wool"
           },
           {
-            "value": "fio_linen",
+            "value": "fsh_linen",
             "label": "Linen"
           }
         ],
@@ -1056,21 +1056,21 @@
           "label": "Buying Guide"
         },
         "topic": {
-          "value": "fio_materials",
+          "value": "fsh_materials",
           "label": "Materials"
         },
         "author": {
-          "value": "fio_camille_laurent",
+          "value": "fsh_camille_laurent",
           "label": "Camille Laurent"
         },
         "published_at": "@now:-62d",
         "reading_time": 8,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-man-ml-002.jpg",
+        "image": "\/fashion\/f\/s\/fsh-man-ml-002.jpg",
         "related_skus": [
-          "FIO-MAN-ML-002",
-          "FIO-MAN-ML-006",
-          "FIO-MAN-TR-004"
+          "FSH-MAN-ML-002",
+          "FSH-MAN-ML-006",
+          "FSH-MAN-TR-004"
         ]
       },
       {
@@ -1084,11 +1084,11 @@
         "meta_title": "Looking after leather shoes",
         "tags": [
           {
-            "value": "fio_care",
+            "value": "fsh_care",
             "label": "Care"
           },
           {
-            "value": "fio_leather_goods",
+            "value": "fsh_leather_goods",
             "label": "Leather goods"
           }
         ],
@@ -1097,21 +1097,21 @@
           "label": "Blog Post"
         },
         "topic": {
-          "value": "fio_care",
+          "value": "fsh_care",
           "label": "Garment Care"
         },
         "author": {
-          "value": "fio_lea_moreau",
+          "value": "fsh_lea_moreau",
           "label": "L\u00e9a Moreau"
         },
         "published_at": "@now:-70d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-cha-bl-001.jpg",
+        "image": "\/fashion\/f\/s\/fsh-cha-bl-001.jpg",
         "related_skus": [
-          "FIO-CHA-BL-001",
-          "FIO-CHA-BL-005",
-          "FIO-CHA-ES-003"
+          "FSH-CHA-BL-001",
+          "FSH-CHA-BL-005",
+          "FSH-CHA-ES-003"
         ]
       },
       {
@@ -1125,11 +1125,11 @@
         "meta_title": "Getting your trainer size right",
         "tags": [
           {
-            "value": "fio_sizing",
+            "value": "fsh_sizing",
             "label": "Sizing"
           },
           {
-            "value": "fio_sneakers",
+            "value": "fsh_sneakers",
             "label": "Sneakers"
           }
         ],
@@ -1138,21 +1138,21 @@
           "label": "Buying Guide"
         },
         "topic": {
-          "value": "fio_fit_sizing",
+          "value": "fsh_fit_sizing",
           "label": "Fit & Sizing"
         },
         "author": {
-          "value": "fio_julien_faure",
+          "value": "fsh_julien_faure",
           "label": "Julien Faure"
         },
         "published_at": "@now:-78d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-cha-ba-007.jpg",
+        "image": "\/fashion\/f\/s\/fsh-cha-ba-007.jpg",
         "related_skus": [
-          "FIO-CHA-BA-007",
-          "FIO-CHA-BA-003",
-          "FIO-CHA-BA-002"
+          "FSH-CHA-BA-007",
+          "FSH-CHA-BA-003",
+          "FSH-CHA-BA-002"
         ]
       },
       {
@@ -1166,11 +1166,11 @@
         "meta_title": "The denim jacket comes back",
         "tags": [
           {
-            "value": "fio_denim",
+            "value": "fsh_denim",
             "label": "Denim"
           },
           {
-            "value": "fio_fashion",
+            "value": "fsh_fashion",
             "label": "Fashion"
           }
         ],
@@ -1179,21 +1179,21 @@
           "label": "Blog Post"
         },
         "topic": {
-          "value": "fio_trends",
+          "value": "fsh_trends",
           "label": "Trends"
         },
         "author": {
-          "value": "fio_sofia_marchetti",
+          "value": "fsh_sofia_marchetti",
           "label": "Sofia Marchetti"
         },
         "published_at": "@now:-86d",
         "reading_time": 5,
         "is_featured": true,
-        "image": "\/fashion\/f\/i\/fio-man-bc-007.jpg",
+        "image": "\/fashion\/f\/s\/fsh-man-bc-007.jpg",
         "related_skus": [
-          "FIO-MAN-BC-007",
-          "FIO-MAN-BC-003",
-          "FIO-MAN-VJ-004"
+          "FSH-MAN-BC-007",
+          "FSH-MAN-BC-003",
+          "FSH-MAN-VJ-004"
         ]
       },
       {
@@ -1207,11 +1207,11 @@
         "meta_title": "Building a capsule wardrobe",
         "tags": [
           {
-            "value": "fio_sustainability",
+            "value": "fsh_sustainability",
             "label": "Sustainability"
           },
           {
-            "value": "fio_capsule_wardrobe",
+            "value": "fsh_capsule_wardrobe",
             "label": "Capsule wardrobe"
           }
         ],
@@ -1220,21 +1220,21 @@
           "label": "Buying Guide"
         },
         "topic": {
-          "value": "fio_sustainability",
+          "value": "fsh_sustainability",
           "label": "Sustainability"
         },
         "author": {
-          "value": "fio_noemie_girard",
+          "value": "fsh_noemie_girard",
           "label": "No\u00e9mie Girard"
         },
         "published_at": "@now:-94d",
         "reading_time": 6,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-ts-009.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-ts-009.jpg",
         "related_skus": [
-          "FIO-FTP-TS-009",
-          "FIO-FTP-TS-001",
-          "FIO-FTP-TS-005"
+          "FSH-FTP-TS-009",
+          "FSH-FTP-TS-001",
+          "FSH-FTP-TS-005"
         ]
       }
     ]
@@ -1253,11 +1253,11 @@
         "meta_title": "Das richtige Abendkleid w\u00e4hlen",
         "tags": [
           {
-            "value": "fio_dress",
+            "value": "fsh_dress",
             "label": "Kleid"
           },
           {
-            "value": "fio_occasions",
+            "value": "fsh_occasions",
             "label": "Anl\u00e4sse"
           }
         ],
@@ -1266,21 +1266,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "fio_style_guide",
+          "value": "fsh_style_guide",
           "label": "Stilberatung"
         },
         "author": {
-          "value": "fio_camille_laurent",
+          "value": "fsh_camille_laurent",
           "label": "Camille Laurent"
         },
         "published_at": "@now:-3d",
         "reading_time": 7,
         "is_featured": true,
-        "image": "\/fashion\/f\/i\/fio-fro-rs-001.jpg",
+        "image": "\/fashion\/f\/s\/fsh-fro-rs-001.jpg",
         "related_skus": [
-          "FIO-FRO-RS-001",
-          "FIO-FRO-RS-005",
-          "FIO-FRO-RS-008"
+          "FSH-FRO-RS-001",
+          "FSH-FRO-RS-005",
+          "FSH-FRO-RS-008"
         ]
       },
       {
@@ -1294,11 +1294,11 @@
         "meta_title": "Die Farben der Saison, und die, die bleiben",
         "tags": [
           {
-            "value": "fio_fashion",
+            "value": "fsh_fashion",
             "label": "Mode"
           },
           {
-            "value": "fio_colors",
+            "value": "fsh_colors",
             "label": "Farben"
           }
         ],
@@ -1307,21 +1307,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "fio_trends",
+          "value": "fsh_trends",
           "label": "Trends"
         },
         "author": {
-          "value": "fio_lea_moreau",
+          "value": "fsh_lea_moreau",
           "label": "L\u00e9a Moreau"
         },
         "published_at": "@now:-8d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-bl-009.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-bl-009.jpg",
         "related_skus": [
-          "FIO-FTP-BL-009",
-          "FIO-FTP-BL-005",
-          "FIO-FTP-BL-001"
+          "FSH-FTP-BL-009",
+          "FSH-FTP-BL-005",
+          "FSH-FTP-BL-001"
         ]
       },
       {
@@ -1335,11 +1335,11 @@
         "meta_title": "Seide, Baumwolle, Leinen: gute Stoffe erkennen",
         "tags": [
           {
-            "value": "fio_silk",
+            "value": "fsh_silk",
             "label": "Seide"
           },
           {
-            "value": "fio_materials",
+            "value": "fsh_materials",
             "label": "Materialien"
           }
         ],
@@ -1348,21 +1348,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "fio_materials",
+          "value": "fsh_materials",
           "label": "Materialien"
         },
         "author": {
-          "value": "fio_julien_faure",
+          "value": "fsh_julien_faure",
           "label": "Julien Faure"
         },
         "published_at": "@now:-13d",
         "reading_time": 6,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-ch-001.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-ch-001.jpg",
         "related_skus": [
-          "FIO-FTP-CH-001",
-          "FIO-FTP-CH-005",
-          "FIO-FTP-CH-004"
+          "FSH-FTP-CH-001",
+          "FSH-FTP-CH-005",
+          "FSH-FTP-CH-004"
         ]
       },
       {
@@ -1376,11 +1376,11 @@
         "meta_title": "Einen Wollpullover waschen, ohne ihn einzulaufen",
         "tags": [
           {
-            "value": "fio_care",
+            "value": "fsh_care",
             "label": "Pflege"
           },
           {
-            "value": "fio_washing",
+            "value": "fsh_washing",
             "label": "Waschen"
           }
         ],
@@ -1389,21 +1389,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "fio_care",
+          "value": "fsh_care",
           "label": "Pflege"
         },
         "author": {
-          "value": "fio_sofia_marchetti",
+          "value": "fsh_sofia_marchetti",
           "label": "Sofia Marchetti"
         },
         "published_at": "@now:-18d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-ma-005.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-ma-005.jpg",
         "related_skus": [
-          "FIO-FTP-MA-005",
-          "FIO-FTP-MA-001",
-          "FIO-FTP-MA-004"
+          "FSH-FTP-MA-005",
+          "FSH-FTP-MA-001",
+          "FSH-FTP-MA-004"
         ]
       },
       {
@@ -1417,11 +1417,11 @@
         "meta_title": "Die eigene Gr\u00f6\u00dfe finden, ohne anzuprobieren",
         "tags": [
           {
-            "value": "fio_sizing",
+            "value": "fsh_sizing",
             "label": "Gr\u00f6\u00dfen"
           },
           {
-            "value": "fio_dress",
+            "value": "fsh_dress",
             "label": "Kleid"
           }
         ],
@@ -1430,21 +1430,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "fio_fit_sizing",
+          "value": "fsh_fit_sizing",
           "label": "Passform und Gr\u00f6\u00dfe"
         },
         "author": {
-          "value": "fio_noemie_girard",
+          "value": "fsh_noemie_girard",
           "label": "No\u00e9mie Girard"
         },
         "published_at": "@now:-24d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "\/fashion\/f\/i\/fio-fro-rm-003.jpg",
+        "image": "\/fashion\/f\/s\/fsh-fro-rm-003.jpg",
         "related_skus": [
-          "FIO-FRO-RM-003",
-          "FIO-FRO-RM-007",
-          "FIO-FRO-RM-006"
+          "FSH-FRO-RM-003",
+          "FSH-FRO-RM-007",
+          "FSH-FRO-RM-006"
         ]
       },
       {
@@ -1458,11 +1458,11 @@
         "meta_title": "Die Tasche, die zu allem passt",
         "tags": [
           {
-            "value": "fio_accessories",
+            "value": "fsh_accessories",
             "label": "Accessoires"
           },
           {
-            "value": "fio_leather_goods",
+            "value": "fsh_leather_goods",
             "label": "Lederwaren"
           }
         ],
@@ -1471,21 +1471,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "fio_accessories",
+          "value": "fsh_accessories",
           "label": "Accessoires"
         },
         "author": {
-          "value": "fio_camille_laurent",
+          "value": "fsh_camille_laurent",
           "label": "Camille Laurent"
         },
         "published_at": "@now:-30d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-acc-po-003.jpg",
+        "image": "\/fashion\/f\/s\/fsh-acc-po-003.jpg",
         "related_skus": [
-          "FIO-ACC-PO-003",
-          "FIO-ACC-PO-007",
-          "FIO-ACC-SM-001"
+          "FSH-ACC-PO-003",
+          "FSH-ACC-PO-007",
+          "FSH-ACC-SM-001"
         ]
       },
       {
@@ -1499,11 +1499,11 @@
         "meta_title": "Eine Jeans, die zehn Jahre h\u00e4lt",
         "tags": [
           {
-            "value": "fio_sustainability",
+            "value": "fsh_sustainability",
             "label": "Nachhaltigkeit"
           },
           {
-            "value": "fio_materials",
+            "value": "fsh_materials",
             "label": "Materialien"
           }
         ],
@@ -1512,21 +1512,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "fio_sustainability",
+          "value": "fsh_sustainability",
           "label": "Nachhaltigkeit"
         },
         "author": {
-          "value": "fio_lea_moreau",
+          "value": "fsh_lea_moreau",
           "label": "L\u00e9a Moreau"
         },
         "published_at": "@now:-36d",
         "reading_time": 7,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-fba-je-002.jpg",
+        "image": "\/fashion\/f\/s\/fsh-fba-je-002.jpg",
         "related_skus": [
-          "FIO-FBA-JE-002",
-          "FIO-FBA-JE-006",
-          "FIO-FBA-JE-007"
+          "FSH-FBA-JE-002",
+          "FSH-FBA-JE-006",
+          "FSH-FBA-JE-007"
         ]
       },
       {
@@ -1540,11 +1540,11 @@
         "meta_title": "Der Blazer, dreimal anders",
         "tags": [
           {
-            "value": "fio_tailoring",
+            "value": "fsh_tailoring",
             "label": "Schneiderarbeit"
           },
           {
-            "value": "fio_layering",
+            "value": "fsh_layering",
             "label": "Lagenlook"
           }
         ],
@@ -1553,21 +1553,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "fio_style_guide",
+          "value": "fsh_style_guide",
           "label": "Stilberatung"
         },
         "author": {
-          "value": "fio_julien_faure",
+          "value": "fsh_julien_faure",
           "label": "Julien Faure"
         },
         "published_at": "@now:-42d",
         "reading_time": 6,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-hom-vb-003.jpg",
+        "image": "\/fashion\/f\/s\/fsh-hom-vb-003.jpg",
         "related_skus": [
-          "FIO-HOM-VB-003",
-          "FIO-HOM-VB-007",
-          "FIO-HOM-VB-006"
+          "FSH-HOM-VB-003",
+          "FSH-HOM-VB-007",
+          "FSH-HOM-VB-006"
         ]
       },
       {
@@ -1581,11 +1581,11 @@
         "meta_title": "Welche Farben Ihnen wirklich stehen",
         "tags": [
           {
-            "value": "fio_colors",
+            "value": "fsh_colors",
             "label": "Farben"
           },
           {
-            "value": "fio_fashion",
+            "value": "fsh_fashion",
             "label": "Mode"
           }
         ],
@@ -1594,21 +1594,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "fio_color",
+          "value": "fsh_color",
           "label": "Farbe"
         },
         "author": {
-          "value": "fio_sofia_marchetti",
+          "value": "fsh_sofia_marchetti",
           "label": "Sofia Marchetti"
         },
         "published_at": "@now:-48d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-pu-005.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-pu-005.jpg",
         "related_skus": [
-          "FIO-FTP-PU-005",
-          "FIO-FTP-PU-001",
-          "FIO-FTP-PU-008"
+          "FSH-FTP-PU-005",
+          "FSH-FTP-PU-001",
+          "FSH-FTP-PU-008"
         ]
       },
       {
@@ -1622,11 +1622,11 @@
         "meta_title": "Sich f\u00fcr eine Hochzeit richtig anziehen",
         "tags": [
           {
-            "value": "fio_occasions",
+            "value": "fsh_occasions",
             "label": "Anl\u00e4sse"
           },
           {
-            "value": "fio_dress",
+            "value": "fsh_dress",
             "label": "Kleid"
           }
         ],
@@ -1635,21 +1635,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "fio_occasions",
+          "value": "fsh_occasions",
           "label": "Anl\u00e4sse"
         },
         "author": {
-          "value": "fio_noemie_girard",
+          "value": "fsh_noemie_girard",
           "label": "No\u00e9mie Girard"
         },
         "published_at": "@now:-55d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-fro-co-004.jpg",
+        "image": "\/fashion\/f\/s\/fsh-fro-co-004.jpg",
         "related_skus": [
-          "FIO-FRO-CO-004",
-          "FIO-FRO-CO-008",
-          "FIO-FRO-CO-005"
+          "FSH-FRO-CO-004",
+          "FSH-FRO-CO-008",
+          "FSH-FRO-CO-005"
         ]
       },
       {
@@ -1663,11 +1663,11 @@
         "meta_title": "Wolle, Kaschmir, Mischung: welcher Mantel",
         "tags": [
           {
-            "value": "fio_wool",
+            "value": "fsh_wool",
             "label": "Wolle"
           },
           {
-            "value": "fio_linen",
+            "value": "fsh_linen",
             "label": "Leinen"
           }
         ],
@@ -1676,21 +1676,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "fio_materials",
+          "value": "fsh_materials",
           "label": "Materialien"
         },
         "author": {
-          "value": "fio_camille_laurent",
+          "value": "fsh_camille_laurent",
           "label": "Camille Laurent"
         },
         "published_at": "@now:-62d",
         "reading_time": 8,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-man-ml-002.jpg",
+        "image": "\/fashion\/f\/s\/fsh-man-ml-002.jpg",
         "related_skus": [
-          "FIO-MAN-ML-002",
-          "FIO-MAN-ML-006",
-          "FIO-MAN-TR-004"
+          "FSH-MAN-ML-002",
+          "FSH-MAN-ML-006",
+          "FSH-MAN-TR-004"
         ]
       },
       {
@@ -1704,11 +1704,11 @@
         "meta_title": "Lederschuhe pflegen",
         "tags": [
           {
-            "value": "fio_care",
+            "value": "fsh_care",
             "label": "Pflege"
           },
           {
-            "value": "fio_leather_goods",
+            "value": "fsh_leather_goods",
             "label": "Lederwaren"
           }
         ],
@@ -1717,21 +1717,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "fio_care",
+          "value": "fsh_care",
           "label": "Pflege"
         },
         "author": {
-          "value": "fio_lea_moreau",
+          "value": "fsh_lea_moreau",
           "label": "L\u00e9a Moreau"
         },
         "published_at": "@now:-70d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-cha-bl-001.jpg",
+        "image": "\/fashion\/f\/s\/fsh-cha-bl-001.jpg",
         "related_skus": [
-          "FIO-CHA-BL-001",
-          "FIO-CHA-BL-005",
-          "FIO-CHA-ES-003"
+          "FSH-CHA-BL-001",
+          "FSH-CHA-BL-005",
+          "FSH-CHA-ES-003"
         ]
       },
       {
@@ -1745,11 +1745,11 @@
         "meta_title": "Die richtige Sneaker-Gr\u00f6\u00dfe finden",
         "tags": [
           {
-            "value": "fio_sizing",
+            "value": "fsh_sizing",
             "label": "Gr\u00f6\u00dfen"
           },
           {
-            "value": "fio_sneakers",
+            "value": "fsh_sneakers",
             "label": "Sneaker"
           }
         ],
@@ -1758,21 +1758,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "fio_fit_sizing",
+          "value": "fsh_fit_sizing",
           "label": "Passform und Gr\u00f6\u00dfe"
         },
         "author": {
-          "value": "fio_julien_faure",
+          "value": "fsh_julien_faure",
           "label": "Julien Faure"
         },
         "published_at": "@now:-78d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-cha-ba-007.jpg",
+        "image": "\/fashion\/f\/s\/fsh-cha-ba-007.jpg",
         "related_skus": [
-          "FIO-CHA-BA-007",
-          "FIO-CHA-BA-003",
-          "FIO-CHA-BA-002"
+          "FSH-CHA-BA-007",
+          "FSH-CHA-BA-003",
+          "FSH-CHA-BA-002"
         ]
       },
       {
@@ -1786,11 +1786,11 @@
         "meta_title": "Die Jeansjacke kommt zur\u00fcck",
         "tags": [
           {
-            "value": "fio_denim",
+            "value": "fsh_denim",
             "label": "Denim"
           },
           {
-            "value": "fio_fashion",
+            "value": "fsh_fashion",
             "label": "Mode"
           }
         ],
@@ -1799,21 +1799,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "fio_trends",
+          "value": "fsh_trends",
           "label": "Trends"
         },
         "author": {
-          "value": "fio_sofia_marchetti",
+          "value": "fsh_sofia_marchetti",
           "label": "Sofia Marchetti"
         },
         "published_at": "@now:-86d",
         "reading_time": 5,
         "is_featured": true,
-        "image": "\/fashion\/f\/i\/fio-man-bc-007.jpg",
+        "image": "\/fashion\/f\/s\/fsh-man-bc-007.jpg",
         "related_skus": [
-          "FIO-MAN-BC-007",
-          "FIO-MAN-BC-003",
-          "FIO-MAN-VJ-004"
+          "FSH-MAN-BC-007",
+          "FSH-MAN-BC-003",
+          "FSH-MAN-VJ-004"
         ]
       },
       {
@@ -1827,11 +1827,11 @@
         "meta_title": "Eine Capsule Wardrobe aufbauen",
         "tags": [
           {
-            "value": "fio_sustainability",
+            "value": "fsh_sustainability",
             "label": "Nachhaltigkeit"
           },
           {
-            "value": "fio_capsule_wardrobe",
+            "value": "fsh_capsule_wardrobe",
             "label": "Capsule Wardrobe"
           }
         ],
@@ -1840,21 +1840,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "fio_sustainability",
+          "value": "fsh_sustainability",
           "label": "Nachhaltigkeit"
         },
         "author": {
-          "value": "fio_noemie_girard",
+          "value": "fsh_noemie_girard",
           "label": "No\u00e9mie Girard"
         },
         "published_at": "@now:-94d",
         "reading_time": 6,
         "is_featured": false,
-        "image": "\/fashion\/f\/i\/fio-ftp-ts-009.jpg",
+        "image": "\/fashion\/f\/s\/fsh-ftp-ts-009.jpg",
         "related_skus": [
-          "FIO-FTP-TS-009",
-          "FIO-FTP-TS-001",
-          "FIO-FTP-TS-005"
+          "FSH-FTP-TS-009",
+          "FSH-FTP-TS-001",
+          "FSH-FTP-TS-005"
         ]
       }
     ]

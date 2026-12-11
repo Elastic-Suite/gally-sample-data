@@ -6,29 +6,57 @@ include:
 # clothes shop.
 Gally\Thesaurus\Entity\Thesaurus:
     tbx_thesaurus1:
-        name: 'Toolbox #1 - Synonym (fr)'
+        name: 'tbx fr: disqueuse = meuleuse'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@toolbox_fr']
     tbx_thesaurus3:
-        name: 'Toolbox #3 - Synonym (en)'
+        name: 'tbx en: spanner = wrench'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@toolbox_en']
     tbx_thesaurus4:
-        name: 'Toolbox #4 - Synonym (de)'
+        name: 'tbx de: Flex = Winkelschleifer'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@toolbox_de']
     tbx_thesaurus2:
-        name: 'Toolbox #2 - Expansion'
+        name: 'tbx fr: visseuse + perceuse, tournevis'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_EXPANSION
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@toolbox_fr']
+    # Shipped disabled for demo step 2.1: the presenter turns it on in the back office.
+    tbx_thesaurus_demo_syn:
+        name: 'Demo tbx 2.1 fr: clé anglaise = clé à molette'
+        isActive: false
+        type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
+        scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
+        localizedCatalogs: ['@toolbox_fr']
+    # Shipped disabled for demo step 2.2: the presenter turns it on in the back office.
+    tbx_thesaurus_demo_exp:
+        name: 'Demo tbx 2.2 fr: printemps + tondeuse, taille-haie, ...'
+        isActive: false
+        type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_EXPANSION
+        scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
+        localizedCatalogs: ['@toolbox_fr']
+    # Shipped disabled for the English demo, step 2.1 on toolbox_en.
+    tbx_thesaurus_demo_syn_en:
+        name: 'Demo tbx 2.1 en: faucet = tap'
+        isActive: false
+        type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
+        scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
+        localizedCatalogs: ['@toolbox_en']
+    # Shipped disabled for the English demo, step 2.2 on toolbox_en.
+    tbx_thesaurus_demo_exp_en:
+        name: 'Demo tbx 2.2 en: lawn care + lawnmower, hedge trimmer, ...'
+        isActive: false
+        type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_EXPANSION
+        scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
+        localizedCatalogs: ['@toolbox_en']
 
 Gally\Thesaurus\Entity\Thesaurus\Synonym:
     tbx_synonym1:
@@ -37,6 +65,10 @@ Gally\Thesaurus\Entity\Thesaurus\Synonym:
         thesaurus: '@tbx_thesaurus3'
     tbx_synonym3:
         thesaurus: '@tbx_thesaurus4'
+    tbx_synonym_demo:
+        thesaurus: '@tbx_thesaurus_demo_syn'
+    tbx_synonym_demo_en:
+        thesaurus: '@tbx_thesaurus_demo_syn_en'
 
 # One thesaurus per shopfront, each joining two words of its own language: the word a visitor
 # types and the word the products use. The angle grinder is "disqueuse" in everyday French and
@@ -61,11 +93,29 @@ Gally\Thesaurus\Entity\Thesaurus\Synonym\Term:
     tbx_synonym_term6:
         synonym: '@tbx_synonym3'
         term: 'winkelschleifer'
+    tbx_synonym_term_demo1:
+        synonym: '@tbx_synonym_demo'
+        term: 'clé anglaise'
+    tbx_synonym_term_demo2:
+        synonym: '@tbx_synonym_demo'
+        term: 'clé à molette'
+    tbx_synonym_term_demo_en1:
+        synonym: '@tbx_synonym_demo_en'
+        term: 'faucet'
+    tbx_synonym_term_demo_en2:
+        synonym: '@tbx_synonym_demo_en'
+        term: 'tap'
 
 Gally\Thesaurus\Entity\Thesaurus\Expansion:
     tbx_expansion1:
         thesaurus: '@tbx_thesaurus2'
         referenceTerm: 'visseuse'
+    tbx_expansion_demo:
+        thesaurus: '@tbx_thesaurus_demo_exp'
+        referenceTerm: 'printemps'
+    tbx_expansion_demo_en:
+        thesaurus: '@tbx_thesaurus_demo_exp_en'
+        referenceTerm: 'lawn care'
 
 # One way only: a search for "visseuse" also reaches drills and screwdrivers, but a search for
 # "tournevis" stays on screwdrivers.
@@ -76,3 +126,33 @@ Gally\Thesaurus\Entity\Thesaurus\Expansion\Term:
     tbx_expansion_term2:
         expansion: '@tbx_expansion1'
         term: 'tournevis'
+    tbx_expansion_term_demo1:
+        expansion: '@tbx_expansion_demo'
+        term: 'tondeuse'
+    tbx_expansion_term_demo2:
+        expansion: '@tbx_expansion_demo'
+        term: 'taille-haie'
+    tbx_expansion_term_demo3:
+        expansion: '@tbx_expansion_demo'
+        term: 'arrosage'
+    tbx_expansion_term_demo4:
+        expansion: '@tbx_expansion_demo'
+        term: 'sécateur'
+    tbx_expansion_term_demo5:
+        expansion: '@tbx_expansion_demo'
+        term: 'terreau'
+    tbx_expansion_term_demo_en1:
+        expansion: '@tbx_expansion_demo_en'
+        term: 'lawnmower'
+    tbx_expansion_term_demo_en2:
+        expansion: '@tbx_expansion_demo_en'
+        term: 'hedge trimmer'
+    tbx_expansion_term_demo_en3:
+        expansion: '@tbx_expansion_demo_en'
+        term: 'sprinkler'
+    tbx_expansion_term_demo_en4:
+        expansion: '@tbx_expansion_demo_en'
+        term: 'secateurs'
+    tbx_expansion_term_demo_en5:
+        expansion: '@tbx_expansion_demo_en'
+        term: 'compost'

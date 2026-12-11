@@ -131,6 +131,14 @@ Gally\Metadata\Entity\SourceFieldLabel:
         source_field: '@product_custom_layout'
         localized_catalog: '@com_fr'
         label: 'New Layout'
+    product_date_of_manufacture_com_en:
+        source_field: '@product_date_of_manufacture'
+        localized_catalog: '@com_en'
+        label: 'Date of manufacture'
+    product_date_of_manufacture_com_fr:
+        source_field: '@product_date_of_manufacture'
+        localized_catalog: '@com_fr'
+        label: 'Date de fabrication'
     product_description_com_en:
         source_field: <findSourceFieldByCode('product', 'description')>
         localized_catalog: '@com_en'
@@ -235,6 +243,14 @@ Gally\Metadata\Entity\SourceFieldLabel:
         source_field: '@product_links_title'
         localized_catalog: '@com_fr'
         label: 'Links title'
+    product_manufacture_location_com_en:
+        source_field: '@product_manufacture_location'
+        localized_catalog: '@com_en'
+        label: 'Manufacture location'
+    product_manufacture_location_com_fr:
+        source_field: '@product_manufacture_location'
+        localized_catalog: '@com_fr'
+        label: 'Lieu de fabrication'
     product_manufacturer_com_en:
         source_field: '@product_manufacturer'
         localized_catalog: '@com_en'

@@ -1,7 +1,7 @@
 Gally\Metadata\Entity\SourceField:
-    product_fio_color:
+    product_fsh_color:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_color
+        code: fsh_color
         type: select
         defaultLabel: 'Colour'
         isSearchable: true
@@ -10,10 +10,10 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-        isUsedInAutocomplete: true
-    product_fio_clothing_size:
+        isUsedInAutocomplete: false
+    product_fsh_clothing_size:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_clothing_size
+        code: fsh_clothing_size
         type: select
         defaultLabel: 'Clothing size'
         isSearchable: true
@@ -22,9 +22,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_neckline:
+    product_fsh_neckline:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_neckline
+        code: fsh_neckline
         type: select
         defaultLabel: 'Neckline'
         isSearchable: true
@@ -33,9 +33,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_sleeve_length:
+    product_fsh_sleeve_length:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_sleeve_length
+        code: fsh_sleeve_length
         type: select
         defaultLabel: 'Sleeve length'
         isSearchable: true
@@ -44,9 +44,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_fabric:
+    product_fsh_fabric:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_fabric
+        code: fsh_fabric
         type: select
         defaultLabel: 'Top fabric'
         isSearchable: true
@@ -55,10 +55,10 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-        isUsedInAutocomplete: true
-    product_fio_transparent:
+        isUsedInAutocomplete: false
+    product_fsh_transparent:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_transparent
+        code: fsh_transparent
         type: boolean
         defaultLabel: 'Sheer'
         isSearchable: false
@@ -67,9 +67,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_dress_length:
+    product_fsh_dress_length:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_dress_length
+        code: fsh_dress_length
         type: select
         defaultLabel: 'Dress length'
         isSearchable: true
@@ -78,9 +78,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_dress_occasion:
+    product_fsh_dress_occasion:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_dress_occasion
+        code: fsh_dress_occasion
         type: select
         defaultLabel: 'Occasion'
         isSearchable: true
@@ -89,9 +89,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_dress_material:
+    product_fsh_dress_material:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_dress_material
+        code: fsh_dress_material
         type: select
         defaultLabel: 'Dress fabric'
         isSearchable: true
@@ -100,9 +100,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_backless:
+    product_fsh_backless:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_backless
+        code: fsh_backless
         type: boolean
         defaultLabel: 'Backless'
         isSearchable: false
@@ -111,9 +111,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_dress_color:
+    product_fsh_dress_color:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_dress_color
+        code: fsh_dress_color
         type: select
         defaultLabel: 'Dress colour'
         isSearchable: true
@@ -122,9 +122,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_bottom_size:
+    product_fsh_bottom_size:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_bottom_size
+        code: fsh_bottom_size
         type: select
         defaultLabel: 'Bottom size'
         isSearchable: true
@@ -133,9 +133,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_length:
+    product_fsh_length:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_length
+        code: fsh_length
         type: select
         defaultLabel: 'Length'
         isSearchable: true
@@ -144,9 +144,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_waist_type:
+    product_fsh_waist_type:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_waist_type
+        code: fsh_waist_type
         type: select
         defaultLabel: 'Waist type'
         isSearchable: true
@@ -155,9 +155,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_stretch:
+    product_fsh_stretch:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_stretch
+        code: fsh_stretch
         type: boolean
         defaultLabel: 'Stretch'
         isSearchable: false
@@ -166,9 +166,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_men_size:
+    product_fsh_men_size:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_men_size
+        code: fsh_men_size
         type: select
         defaultLabel: 'Men''s size'
         isSearchable: true
@@ -177,9 +177,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_men_fit:
+    product_fsh_men_fit:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_men_fit
+        code: fsh_men_fit
         type: select
         defaultLabel: 'Fit'
         isSearchable: true
@@ -188,9 +188,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_men_collar:
+    product_fsh_men_collar:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_men_collar
+        code: fsh_men_collar
         type: select
         defaultLabel: 'Collar'
         isSearchable: true
@@ -199,9 +199,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_men_fabric:
+    product_fsh_men_fabric:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_men_fabric
+        code: fsh_men_fabric
         type: select
         defaultLabel: 'Men''s fabric'
         isSearchable: true
@@ -210,9 +210,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_wrinkle_free:
+    product_fsh_wrinkle_free:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_wrinkle_free
+        code: fsh_wrinkle_free
         type: boolean
         defaultLabel: 'Wrinkle-free'
         isSearchable: false
@@ -221,9 +221,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_outerwear_size:
+    product_fsh_outerwear_size:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_outerwear_size
+        code: fsh_outerwear_size
         type: select
         defaultLabel: 'Coat size'
         isSearchable: true
@@ -232,9 +232,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_outerwear_length:
+    product_fsh_outerwear_length:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_outerwear_length
+        code: fsh_outerwear_length
         type: select
         defaultLabel: 'Coat length'
         isSearchable: true
@@ -243,9 +243,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_outerwear_material:
+    product_fsh_outerwear_material:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_outerwear_material
+        code: fsh_outerwear_material
         type: select
         defaultLabel: 'Outer material'
         isSearchable: true
@@ -254,9 +254,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_lining:
+    product_fsh_lining:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_lining
+        code: fsh_lining
         type: select
         defaultLabel: 'Lining'
         isSearchable: true
@@ -265,9 +265,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_water_resistant:
+    product_fsh_water_resistant:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_water_resistant
+        code: fsh_water_resistant
         type: boolean
         defaultLabel: 'Water-resistant'
         isSearchable: false
@@ -276,9 +276,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_shoe_size:
+    product_fsh_shoe_size:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_shoe_size
+        code: fsh_shoe_size
         type: select
         defaultLabel: 'Shoe size'
         isSearchable: true
@@ -287,9 +287,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_heel_height:
+    product_fsh_heel_height:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_heel_height
+        code: fsh_heel_height
         type: select
         defaultLabel: 'Heel height'
         isSearchable: true
@@ -298,9 +298,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_shoe_material:
+    product_fsh_shoe_material:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_shoe_material
+        code: fsh_shoe_material
         type: select
         defaultLabel: 'Shoe material'
         isSearchable: true
@@ -309,9 +309,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_sole_type:
+    product_fsh_sole_type:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_sole_type
+        code: fsh_sole_type
         type: select
         defaultLabel: 'Sole type'
         isSearchable: true
@@ -320,9 +320,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_vegan:
+    product_fsh_vegan:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_vegan
+        code: fsh_vegan
         type: boolean
         defaultLabel: 'Vegan'
         isSearchable: false
@@ -331,9 +331,23 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_acc_material:
+    # Real leather, whatever the material field: shown as a label on the storefront cards and
+    # pushed by the boost "Demo fsh 2.4: leather first". Suede and nubuck are leather; vegan leather
+    # and PVC are not.
+    product_fsh_is_leather:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_acc_material
+        code: fsh_is_leather
+        type: boolean
+        defaultLabel: 'Leather'
+        isSearchable: false
+        weight: 1
+        isSpellchecked: false
+        isFilterable: true
+        isSortable: false
+        isUsedForRules: true
+    product_fsh_acc_material:
+        metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
+        code: fsh_acc_material
         type: select
         defaultLabel: 'Accessory material'
         isSearchable: true
@@ -342,9 +356,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_closure:
+    product_fsh_closure:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_closure
+        code: fsh_closure
         type: select
         defaultLabel: 'Closure'
         isSearchable: true
@@ -353,9 +367,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_handmade:
+    product_fsh_handmade:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_handmade
+        code: fsh_handmade
         type: boolean
         defaultLabel: 'Handmade'
         isSearchable: false
@@ -364,9 +378,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_acc_color:
+    product_fsh_acc_color:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_acc_color
+        code: fsh_acc_color
         type: select
         defaultLabel: 'Accessory colour'
         isSearchable: true
@@ -375,9 +389,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_lingerie_size:
+    product_fsh_lingerie_size:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_lingerie_size
+        code: fsh_lingerie_size
         type: select
         defaultLabel: 'Lingerie size'
         isSearchable: true
@@ -386,9 +400,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_lingerie_material:
+    product_fsh_lingerie_material:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_lingerie_material
+        code: fsh_lingerie_material
         type: select
         defaultLabel: 'Lingerie material'
         isSearchable: true
@@ -397,9 +411,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_lingerie_style:
+    product_fsh_lingerie_style:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_lingerie_style
+        code: fsh_lingerie_style
         type: select
         defaultLabel: 'Style'
         isSearchable: true
@@ -408,9 +422,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_seamless:
+    product_fsh_seamless:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_seamless
+        code: fsh_seamless
         type: boolean
         defaultLabel: 'Seamless'
         isSearchable: false
@@ -419,9 +433,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_sport_size:
+    product_fsh_sport_size:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_sport_size
+        code: fsh_sport_size
         type: select
         defaultLabel: 'Sport size'
         isSearchable: true
@@ -430,9 +444,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_sport_fabric:
+    product_fsh_sport_fabric:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_sport_fabric
+        code: fsh_sport_fabric
         type: select
         defaultLabel: 'Technical fabric'
         isSearchable: true
@@ -441,9 +455,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_sport_intensity:
+    product_fsh_sport_intensity:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_sport_intensity
+        code: fsh_sport_intensity
         type: select
         defaultLabel: 'Intensity'
         isSearchable: true
@@ -452,9 +466,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_uv_protection:
+    product_fsh_uv_protection:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_uv_protection
+        code: fsh_uv_protection
         type: boolean
         defaultLabel: 'UV protection'
         isSearchable: false
@@ -463,9 +477,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_quick_dry:
+    product_fsh_quick_dry:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_quick_dry
+        code: fsh_quick_dry
         type: boolean
         defaultLabel: 'Quick dry'
         isSearchable: false
@@ -474,9 +488,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_item_material:
+    product_fsh_item_material:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_item_material
+        code: fsh_item_material
         type: select
         defaultLabel: 'Leather goods material'
         isSearchable: true
@@ -485,9 +499,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_stone:
+    product_fsh_stone:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_stone
+        code: fsh_stone
         type: select
         defaultLabel: 'Stone'
         isSearchable: true
@@ -496,9 +510,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_dimensions:
+    product_fsh_dimensions:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_dimensions
+        code: fsh_dimensions
         type: text
         defaultLabel: 'Dimensions'
         isSearchable: true
@@ -507,9 +521,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: false
         isSortable: false
         isUsedForRules: false
-    product_fio_hypoallergenic:
+    product_fsh_hypoallergenic:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_hypoallergenic
+        code: fsh_hypoallergenic
         type: boolean
         defaultLabel: 'Hypoallergenic'
         isSearchable: false
@@ -518,9 +532,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_item_color:
+    product_fsh_item_color:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_item_color
+        code: fsh_item_color
         type: select
         defaultLabel: 'Item colour'
         isSearchable: true
@@ -529,9 +543,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_fio_brand:
+    product_fsh_brand:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: fio_brand
+        code: fsh_brand
         type: select
         defaultLabel: 'Brand'
         isSearchable: true

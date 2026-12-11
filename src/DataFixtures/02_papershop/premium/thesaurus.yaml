@@ -5,38 +5,73 @@ include:
 # in every other sample catalog too.
 
 Gally\Thesaurus\Entity\Thesaurus:
-    llv_thesaurus_syn1:
-        name: 'Papershop synonym #1 (fr)'
+    pap_thesaurus_syn1:
+        name: 'pap fr: calepin = carnet'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@papershop_fr']
-    llv_thesaurus_syn2:
-        name: 'Papershop synonym #2 (en)'
+    pap_thesaurus_syn2:
+        name: 'pap en: planner = diary'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@papershop_en']
-    llv_thesaurus_syn3:
-        name: 'Papershop synonym #3 (de)'
+    pap_thesaurus_syn3:
+        name: 'pap de: Füller = Füllhalter'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@papershop_de']
-    llv_thesaurus_exp1:
-        name: 'Papershop expansion #1'
+    # Off on purpose: the demo starts with "polar" on top of the zero-result searches (see the
+    # tracking events), then switches this thesaurus on. "Polar" is the everyday word for a
+    # roman policier.
+    pap_thesaurus_syn4:
+        name: 'Demo pap 2.1 fr: polar = policier'
+        isActive: false
+        type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
+        scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
+        localizedCatalogs: ['@papershop_fr']
+    # The English demo's step 2.1: "crime novel" tops the English zero-result searches (see the
+    # tracking events). The catalog says "detective novel".
+    pap_thesaurus_syn5:
+        name: 'Demo pap 2.1 en: crime novel = detective novel'
+        isActive: false
+        type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
+        scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
+        localizedCatalogs: ['@papershop_en']
+    pap_thesaurus_exp1:
+        name: 'pap fr: carnet + cahier, bloc'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_EXPANSION
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@papershop_fr']
+    # Shipped disabled for demo step 2.2: the presenter turns it on.
+    pap_thesaurus_demo_exp:
+        name: 'Demo pap 2.2 fr: rentrée + cahier, crayon, ...'
+        isActive: false
+        type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_EXPANSION
+        scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
+        localizedCatalogs: ['@papershop_fr']
+    # Shipped disabled for the English demo's step 2.2: the presenter turns it on.
+    pap_thesaurus_demo_exp_en:
+        name: 'Demo pap 2.2 en: school + exercise book, pencil, ...'
+        isActive: false
+        type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_EXPANSION
+        scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
+        localizedCatalogs: ['@papershop_en']
 
 Gally\Thesaurus\Entity\Thesaurus\Synonym:
-    llv_synonym1:
-        thesaurus: '@llv_thesaurus_syn1'
-    llv_synonym2:
-        thesaurus: '@llv_thesaurus_syn2'
-    llv_synonym3:
-        thesaurus: '@llv_thesaurus_syn3'
+    pap_synonym1:
+        thesaurus: '@pap_thesaurus_syn1'
+    pap_synonym2:
+        thesaurus: '@pap_thesaurus_syn2'
+    pap_synonym3:
+        thesaurus: '@pap_thesaurus_syn3'
+    pap_synonym4:
+        thesaurus: '@pap_thesaurus_syn4'
+    pap_synonym5:
+        thesaurus: '@pap_thesaurus_syn5'
 
 # One thesaurus per shopfront, each joining two words of its own language: the word a visitor
 # types and the word the products use. "Calepin" is an everyday word for a carnet, "planner"
@@ -44,34 +79,76 @@ Gally\Thesaurus\Entity\Thesaurus\Synonym:
 # translates: each shopfront already has its own product texts.
 # "calepin" also gets the carnet expansion below, so it brings notebooks, cahiers and blocs.
 Gally\Thesaurus\Entity\Thesaurus\Synonym\Term:
-    llv_synonym_term1:
-        synonym: '@llv_synonym1'
+    pap_synonym_term1:
+        synonym: '@pap_synonym1'
         term: 'calepin'
-    llv_synonym_term2:
-        synonym: '@llv_synonym1'
+    pap_synonym_term2:
+        synonym: '@pap_synonym1'
         term: 'carnet'
-    llv_synonym_term3:
-        synonym: '@llv_synonym2'
+    pap_synonym_term3:
+        synonym: '@pap_synonym2'
         term: 'planner'
-    llv_synonym_term4:
-        synonym: '@llv_synonym2'
+    pap_synonym_term4:
+        synonym: '@pap_synonym2'
         term: 'diary'
-    llv_synonym_term5:
-        synonym: '@llv_synonym3'
+    pap_synonym_term5:
+        synonym: '@pap_synonym3'
         term: 'füller'
-    llv_synonym_term6:
-        synonym: '@llv_synonym3'
+    pap_synonym_term6:
+        synonym: '@pap_synonym3'
         term: 'füllhalter'
+    pap_synonym_term7:
+        synonym: '@pap_synonym4'
+        term: 'polar'
+    pap_synonym_term8:
+        synonym: '@pap_synonym4'
+        term: 'policier'
+    pap_synonym_term9:
+        synonym: '@pap_synonym5'
+        term: 'crime novel'
+    pap_synonym_term10:
+        synonym: '@pap_synonym5'
+        term: 'detective novel'
 
 Gally\Thesaurus\Entity\Thesaurus\Expansion:
-    llv_expansion1:
-        thesaurus: '@llv_thesaurus_exp1'
+    pap_expansion1:
+        thesaurus: '@pap_thesaurus_exp1'
         referenceTerm: 'carnet'
+    pap_thesaurus_demo_exp_expansion:
+        thesaurus: '@pap_thesaurus_demo_exp'
+        referenceTerm: 'rentrée'
+    pap_thesaurus_demo_exp_en_expansion:
+        thesaurus: '@pap_thesaurus_demo_exp_en'
+        referenceTerm: 'school'
 
 Gally\Thesaurus\Entity\Thesaurus\Expansion\Term:
-    llv_expansion_term1:
-        expansion: '@llv_expansion1'
+    pap_expansion_term1:
+        expansion: '@pap_expansion1'
         term: 'cahier'
-    llv_expansion_term2:
-        expansion: '@llv_expansion1'
+    pap_expansion_term2:
+        expansion: '@pap_expansion1'
         term: 'bloc'
+    pap_thesaurus_demo_exp_term1:
+        expansion: '@pap_thesaurus_demo_exp_expansion'
+        term: 'cahier'
+    pap_thesaurus_demo_exp_term2:
+        expansion: '@pap_thesaurus_demo_exp_expansion'
+        term: 'crayon'
+    pap_thesaurus_demo_exp_term3:
+        expansion: '@pap_thesaurus_demo_exp_expansion'
+        term: 'stylo'
+    pap_thesaurus_demo_exp_term4:
+        expansion: '@pap_thesaurus_demo_exp_expansion'
+        term: 'agenda'
+    pap_thesaurus_demo_exp_en_term1:
+        expansion: '@pap_thesaurus_demo_exp_en_expansion'
+        term: 'exercise book'
+    pap_thesaurus_demo_exp_en_term2:
+        expansion: '@pap_thesaurus_demo_exp_en_expansion'
+        term: 'pencil'
+    pap_thesaurus_demo_exp_en_term3:
+        expansion: '@pap_thesaurus_demo_exp_en_expansion'
+        term: 'pen'
+    pap_thesaurus_demo_exp_en_term4:
+        expansion: '@pap_thesaurus_demo_exp_en_expansion'
+        term: 'diary'

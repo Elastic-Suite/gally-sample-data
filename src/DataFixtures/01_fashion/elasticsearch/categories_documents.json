@@ -3,21 +3,21 @@
     "index_name": "gally_localized_catalog_fashion_fr_category",
     "documents": [
       {
-        "id": "cat_fio_1",
-        "path": "cat_fio_1",
+        "id": "cat_fsh_1",
+        "path": "cat_fsh_1",
         "level": "1",
         "position": "1",
         "children_count": "7",
         "is_active": true,
         "is_displayed_in_autocomplete": true,
         "name": [
-          "Fiora Mode"
+          "Mode"
         ]
       },
       {
-        "id": "cat_fio_2",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_2",
+        "id": "cat_fsh_2",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_2",
         "level": "2",
         "position": "1",
         "children_count": "5",
@@ -31,9 +31,9 @@
         ]
       },
       {
-        "id": "cat_fio_3",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3",
+        "id": "cat_fsh_3",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3",
         "level": "3",
         "position": "1",
         "children_count": "6",
@@ -47,9 +47,9 @@
         ]
       },
       {
-        "id": "cat_fio_4",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_4",
+        "id": "cat_fsh_4",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_4",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -63,9 +63,9 @@
         ]
       },
       {
-        "id": "cat_fio_5",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_5",
+        "id": "cat_fsh_5",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_5",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -79,9 +79,9 @@
         ]
       },
       {
-        "id": "cat_fio_6",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_6",
+        "id": "cat_fsh_6",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_6",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -95,9 +95,9 @@
         ]
       },
       {
-        "id": "cat_fio_7",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_7",
+        "id": "cat_fsh_7",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_7",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -111,9 +111,9 @@
         ]
       },
       {
-        "id": "cat_fio_8",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_8",
+        "id": "cat_fsh_8",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_8",
         "level": "4",
         "position": "5",
         "children_count": "0",
@@ -127,9 +127,9 @@
         ]
       },
       {
-        "id": "cat_fio_9",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_9",
+        "id": "cat_fsh_9",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_9",
         "level": "4",
         "position": "6",
         "children_count": "0",
@@ -143,9 +143,9 @@
         ]
       },
       {
-        "id": "cat_fio_10",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10",
+        "id": "cat_fsh_10",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10",
         "level": "3",
         "position": "2",
         "children_count": "5",
@@ -159,9 +159,9 @@
         ]
       },
       {
-        "id": "cat_fio_11",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_11",
+        "id": "cat_fsh_11",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_11",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -175,9 +175,9 @@
         ]
       },
       {
-        "id": "cat_fio_12",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_12",
+        "id": "cat_fsh_12",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_12",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -191,9 +191,9 @@
         ]
       },
       {
-        "id": "cat_fio_13",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_13",
+        "id": "cat_fsh_13",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_13",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -207,9 +207,9 @@
         ]
       },
       {
-        "id": "cat_fio_14",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_14",
+        "id": "cat_fsh_14",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_14",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -223,9 +223,9 @@
         ]
       },
       {
-        "id": "cat_fio_15",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_15",
+        "id": "cat_fsh_15",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_15",
         "level": "4",
         "position": "5",
         "children_count": "0",
@@ -239,9 +239,9 @@
         ]
       },
       {
-        "id": "cat_fio_16",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16",
+        "id": "cat_fsh_16",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16",
         "level": "3",
         "position": "3",
         "children_count": "5",
@@ -255,9 +255,9 @@
         ]
       },
       {
-        "id": "cat_fio_17",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_17",
+        "id": "cat_fsh_17",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_17",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -271,9 +271,9 @@
         ]
       },
       {
-        "id": "cat_fio_18",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_18",
+        "id": "cat_fsh_18",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_18",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -287,9 +287,9 @@
         ]
       },
       {
-        "id": "cat_fio_19",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_19",
+        "id": "cat_fsh_19",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_19",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -303,9 +303,9 @@
         ]
       },
       {
-        "id": "cat_fio_20",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_20",
+        "id": "cat_fsh_20",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_20",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -319,9 +319,9 @@
         ]
       },
       {
-        "id": "cat_fio_21",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_21",
+        "id": "cat_fsh_21",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_21",
         "level": "4",
         "position": "5",
         "children_count": "0",
@@ -335,9 +335,9 @@
         ]
       },
       {
-        "id": "cat_fio_22",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22",
+        "id": "cat_fsh_22",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22",
         "level": "3",
         "position": "4",
         "children_count": "4",
@@ -351,9 +351,9 @@
         ]
       },
       {
-        "id": "cat_fio_23",
-        "parentId": "cat_fio_22",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22\/cat_fio_23",
+        "id": "cat_fsh_23",
+        "parentId": "cat_fsh_22",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22\/cat_fsh_23",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -367,9 +367,9 @@
         ]
       },
       {
-        "id": "cat_fio_24",
-        "parentId": "cat_fio_22",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22\/cat_fio_24",
+        "id": "cat_fsh_24",
+        "parentId": "cat_fsh_22",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22\/cat_fsh_24",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -383,9 +383,9 @@
         ]
       },
       {
-        "id": "cat_fio_25",
-        "parentId": "cat_fio_22",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22\/cat_fio_25",
+        "id": "cat_fsh_25",
+        "parentId": "cat_fsh_22",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22\/cat_fsh_25",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -399,9 +399,9 @@
         ]
       },
       {
-        "id": "cat_fio_26",
-        "parentId": "cat_fio_22",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22\/cat_fio_26",
+        "id": "cat_fsh_26",
+        "parentId": "cat_fsh_22",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22\/cat_fsh_26",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -415,9 +415,9 @@
         ]
       },
       {
-        "id": "cat_fio_27",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27",
+        "id": "cat_fsh_27",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27",
         "level": "3",
         "position": "5",
         "children_count": "5",
@@ -431,9 +431,9 @@
         ]
       },
       {
-        "id": "cat_fio_28",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_28",
+        "id": "cat_fsh_28",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_28",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -447,9 +447,9 @@
         ]
       },
       {
-        "id": "cat_fio_29",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_29",
+        "id": "cat_fsh_29",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_29",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -463,9 +463,9 @@
         ]
       },
       {
-        "id": "cat_fio_30",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_30",
+        "id": "cat_fsh_30",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_30",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -479,9 +479,9 @@
         ]
       },
       {
-        "id": "cat_fio_31",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_31",
+        "id": "cat_fsh_31",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_31",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -495,9 +495,9 @@
         ]
       },
       {
-        "id": "cat_fio_32",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_32",
+        "id": "cat_fsh_32",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_32",
         "level": "4",
         "position": "5",
         "children_count": "0",
@@ -511,9 +511,9 @@
         ]
       },
       {
-        "id": "cat_fio_33",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_33",
+        "id": "cat_fsh_33",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_33",
         "level": "2",
         "position": "2",
         "children_count": "3",
@@ -527,9 +527,9 @@
         ]
       },
       {
-        "id": "cat_fio_34",
-        "parentId": "cat_fio_33",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_34",
+        "id": "cat_fsh_34",
+        "parentId": "cat_fsh_33",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_34",
         "level": "3",
         "position": "1",
         "children_count": "3",
@@ -543,9 +543,9 @@
         ]
       },
       {
-        "id": "cat_fio_35",
-        "parentId": "cat_fio_34",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_34\/cat_fio_35",
+        "id": "cat_fsh_35",
+        "parentId": "cat_fsh_34",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_34\/cat_fsh_35",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -559,9 +559,9 @@
         ]
       },
       {
-        "id": "cat_fio_36",
-        "parentId": "cat_fio_34",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_34\/cat_fio_36",
+        "id": "cat_fsh_36",
+        "parentId": "cat_fsh_34",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_34\/cat_fsh_36",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -575,9 +575,9 @@
         ]
       },
       {
-        "id": "cat_fio_37",
-        "parentId": "cat_fio_34",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_34\/cat_fio_37",
+        "id": "cat_fsh_37",
+        "parentId": "cat_fsh_34",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_34\/cat_fsh_37",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -591,9 +591,9 @@
         ]
       },
       {
-        "id": "cat_fio_38",
-        "parentId": "cat_fio_33",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_38",
+        "id": "cat_fsh_38",
+        "parentId": "cat_fsh_33",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_38",
         "level": "3",
         "position": "2",
         "children_count": "3",
@@ -607,9 +607,9 @@
         ]
       },
       {
-        "id": "cat_fio_39",
-        "parentId": "cat_fio_38",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_38\/cat_fio_39",
+        "id": "cat_fsh_39",
+        "parentId": "cat_fsh_38",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_38\/cat_fsh_39",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -623,9 +623,9 @@
         ]
       },
       {
-        "id": "cat_fio_40",
-        "parentId": "cat_fio_38",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_38\/cat_fio_40",
+        "id": "cat_fsh_40",
+        "parentId": "cat_fsh_38",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_38\/cat_fsh_40",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -639,9 +639,9 @@
         ]
       },
       {
-        "id": "cat_fio_41",
-        "parentId": "cat_fio_38",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_38\/cat_fio_41",
+        "id": "cat_fsh_41",
+        "parentId": "cat_fsh_38",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_38\/cat_fsh_41",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -655,9 +655,9 @@
         ]
       },
       {
-        "id": "cat_fio_42",
-        "parentId": "cat_fio_33",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_42",
+        "id": "cat_fsh_42",
+        "parentId": "cat_fsh_33",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_42",
         "level": "3",
         "position": "3",
         "children_count": "1",
@@ -671,9 +671,9 @@
         ]
       },
       {
-        "id": "cat_fio_43",
-        "parentId": "cat_fio_42",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_42\/cat_fio_43",
+        "id": "cat_fsh_43",
+        "parentId": "cat_fsh_42",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_42\/cat_fsh_43",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -687,9 +687,9 @@
         ]
       },
       {
-        "id": "cat_fio_44",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_44",
+        "id": "cat_fsh_44",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_44",
         "level": "2",
         "position": "3",
         "children_count": "5",
@@ -703,9 +703,9 @@
         ]
       },
       {
-        "id": "cat_fio_45",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_45",
+        "id": "cat_fsh_45",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_45",
         "level": "3",
         "position": "1",
         "children_count": "0",
@@ -719,9 +719,9 @@
         ]
       },
       {
-        "id": "cat_fio_46",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_46",
+        "id": "cat_fsh_46",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_46",
         "level": "3",
         "position": "2",
         "children_count": "0",
@@ -735,9 +735,9 @@
         ]
       },
       {
-        "id": "cat_fio_47",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_47",
+        "id": "cat_fsh_47",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_47",
         "level": "3",
         "position": "3",
         "children_count": "0",
@@ -751,9 +751,9 @@
         ]
       },
       {
-        "id": "cat_fio_48",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_48",
+        "id": "cat_fsh_48",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_48",
         "level": "3",
         "position": "4",
         "children_count": "0",
@@ -767,9 +767,9 @@
         ]
       },
       {
-        "id": "cat_fio_49",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_49",
+        "id": "cat_fsh_49",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_49",
         "level": "3",
         "position": "5",
         "children_count": "0",
@@ -783,9 +783,9 @@
         ]
       },
       {
-        "id": "cat_fio_50",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_50",
+        "id": "cat_fsh_50",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_50",
         "level": "2",
         "position": "4",
         "children_count": "3",
@@ -799,9 +799,9 @@
         ]
       },
       {
-        "id": "cat_fio_51",
-        "parentId": "cat_fio_50",
-        "path": "cat_fio_1\/cat_fio_50\/cat_fio_51",
+        "id": "cat_fsh_51",
+        "parentId": "cat_fsh_50",
+        "path": "cat_fsh_1\/cat_fsh_50\/cat_fsh_51",
         "level": "3",
         "position": "1",
         "children_count": "0",
@@ -815,9 +815,9 @@
         ]
       },
       {
-        "id": "cat_fio_52",
-        "parentId": "cat_fio_50",
-        "path": "cat_fio_1\/cat_fio_50\/cat_fio_52",
+        "id": "cat_fsh_52",
+        "parentId": "cat_fsh_50",
+        "path": "cat_fsh_1\/cat_fsh_50\/cat_fsh_52",
         "level": "3",
         "position": "2",
         "children_count": "0",
@@ -831,9 +831,9 @@
         ]
       },
       {
-        "id": "cat_fio_53",
-        "parentId": "cat_fio_50",
-        "path": "cat_fio_1\/cat_fio_50\/cat_fio_53",
+        "id": "cat_fsh_53",
+        "parentId": "cat_fsh_50",
+        "path": "cat_fsh_1\/cat_fsh_50\/cat_fsh_53",
         "level": "3",
         "position": "3",
         "children_count": "0",
@@ -847,9 +847,9 @@
         ]
       },
       {
-        "id": "cat_fio_54",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_54",
+        "id": "cat_fsh_54",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_54",
         "level": "2",
         "position": "5",
         "children_count": "5",
@@ -863,9 +863,9 @@
         ]
       },
       {
-        "id": "cat_fio_55",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_55",
+        "id": "cat_fsh_55",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_55",
         "level": "3",
         "position": "1",
         "children_count": "0",
@@ -879,9 +879,9 @@
         ]
       },
       {
-        "id": "cat_fio_56",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_56",
+        "id": "cat_fsh_56",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_56",
         "level": "3",
         "position": "2",
         "children_count": "0",
@@ -895,9 +895,9 @@
         ]
       },
       {
-        "id": "cat_fio_57",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_57",
+        "id": "cat_fsh_57",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_57",
         "level": "3",
         "position": "3",
         "children_count": "0",
@@ -911,9 +911,9 @@
         ]
       },
       {
-        "id": "cat_fio_58",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_58",
+        "id": "cat_fsh_58",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_58",
         "level": "3",
         "position": "4",
         "children_count": "0",
@@ -927,9 +927,9 @@
         ]
       },
       {
-        "id": "cat_fio_59",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_59",
+        "id": "cat_fsh_59",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_59",
         "level": "3",
         "position": "5",
         "children_count": "0",
@@ -943,9 +943,9 @@
         ]
       },
       {
-        "id": "cat_fio_60",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_60",
+        "id": "cat_fsh_60",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_60",
         "level": "2",
         "position": "6",
         "children_count": "3",
@@ -959,9 +959,9 @@
         ]
       },
       {
-        "id": "cat_fio_61",
-        "parentId": "cat_fio_60",
-        "path": "cat_fio_1\/cat_fio_60\/cat_fio_61",
+        "id": "cat_fsh_61",
+        "parentId": "cat_fsh_60",
+        "path": "cat_fsh_1\/cat_fsh_60\/cat_fsh_61",
         "level": "3",
         "position": "1",
         "children_count": "0",
@@ -975,9 +975,9 @@
         ]
       },
       {
-        "id": "cat_fio_62",
-        "parentId": "cat_fio_60",
-        "path": "cat_fio_1\/cat_fio_60\/cat_fio_62",
+        "id": "cat_fsh_62",
+        "parentId": "cat_fsh_60",
+        "path": "cat_fsh_1\/cat_fsh_60\/cat_fsh_62",
         "level": "3",
         "position": "2",
         "children_count": "0",
@@ -991,9 +991,9 @@
         ]
       },
       {
-        "id": "cat_fio_63",
-        "parentId": "cat_fio_60",
-        "path": "cat_fio_1\/cat_fio_60\/cat_fio_63",
+        "id": "cat_fsh_63",
+        "parentId": "cat_fsh_60",
+        "path": "cat_fsh_1\/cat_fsh_60\/cat_fsh_63",
         "level": "3",
         "position": "3",
         "children_count": "0",
@@ -1007,9 +1007,9 @@
         ]
       },
       {
-        "id": "cat_fio_64",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_64",
+        "id": "cat_fsh_64",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_64",
         "level": "2",
         "position": "7",
         "children_count": "0",
@@ -1028,21 +1028,21 @@
     "index_name": "gally_localized_catalog_fashion_en_category",
     "documents": [
       {
-        "id": "cat_fio_1",
-        "path": "cat_fio_1",
+        "id": "cat_fsh_1",
+        "path": "cat_fsh_1",
         "level": "1",
         "position": "1",
         "children_count": "7",
         "is_active": true,
         "is_displayed_in_autocomplete": true,
         "name": [
-          "Fiora Fashion"
+          "Fashion"
         ]
       },
       {
-        "id": "cat_fio_2",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_2",
+        "id": "cat_fsh_2",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_2",
         "level": "2",
         "position": "1",
         "children_count": "5",
@@ -1056,9 +1056,9 @@
         ]
       },
       {
-        "id": "cat_fio_3",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3",
+        "id": "cat_fsh_3",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3",
         "level": "3",
         "position": "1",
         "children_count": "6",
@@ -1072,9 +1072,9 @@
         ]
       },
       {
-        "id": "cat_fio_4",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_4",
+        "id": "cat_fsh_4",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_4",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -1088,9 +1088,9 @@
         ]
       },
       {
-        "id": "cat_fio_5",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_5",
+        "id": "cat_fsh_5",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_5",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -1104,9 +1104,9 @@
         ]
       },
       {
-        "id": "cat_fio_6",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_6",
+        "id": "cat_fsh_6",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_6",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -1120,9 +1120,9 @@
         ]
       },
       {
-        "id": "cat_fio_7",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_7",
+        "id": "cat_fsh_7",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_7",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -1136,9 +1136,9 @@
         ]
       },
       {
-        "id": "cat_fio_8",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_8",
+        "id": "cat_fsh_8",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_8",
         "level": "4",
         "position": "5",
         "children_count": "0",
@@ -1152,9 +1152,9 @@
         ]
       },
       {
-        "id": "cat_fio_9",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_9",
+        "id": "cat_fsh_9",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_9",
         "level": "4",
         "position": "6",
         "children_count": "0",
@@ -1168,9 +1168,9 @@
         ]
       },
       {
-        "id": "cat_fio_10",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10",
+        "id": "cat_fsh_10",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10",
         "level": "3",
         "position": "2",
         "children_count": "5",
@@ -1184,9 +1184,9 @@
         ]
       },
       {
-        "id": "cat_fio_11",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_11",
+        "id": "cat_fsh_11",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_11",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -1200,9 +1200,9 @@
         ]
       },
       {
-        "id": "cat_fio_12",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_12",
+        "id": "cat_fsh_12",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_12",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -1216,9 +1216,9 @@
         ]
       },
       {
-        "id": "cat_fio_13",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_13",
+        "id": "cat_fsh_13",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_13",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -1232,9 +1232,9 @@
         ]
       },
       {
-        "id": "cat_fio_14",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_14",
+        "id": "cat_fsh_14",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_14",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -1248,9 +1248,9 @@
         ]
       },
       {
-        "id": "cat_fio_15",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_15",
+        "id": "cat_fsh_15",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_15",
         "level": "4",
         "position": "5",
         "children_count": "0",
@@ -1264,9 +1264,9 @@
         ]
       },
       {
-        "id": "cat_fio_16",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16",
+        "id": "cat_fsh_16",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16",
         "level": "3",
         "position": "3",
         "children_count": "5",
@@ -1280,9 +1280,9 @@
         ]
       },
       {
-        "id": "cat_fio_17",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_17",
+        "id": "cat_fsh_17",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_17",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -1296,9 +1296,9 @@
         ]
       },
       {
-        "id": "cat_fio_18",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_18",
+        "id": "cat_fsh_18",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_18",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -1312,9 +1312,9 @@
         ]
       },
       {
-        "id": "cat_fio_19",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_19",
+        "id": "cat_fsh_19",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_19",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -1328,9 +1328,9 @@
         ]
       },
       {
-        "id": "cat_fio_20",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_20",
+        "id": "cat_fsh_20",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_20",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -1344,9 +1344,9 @@
         ]
       },
       {
-        "id": "cat_fio_21",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_21",
+        "id": "cat_fsh_21",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_21",
         "level": "4",
         "position": "5",
         "children_count": "0",
@@ -1360,9 +1360,9 @@
         ]
       },
       {
-        "id": "cat_fio_22",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22",
+        "id": "cat_fsh_22",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22",
         "level": "3",
         "position": "4",
         "children_count": "4",
@@ -1376,9 +1376,9 @@
         ]
       },
       {
-        "id": "cat_fio_23",
-        "parentId": "cat_fio_22",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22\/cat_fio_23",
+        "id": "cat_fsh_23",
+        "parentId": "cat_fsh_22",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22\/cat_fsh_23",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -1392,9 +1392,9 @@
         ]
       },
       {
-        "id": "cat_fio_24",
-        "parentId": "cat_fio_22",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22\/cat_fio_24",
+        "id": "cat_fsh_24",
+        "parentId": "cat_fsh_22",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22\/cat_fsh_24",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -1408,9 +1408,9 @@
         ]
       },
       {
-        "id": "cat_fio_25",
-        "parentId": "cat_fio_22",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22\/cat_fio_25",
+        "id": "cat_fsh_25",
+        "parentId": "cat_fsh_22",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22\/cat_fsh_25",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -1424,9 +1424,9 @@
         ]
       },
       {
-        "id": "cat_fio_26",
-        "parentId": "cat_fio_22",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22\/cat_fio_26",
+        "id": "cat_fsh_26",
+        "parentId": "cat_fsh_22",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22\/cat_fsh_26",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -1440,9 +1440,9 @@
         ]
       },
       {
-        "id": "cat_fio_27",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27",
+        "id": "cat_fsh_27",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27",
         "level": "3",
         "position": "5",
         "children_count": "5",
@@ -1456,9 +1456,9 @@
         ]
       },
       {
-        "id": "cat_fio_28",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_28",
+        "id": "cat_fsh_28",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_28",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -1472,9 +1472,9 @@
         ]
       },
       {
-        "id": "cat_fio_29",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_29",
+        "id": "cat_fsh_29",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_29",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -1488,9 +1488,9 @@
         ]
       },
       {
-        "id": "cat_fio_30",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_30",
+        "id": "cat_fsh_30",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_30",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -1504,9 +1504,9 @@
         ]
       },
       {
-        "id": "cat_fio_31",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_31",
+        "id": "cat_fsh_31",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_31",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -1520,9 +1520,9 @@
         ]
       },
       {
-        "id": "cat_fio_32",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_32",
+        "id": "cat_fsh_32",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_32",
         "level": "4",
         "position": "5",
         "children_count": "0",
@@ -1536,9 +1536,9 @@
         ]
       },
       {
-        "id": "cat_fio_33",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_33",
+        "id": "cat_fsh_33",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_33",
         "level": "2",
         "position": "2",
         "children_count": "3",
@@ -1552,9 +1552,9 @@
         ]
       },
       {
-        "id": "cat_fio_34",
-        "parentId": "cat_fio_33",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_34",
+        "id": "cat_fsh_34",
+        "parentId": "cat_fsh_33",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_34",
         "level": "3",
         "position": "1",
         "children_count": "3",
@@ -1568,9 +1568,9 @@
         ]
       },
       {
-        "id": "cat_fio_35",
-        "parentId": "cat_fio_34",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_34\/cat_fio_35",
+        "id": "cat_fsh_35",
+        "parentId": "cat_fsh_34",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_34\/cat_fsh_35",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -1584,9 +1584,9 @@
         ]
       },
       {
-        "id": "cat_fio_36",
-        "parentId": "cat_fio_34",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_34\/cat_fio_36",
+        "id": "cat_fsh_36",
+        "parentId": "cat_fsh_34",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_34\/cat_fsh_36",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -1600,9 +1600,9 @@
         ]
       },
       {
-        "id": "cat_fio_37",
-        "parentId": "cat_fio_34",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_34\/cat_fio_37",
+        "id": "cat_fsh_37",
+        "parentId": "cat_fsh_34",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_34\/cat_fsh_37",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -1616,9 +1616,9 @@
         ]
       },
       {
-        "id": "cat_fio_38",
-        "parentId": "cat_fio_33",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_38",
+        "id": "cat_fsh_38",
+        "parentId": "cat_fsh_33",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_38",
         "level": "3",
         "position": "2",
         "children_count": "3",
@@ -1632,9 +1632,9 @@
         ]
       },
       {
-        "id": "cat_fio_39",
-        "parentId": "cat_fio_38",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_38\/cat_fio_39",
+        "id": "cat_fsh_39",
+        "parentId": "cat_fsh_38",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_38\/cat_fsh_39",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -1648,9 +1648,9 @@
         ]
       },
       {
-        "id": "cat_fio_40",
-        "parentId": "cat_fio_38",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_38\/cat_fio_40",
+        "id": "cat_fsh_40",
+        "parentId": "cat_fsh_38",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_38\/cat_fsh_40",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -1664,9 +1664,9 @@
         ]
       },
       {
-        "id": "cat_fio_41",
-        "parentId": "cat_fio_38",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_38\/cat_fio_41",
+        "id": "cat_fsh_41",
+        "parentId": "cat_fsh_38",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_38\/cat_fsh_41",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -1680,9 +1680,9 @@
         ]
       },
       {
-        "id": "cat_fio_42",
-        "parentId": "cat_fio_33",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_42",
+        "id": "cat_fsh_42",
+        "parentId": "cat_fsh_33",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_42",
         "level": "3",
         "position": "3",
         "children_count": "1",
@@ -1696,9 +1696,9 @@
         ]
       },
       {
-        "id": "cat_fio_43",
-        "parentId": "cat_fio_42",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_42\/cat_fio_43",
+        "id": "cat_fsh_43",
+        "parentId": "cat_fsh_42",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_42\/cat_fsh_43",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -1712,9 +1712,9 @@
         ]
       },
       {
-        "id": "cat_fio_44",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_44",
+        "id": "cat_fsh_44",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_44",
         "level": "2",
         "position": "3",
         "children_count": "5",
@@ -1728,9 +1728,9 @@
         ]
       },
       {
-        "id": "cat_fio_45",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_45",
+        "id": "cat_fsh_45",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_45",
         "level": "3",
         "position": "1",
         "children_count": "0",
@@ -1744,9 +1744,9 @@
         ]
       },
       {
-        "id": "cat_fio_46",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_46",
+        "id": "cat_fsh_46",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_46",
         "level": "3",
         "position": "2",
         "children_count": "0",
@@ -1760,9 +1760,9 @@
         ]
       },
       {
-        "id": "cat_fio_47",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_47",
+        "id": "cat_fsh_47",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_47",
         "level": "3",
         "position": "3",
         "children_count": "0",
@@ -1776,9 +1776,9 @@
         ]
       },
       {
-        "id": "cat_fio_48",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_48",
+        "id": "cat_fsh_48",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_48",
         "level": "3",
         "position": "4",
         "children_count": "0",
@@ -1792,9 +1792,9 @@
         ]
       },
       {
-        "id": "cat_fio_49",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_49",
+        "id": "cat_fsh_49",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_49",
         "level": "3",
         "position": "5",
         "children_count": "0",
@@ -1808,9 +1808,9 @@
         ]
       },
       {
-        "id": "cat_fio_50",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_50",
+        "id": "cat_fsh_50",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_50",
         "level": "2",
         "position": "4",
         "children_count": "3",
@@ -1824,9 +1824,9 @@
         ]
       },
       {
-        "id": "cat_fio_51",
-        "parentId": "cat_fio_50",
-        "path": "cat_fio_1\/cat_fio_50\/cat_fio_51",
+        "id": "cat_fsh_51",
+        "parentId": "cat_fsh_50",
+        "path": "cat_fsh_1\/cat_fsh_50\/cat_fsh_51",
         "level": "3",
         "position": "1",
         "children_count": "0",
@@ -1840,9 +1840,9 @@
         ]
       },
       {
-        "id": "cat_fio_52",
-        "parentId": "cat_fio_50",
-        "path": "cat_fio_1\/cat_fio_50\/cat_fio_52",
+        "id": "cat_fsh_52",
+        "parentId": "cat_fsh_50",
+        "path": "cat_fsh_1\/cat_fsh_50\/cat_fsh_52",
         "level": "3",
         "position": "2",
         "children_count": "0",
@@ -1856,9 +1856,9 @@
         ]
       },
       {
-        "id": "cat_fio_53",
-        "parentId": "cat_fio_50",
-        "path": "cat_fio_1\/cat_fio_50\/cat_fio_53",
+        "id": "cat_fsh_53",
+        "parentId": "cat_fsh_50",
+        "path": "cat_fsh_1\/cat_fsh_50\/cat_fsh_53",
         "level": "3",
         "position": "3",
         "children_count": "0",
@@ -1872,9 +1872,9 @@
         ]
       },
       {
-        "id": "cat_fio_54",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_54",
+        "id": "cat_fsh_54",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_54",
         "level": "2",
         "position": "5",
         "children_count": "5",
@@ -1888,9 +1888,9 @@
         ]
       },
       {
-        "id": "cat_fio_55",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_55",
+        "id": "cat_fsh_55",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_55",
         "level": "3",
         "position": "1",
         "children_count": "0",
@@ -1904,9 +1904,9 @@
         ]
       },
       {
-        "id": "cat_fio_56",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_56",
+        "id": "cat_fsh_56",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_56",
         "level": "3",
         "position": "2",
         "children_count": "0",
@@ -1920,9 +1920,9 @@
         ]
       },
       {
-        "id": "cat_fio_57",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_57",
+        "id": "cat_fsh_57",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_57",
         "level": "3",
         "position": "3",
         "children_count": "0",
@@ -1936,9 +1936,9 @@
         ]
       },
       {
-        "id": "cat_fio_58",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_58",
+        "id": "cat_fsh_58",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_58",
         "level": "3",
         "position": "4",
         "children_count": "0",
@@ -1952,9 +1952,9 @@
         ]
       },
       {
-        "id": "cat_fio_59",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_59",
+        "id": "cat_fsh_59",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_59",
         "level": "3",
         "position": "5",
         "children_count": "0",
@@ -1968,9 +1968,9 @@
         ]
       },
       {
-        "id": "cat_fio_60",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_60",
+        "id": "cat_fsh_60",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_60",
         "level": "2",
         "position": "6",
         "children_count": "3",
@@ -1984,9 +1984,9 @@
         ]
       },
       {
-        "id": "cat_fio_61",
-        "parentId": "cat_fio_60",
-        "path": "cat_fio_1\/cat_fio_60\/cat_fio_61",
+        "id": "cat_fsh_61",
+        "parentId": "cat_fsh_60",
+        "path": "cat_fsh_1\/cat_fsh_60\/cat_fsh_61",
         "level": "3",
         "position": "1",
         "children_count": "0",
@@ -2000,9 +2000,9 @@
         ]
       },
       {
-        "id": "cat_fio_62",
-        "parentId": "cat_fio_60",
-        "path": "cat_fio_1\/cat_fio_60\/cat_fio_62",
+        "id": "cat_fsh_62",
+        "parentId": "cat_fsh_60",
+        "path": "cat_fsh_1\/cat_fsh_60\/cat_fsh_62",
         "level": "3",
         "position": "2",
         "children_count": "0",
@@ -2016,9 +2016,9 @@
         ]
       },
       {
-        "id": "cat_fio_63",
-        "parentId": "cat_fio_60",
-        "path": "cat_fio_1\/cat_fio_60\/cat_fio_63",
+        "id": "cat_fsh_63",
+        "parentId": "cat_fsh_60",
+        "path": "cat_fsh_1\/cat_fsh_60\/cat_fsh_63",
         "level": "3",
         "position": "3",
         "children_count": "0",
@@ -2032,9 +2032,9 @@
         ]
       },
       {
-        "id": "cat_fio_64",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_64",
+        "id": "cat_fsh_64",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_64",
         "level": "2",
         "position": "7",
         "children_count": "0",
@@ -2053,21 +2053,21 @@
     "index_name": "gally_localized_catalog_fashion_de_category",
     "documents": [
       {
-        "id": "cat_fio_1",
-        "path": "cat_fio_1",
+        "id": "cat_fsh_1",
+        "path": "cat_fsh_1",
         "level": "1",
         "position": "1",
         "children_count": "7",
         "is_active": true,
         "is_displayed_in_autocomplete": true,
         "name": [
-          "Fiora Mode"
+          "Mode"
         ]
       },
       {
-        "id": "cat_fio_2",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_2",
+        "id": "cat_fsh_2",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_2",
         "level": "2",
         "position": "1",
         "children_count": "5",
@@ -2081,9 +2081,9 @@
         ]
       },
       {
-        "id": "cat_fio_3",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3",
+        "id": "cat_fsh_3",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3",
         "level": "3",
         "position": "1",
         "children_count": "6",
@@ -2097,9 +2097,9 @@
         ]
       },
       {
-        "id": "cat_fio_4",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_4",
+        "id": "cat_fsh_4",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_4",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -2113,9 +2113,9 @@
         ]
       },
       {
-        "id": "cat_fio_5",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_5",
+        "id": "cat_fsh_5",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_5",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -2129,9 +2129,9 @@
         ]
       },
       {
-        "id": "cat_fio_6",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_6",
+        "id": "cat_fsh_6",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_6",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -2145,9 +2145,9 @@
         ]
       },
       {
-        "id": "cat_fio_7",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_7",
+        "id": "cat_fsh_7",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_7",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -2161,9 +2161,9 @@
         ]
       },
       {
-        "id": "cat_fio_8",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_8",
+        "id": "cat_fsh_8",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_8",
         "level": "4",
         "position": "5",
         "children_count": "0",
@@ -2177,9 +2177,9 @@
         ]
       },
       {
-        "id": "cat_fio_9",
-        "parentId": "cat_fio_3",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_3\/cat_fio_9",
+        "id": "cat_fsh_9",
+        "parentId": "cat_fsh_3",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_3\/cat_fsh_9",
         "level": "4",
         "position": "6",
         "children_count": "0",
@@ -2193,9 +2193,9 @@
         ]
       },
       {
-        "id": "cat_fio_10",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10",
+        "id": "cat_fsh_10",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10",
         "level": "3",
         "position": "2",
         "children_count": "5",
@@ -2209,9 +2209,9 @@
         ]
       },
       {
-        "id": "cat_fio_11",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_11",
+        "id": "cat_fsh_11",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_11",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -2225,9 +2225,9 @@
         ]
       },
       {
-        "id": "cat_fio_12",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_12",
+        "id": "cat_fsh_12",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_12",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -2241,9 +2241,9 @@
         ]
       },
       {
-        "id": "cat_fio_13",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_13",
+        "id": "cat_fsh_13",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_13",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -2257,9 +2257,9 @@
         ]
       },
       {
-        "id": "cat_fio_14",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_14",
+        "id": "cat_fsh_14",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_14",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -2273,9 +2273,9 @@
         ]
       },
       {
-        "id": "cat_fio_15",
-        "parentId": "cat_fio_10",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_10\/cat_fio_15",
+        "id": "cat_fsh_15",
+        "parentId": "cat_fsh_10",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_10\/cat_fsh_15",
         "level": "4",
         "position": "5",
         "children_count": "0",
@@ -2289,9 +2289,9 @@
         ]
       },
       {
-        "id": "cat_fio_16",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16",
+        "id": "cat_fsh_16",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16",
         "level": "3",
         "position": "3",
         "children_count": "5",
@@ -2305,9 +2305,9 @@
         ]
       },
       {
-        "id": "cat_fio_17",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_17",
+        "id": "cat_fsh_17",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_17",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -2321,9 +2321,9 @@
         ]
       },
       {
-        "id": "cat_fio_18",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_18",
+        "id": "cat_fsh_18",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_18",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -2337,9 +2337,9 @@
         ]
       },
       {
-        "id": "cat_fio_19",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_19",
+        "id": "cat_fsh_19",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_19",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -2353,9 +2353,9 @@
         ]
       },
       {
-        "id": "cat_fio_20",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_20",
+        "id": "cat_fsh_20",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_20",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -2369,9 +2369,9 @@
         ]
       },
       {
-        "id": "cat_fio_21",
-        "parentId": "cat_fio_16",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_16\/cat_fio_21",
+        "id": "cat_fsh_21",
+        "parentId": "cat_fsh_16",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_16\/cat_fsh_21",
         "level": "4",
         "position": "5",
         "children_count": "0",
@@ -2385,9 +2385,9 @@
         ]
       },
       {
-        "id": "cat_fio_22",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22",
+        "id": "cat_fsh_22",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22",
         "level": "3",
         "position": "4",
         "children_count": "4",
@@ -2401,9 +2401,9 @@
         ]
       },
       {
-        "id": "cat_fio_23",
-        "parentId": "cat_fio_22",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22\/cat_fio_23",
+        "id": "cat_fsh_23",
+        "parentId": "cat_fsh_22",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22\/cat_fsh_23",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -2417,9 +2417,9 @@
         ]
       },
       {
-        "id": "cat_fio_24",
-        "parentId": "cat_fio_22",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22\/cat_fio_24",
+        "id": "cat_fsh_24",
+        "parentId": "cat_fsh_22",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22\/cat_fsh_24",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -2433,9 +2433,9 @@
         ]
       },
       {
-        "id": "cat_fio_25",
-        "parentId": "cat_fio_22",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22\/cat_fio_25",
+        "id": "cat_fsh_25",
+        "parentId": "cat_fsh_22",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22\/cat_fsh_25",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -2449,9 +2449,9 @@
         ]
       },
       {
-        "id": "cat_fio_26",
-        "parentId": "cat_fio_22",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_22\/cat_fio_26",
+        "id": "cat_fsh_26",
+        "parentId": "cat_fsh_22",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_22\/cat_fsh_26",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -2465,9 +2465,9 @@
         ]
       },
       {
-        "id": "cat_fio_27",
-        "parentId": "cat_fio_2",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27",
+        "id": "cat_fsh_27",
+        "parentId": "cat_fsh_2",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27",
         "level": "3",
         "position": "5",
         "children_count": "5",
@@ -2481,9 +2481,9 @@
         ]
       },
       {
-        "id": "cat_fio_28",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_28",
+        "id": "cat_fsh_28",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_28",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -2497,9 +2497,9 @@
         ]
       },
       {
-        "id": "cat_fio_29",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_29",
+        "id": "cat_fsh_29",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_29",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -2513,9 +2513,9 @@
         ]
       },
       {
-        "id": "cat_fio_30",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_30",
+        "id": "cat_fsh_30",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_30",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -2529,9 +2529,9 @@
         ]
       },
       {
-        "id": "cat_fio_31",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_31",
+        "id": "cat_fsh_31",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_31",
         "level": "4",
         "position": "4",
         "children_count": "0",
@@ -2545,9 +2545,9 @@
         ]
       },
       {
-        "id": "cat_fio_32",
-        "parentId": "cat_fio_27",
-        "path": "cat_fio_1\/cat_fio_2\/cat_fio_27\/cat_fio_32",
+        "id": "cat_fsh_32",
+        "parentId": "cat_fsh_27",
+        "path": "cat_fsh_1\/cat_fsh_2\/cat_fsh_27\/cat_fsh_32",
         "level": "4",
         "position": "5",
         "children_count": "0",
@@ -2561,9 +2561,9 @@
         ]
       },
       {
-        "id": "cat_fio_33",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_33",
+        "id": "cat_fsh_33",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_33",
         "level": "2",
         "position": "2",
         "children_count": "3",
@@ -2577,9 +2577,9 @@
         ]
       },
       {
-        "id": "cat_fio_34",
-        "parentId": "cat_fio_33",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_34",
+        "id": "cat_fsh_34",
+        "parentId": "cat_fsh_33",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_34",
         "level": "3",
         "position": "1",
         "children_count": "3",
@@ -2593,9 +2593,9 @@
         ]
       },
       {
-        "id": "cat_fio_35",
-        "parentId": "cat_fio_34",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_34\/cat_fio_35",
+        "id": "cat_fsh_35",
+        "parentId": "cat_fsh_34",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_34\/cat_fsh_35",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -2609,9 +2609,9 @@
         ]
       },
       {
-        "id": "cat_fio_36",
-        "parentId": "cat_fio_34",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_34\/cat_fio_36",
+        "id": "cat_fsh_36",
+        "parentId": "cat_fsh_34",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_34\/cat_fsh_36",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -2625,9 +2625,9 @@
         ]
       },
       {
-        "id": "cat_fio_37",
-        "parentId": "cat_fio_34",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_34\/cat_fio_37",
+        "id": "cat_fsh_37",
+        "parentId": "cat_fsh_34",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_34\/cat_fsh_37",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -2641,9 +2641,9 @@
         ]
       },
       {
-        "id": "cat_fio_38",
-        "parentId": "cat_fio_33",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_38",
+        "id": "cat_fsh_38",
+        "parentId": "cat_fsh_33",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_38",
         "level": "3",
         "position": "2",
         "children_count": "3",
@@ -2657,9 +2657,9 @@
         ]
       },
       {
-        "id": "cat_fio_39",
-        "parentId": "cat_fio_38",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_38\/cat_fio_39",
+        "id": "cat_fsh_39",
+        "parentId": "cat_fsh_38",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_38\/cat_fsh_39",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -2673,9 +2673,9 @@
         ]
       },
       {
-        "id": "cat_fio_40",
-        "parentId": "cat_fio_38",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_38\/cat_fio_40",
+        "id": "cat_fsh_40",
+        "parentId": "cat_fsh_38",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_38\/cat_fsh_40",
         "level": "4",
         "position": "2",
         "children_count": "0",
@@ -2689,9 +2689,9 @@
         ]
       },
       {
-        "id": "cat_fio_41",
-        "parentId": "cat_fio_38",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_38\/cat_fio_41",
+        "id": "cat_fsh_41",
+        "parentId": "cat_fsh_38",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_38\/cat_fsh_41",
         "level": "4",
         "position": "3",
         "children_count": "0",
@@ -2705,9 +2705,9 @@
         ]
       },
       {
-        "id": "cat_fio_42",
-        "parentId": "cat_fio_33",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_42",
+        "id": "cat_fsh_42",
+        "parentId": "cat_fsh_33",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_42",
         "level": "3",
         "position": "3",
         "children_count": "1",
@@ -2721,9 +2721,9 @@
         ]
       },
       {
-        "id": "cat_fio_43",
-        "parentId": "cat_fio_42",
-        "path": "cat_fio_1\/cat_fio_33\/cat_fio_42\/cat_fio_43",
+        "id": "cat_fsh_43",
+        "parentId": "cat_fsh_42",
+        "path": "cat_fsh_1\/cat_fsh_33\/cat_fsh_42\/cat_fsh_43",
         "level": "4",
         "position": "1",
         "children_count": "0",
@@ -2737,9 +2737,9 @@
         ]
       },
       {
-        "id": "cat_fio_44",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_44",
+        "id": "cat_fsh_44",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_44",
         "level": "2",
         "position": "3",
         "children_count": "5",
@@ -2753,9 +2753,9 @@
         ]
       },
       {
-        "id": "cat_fio_45",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_45",
+        "id": "cat_fsh_45",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_45",
         "level": "3",
         "position": "1",
         "children_count": "0",
@@ -2769,9 +2769,9 @@
         ]
       },
       {
-        "id": "cat_fio_46",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_46",
+        "id": "cat_fsh_46",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_46",
         "level": "3",
         "position": "2",
         "children_count": "0",
@@ -2785,9 +2785,9 @@
         ]
       },
       {
-        "id": "cat_fio_47",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_47",
+        "id": "cat_fsh_47",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_47",
         "level": "3",
         "position": "3",
         "children_count": "0",
@@ -2801,9 +2801,9 @@
         ]
       },
       {
-        "id": "cat_fio_48",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_48",
+        "id": "cat_fsh_48",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_48",
         "level": "3",
         "position": "4",
         "children_count": "0",
@@ -2817,9 +2817,9 @@
         ]
       },
       {
-        "id": "cat_fio_49",
-        "parentId": "cat_fio_44",
-        "path": "cat_fio_1\/cat_fio_44\/cat_fio_49",
+        "id": "cat_fsh_49",
+        "parentId": "cat_fsh_44",
+        "path": "cat_fsh_1\/cat_fsh_44\/cat_fsh_49",
         "level": "3",
         "position": "5",
         "children_count": "0",
@@ -2833,9 +2833,9 @@
         ]
       },
       {
-        "id": "cat_fio_50",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_50",
+        "id": "cat_fsh_50",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_50",
         "level": "2",
         "position": "4",
         "children_count": "3",
@@ -2849,9 +2849,9 @@
         ]
       },
       {
-        "id": "cat_fio_51",
-        "parentId": "cat_fio_50",
-        "path": "cat_fio_1\/cat_fio_50\/cat_fio_51",
+        "id": "cat_fsh_51",
+        "parentId": "cat_fsh_50",
+        "path": "cat_fsh_1\/cat_fsh_50\/cat_fsh_51",
         "level": "3",
         "position": "1",
         "children_count": "0",
@@ -2865,9 +2865,9 @@
         ]
       },
       {
-        "id": "cat_fio_52",
-        "parentId": "cat_fio_50",
-        "path": "cat_fio_1\/cat_fio_50\/cat_fio_52",
+        "id": "cat_fsh_52",
+        "parentId": "cat_fsh_50",
+        "path": "cat_fsh_1\/cat_fsh_50\/cat_fsh_52",
         "level": "3",
         "position": "2",
         "children_count": "0",
@@ -2881,9 +2881,9 @@
         ]
       },
       {
-        "id": "cat_fio_53",
-        "parentId": "cat_fio_50",
-        "path": "cat_fio_1\/cat_fio_50\/cat_fio_53",
+        "id": "cat_fsh_53",
+        "parentId": "cat_fsh_50",
+        "path": "cat_fsh_1\/cat_fsh_50\/cat_fsh_53",
         "level": "3",
         "position": "3",
         "children_count": "0",
@@ -2897,9 +2897,9 @@
         ]
       },
       {
-        "id": "cat_fio_54",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_54",
+        "id": "cat_fsh_54",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_54",
         "level": "2",
         "position": "5",
         "children_count": "5",
@@ -2913,9 +2913,9 @@
         ]
       },
       {
-        "id": "cat_fio_55",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_55",
+        "id": "cat_fsh_55",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_55",
         "level": "3",
         "position": "1",
         "children_count": "0",
@@ -2929,9 +2929,9 @@
         ]
       },
       {
-        "id": "cat_fio_56",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_56",
+        "id": "cat_fsh_56",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_56",
         "level": "3",
         "position": "2",
         "children_count": "0",
@@ -2945,9 +2945,9 @@
         ]
       },
       {
-        "id": "cat_fio_57",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_57",
+        "id": "cat_fsh_57",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_57",
         "level": "3",
         "position": "3",
         "children_count": "0",
@@ -2961,9 +2961,9 @@
         ]
       },
       {
-        "id": "cat_fio_58",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_58",
+        "id": "cat_fsh_58",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_58",
         "level": "3",
         "position": "4",
         "children_count": "0",
@@ -2977,9 +2977,9 @@
         ]
       },
       {
-        "id": "cat_fio_59",
-        "parentId": "cat_fio_54",
-        "path": "cat_fio_1\/cat_fio_54\/cat_fio_59",
+        "id": "cat_fsh_59",
+        "parentId": "cat_fsh_54",
+        "path": "cat_fsh_1\/cat_fsh_54\/cat_fsh_59",
         "level": "3",
         "position": "5",
         "children_count": "0",
@@ -2993,9 +2993,9 @@
         ]
       },
       {
-        "id": "cat_fio_60",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_60",
+        "id": "cat_fsh_60",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_60",
         "level": "2",
         "position": "6",
         "children_count": "3",
@@ -3009,9 +3009,9 @@
         ]
       },
       {
-        "id": "cat_fio_61",
-        "parentId": "cat_fio_60",
-        "path": "cat_fio_1\/cat_fio_60\/cat_fio_61",
+        "id": "cat_fsh_61",
+        "parentId": "cat_fsh_60",
+        "path": "cat_fsh_1\/cat_fsh_60\/cat_fsh_61",
         "level": "3",
         "position": "1",
         "children_count": "0",
@@ -3025,9 +3025,9 @@
         ]
       },
       {
-        "id": "cat_fio_62",
-        "parentId": "cat_fio_60",
-        "path": "cat_fio_1\/cat_fio_60\/cat_fio_62",
+        "id": "cat_fsh_62",
+        "parentId": "cat_fsh_60",
+        "path": "cat_fsh_1\/cat_fsh_60\/cat_fsh_62",
         "level": "3",
         "position": "2",
         "children_count": "0",
@@ -3041,9 +3041,9 @@
         ]
       },
       {
-        "id": "cat_fio_63",
-        "parentId": "cat_fio_60",
-        "path": "cat_fio_1\/cat_fio_60\/cat_fio_63",
+        "id": "cat_fsh_63",
+        "parentId": "cat_fsh_60",
+        "path": "cat_fsh_1\/cat_fsh_60\/cat_fsh_63",
         "level": "3",
         "position": "3",
         "children_count": "0",
@@ -3057,9 +3057,9 @@
         ]
       },
       {
-        "id": "cat_fio_64",
-        "parentId": "cat_fio_1",
-        "path": "cat_fio_1\/cat_fio_64",
+        "id": "cat_fsh_64",
+        "parentId": "cat_fsh_1",
+        "path": "cat_fsh_1\/cat_fsh_64",
         "level": "2",
         "position": "7",
         "children_count": "0",

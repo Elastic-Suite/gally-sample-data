@@ -8,9 +8,9 @@
 
 | Boutique | Guide de démo | Démo en |
 |---|---|---|
-| Le livre & le lièvre | [`demo-papershop.md`](demo-papershop.md) | français (`papershop_fr`) |
-| Toolbox Bricolage | [`demo-toolbox.md`](demo-toolbox.md) | français (`toolbox_fr`) |
-| Fiora Fashion | [`demo-fashion.md`](demo-fashion.md) | français (`fashion_fr`) |
+| Stationery | [`demo-papershop.md`](demo-papershop.md) | français (`papershop_fr`) |
+| Hardware | [`demo-toolbox.md`](demo-toolbox.md) | français (`toolbox_fr`) |
+| Fashion | [`demo-fashion.md`](demo-fashion.md) | français (`fashion_fr`) |
 | Venia | [`demo-default.md`](demo-default.md) | anglais (`com_en`) |
 
 - **Besoin des faits sur une boutique ?** Utilisez sa fiche ci-dessous : produits, catégories, SKU,
@@ -18,9 +18,9 @@
 
 | Boutique | Fiche | Point fort |
 |---|---|---|
-| Toolbox Bricolage | [`catalog-toolbox.md`](catalog-toolbox.md) | les catalogues techniques, le filtrage par spécification, une catégorie qui se remplit toute seule |
-| Fiora Fashion | [`catalog-fashion.md`](catalog-fashion.md) | les variantes, les promotions, l'éditorial lié aux produits |
-| Le livre & le lièvre | [`catalog-papershop.md`](catalog-papershop.md) | les assortiments hétérogènes, une large fourchette de prix, une catégorie qui se remplit toute seule |
+| Hardware | [`catalog-toolbox.md`](catalog-toolbox.md) | les catalogues techniques, le filtrage par spécification, une catégorie qui se remplit toute seule |
+| Fashion | [`catalog-fashion.md`](catalog-fashion.md) | les variantes, les promotions, l'éditorial lié aux produits |
+| Stationery | [`catalog-papershop.md`](catalog-papershop.md) | les assortiments hétérogènes, une large fourchette de prix, une catégorie qui se remplit toute seule |
 | Venia & Luma | [`catalog-default.md`](catalog-default.md) | le comportement de recherche lui-même - synonymes, règles de tri, recherche vectorielle |
 
 ## Quelle boutique montre quoi
@@ -28,7 +28,7 @@
 À lire dans l'autre sens quand un client demande quelque chose de précis : trouvez la ligne, ouvrez
 cette boutique.
 
-| Ce que vous voulez montrer | Toolbox | Fiora | Le livre | Venia |
+| Ce que vous voulez montrer | Hardware | Fashion | Stationery | Venia |
 |---|:---:|:---:|:---:|:---:|
 | Une règle de tri que le marchand a posée sur une recherche | oui | oui | oui | oui |
 | Une deuxième règle, désactivée, à activer en direct | oui | oui | oui | - |

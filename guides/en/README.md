@@ -8,9 +8,9 @@
 
 | Shop | Demo guide | Demo in |
 |---|---|---|
-| Le livre & le lièvre | [`demo-papershop.md`](demo-papershop.md) | French (`papershop_fr`) |
-| Toolbox Bricolage | [`demo-toolbox.md`](demo-toolbox.md) | French (`toolbox_fr`) |
-| Fiora Fashion | [`demo-fashion.md`](demo-fashion.md) | French (`fashion_fr`) |
+| Stationery | [`demo-papershop.md`](demo-papershop.md) | French (`papershop_fr`) |
+| Hardware | [`demo-toolbox.md`](demo-toolbox.md) | French (`toolbox_fr`) |
+| Fashion | [`demo-fashion.md`](demo-fashion.md) | French (`fashion_fr`) |
 | Venia | [`demo-default.md`](demo-default.md) | English (`com_en`) |
 
 - **Need the facts about a shop?** Use its data sheet below: products, categories, SKUs, searches
@@ -18,9 +18,9 @@
 
 | Shop | Data sheet | Strong on |
 |---|---|---|
-| Toolbox Bricolage | [`catalog-toolbox.md`](catalog-toolbox.md) | technical catalogues, filtering by specification, a self-filling category |
-| Fiora Fashion | [`catalog-fashion.md`](catalog-fashion.md) | variants, promotions, editorial tied to products |
-| Le livre & le lièvre | [`catalog-papershop.md`](catalog-papershop.md) | mixed assortments, a wide price range, a self-filling category |
+| Hardware | [`catalog-toolbox.md`](catalog-toolbox.md) | technical catalogues, filtering by specification, a self-filling category |
+| Fashion | [`catalog-fashion.md`](catalog-fashion.md) | variants, promotions, editorial tied to products |
+| Stationery | [`catalog-papershop.md`](catalog-papershop.md) | mixed assortments, a wide price range, a self-filling category |
 | Venia & Luma | [`catalog-default.md`](catalog-default.md) | search behaviour itself - synonyms, ranking rules, vector search |
 
 ## Which shop shows what
@@ -28,7 +28,7 @@
 Read it the other way round when a customer asks for something specific: find the row, open that
 shop.
 
-| What you want to show | Toolbox | Fiora | Le livre | Venia |
+| What you want to show | Hardware | Fashion | Stationery | Venia |
 |---|:---:|:---:|:---:|:---:|
 | A ranking rule the merchant set on a search | yes | yes | yes | yes |
 | A second rule, switched off, to turn on live | yes | yes | yes | - |

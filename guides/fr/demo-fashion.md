@@ -1,6 +1,6 @@
 [English](../en/demo-fashion.md)
 
-# Guide de démo Gally - Fiora Fashion
+# Guide de démo Gally - Mode
 
 > Script de démo. Pour les faits et chiffres de cette boutique, voir [`catalog-fashion.md`](catalog-fashion.md).
 
@@ -12,7 +12,7 @@ fait quelque chose dans le back office, on recharge la boutique, et on montre ce
   sans rien faire ?"
 - **Il vous faut :** des notions de base de Gally (ce que sont un catalogue, une facette, un boost)
   et une pile locale avec les données d'exemple chargées.
-- **Boutique utilisée :** Fiora Fashion (`fashion_fr`) : vêtements femme et homme, chaussures,
+- **Boutique utilisée :** Mode (`fashion_fr`), la boutique française du catalogue Fashion : vêtements femme et homme, chaussures,
   sport, accessoires et bijoux, en français. Ses chiffres et références sont dans
   [`catalog-fashion.md`](catalog-fashion.md).
 - **Durée :** environ 30 minutes, ou 20 sans la partie 3 **(estimation)**.
@@ -38,9 +38,13 @@ Le guide a quatre parties :
    pixels** : plus étroite, le popup de recherche passe en onglets (Produits, Blog, Suggestions) et
    ne montre que l'onglet Produits tant qu'on n'en clique pas un autre.
 4. Vérifiez l'état de départ dans la boutique :
-   - chercher `futal` - **0 résultat**
+   - chercher `stiletto` - **0 résultat**
    - chercher `réveillon` - **0 résultat**
    - la rangée "Notre sélection" de la page d'accueil commence par Robe longue drapée en jersey Muse
+
+   Dans le back office, les cinq éléments "Demo fsh 2.x" sont livrés désactivés : deux dans
+   [Recherche > Thésaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20fsh), un dans [Merchandising > Boosts](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20fsh), deux dans
+   [Recommandations automatiques](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20fsh).
 
    Si l'un de ces points diffère, une démo précédente n'a pas été annulée. Passez d'abord par
    [Remise à zéro](#remise-à-zéro).
@@ -76,18 +80,18 @@ office peut changer l'un et pas l'autre.
 | Étape | Où | Action | Ce que voit le public |
 |---|---|---|---|
 | [1](#partie-1---le-back-office) | back office | faire le tour des menus | où se trouve chaque réglage |
-| [2.1](#21-créer-un-synonyme) | back office | créer un synonyme | 0 résultat devient 36 |
-| [2.2](#22-créer-une-expansion) | back office | créer une expansion | 0 résultat devient 28 pièces de soirée |
+| [2.1](#21-activer-un-synonyme-préparé) | back office | activer un synonyme préparé | 0 résultat devient 4 |
+| [2.2](#22-activer-une-expansion-préparée) | back office | activer une expansion préparée | 0 résultat devient 28 pièces de soirée |
 | [2.3](#23-répondre-aux-recherches-que-personne-na-prévues) | back office | activer la recherche vectorielle sans résultat | des phrases courtes trouvent lunettes, tenue de yoga, sandales |
-| [2.4](#24-activer-un-boost-préparé) | back office | activer un boost préparé | une marque prend la tête |
-| [2.5](#25-créer-un-boost) | back office | créer un boost | les nouveautés prennent la tête |
+| [2.4](#24-activer-un-boost-préparé) | back office | activer un boost préparé | le cuir passe devant, étiqueté |
+| [2.5](#25-activer-un-boost-nouveautés-préparé) | back office | activer un boost préparé sur les nouveautés | les nouveautés prennent la tête |
 | [2.6](#26-épingler-un-produit-sur-la-page-daccueil) | back office | épingler un produit | la page d'accueil change |
 | [2.7](#27-changer-le-tri-par-défaut-dune-catégorie) | back office | changer le tri par défaut d'une catégorie | la catégorie s'ouvre par prix |
 | [2.8](#28-forcer-une-facette-et-la-mettre-en-premier) | back office | forcer une facette et la déplacer | un filtre masqué apparaît en premier |
 | [2.9](#29-ajouter-un-attribut-à-la-barre-de-recherche) | back office | ajouter un attribut à l'autocomplétion | une nouvelle section dans la barre de recherche |
 | [2.10](#210-rendre-une-catégorie-virtuelle) | back office | rendre une catégorie virtuelle | une catégorie vide reçoit 36 produits |
-| [2.11](#211-créer-des-produits-associés-pour-toute-une-catégorie) | back office | créer des produits associés pour une catégorie | chaque collant en montre d'autres |
-| [2.12](#212-créer-un-cross-sell-pour-le-panier) | back office | créer un cross-sell entre catégories | toute cape suggère des chapeaux |
+| [2.11](#211-activer-des-produits-associés-préparés-pour-toute-une-catégorie) | back office | activer une règle de produits associés préparée pour une catégorie | chaque collant en montre d'autres |
+| [2.12](#212-activer-un-cross-sell-préparé-pour-le-panier) | back office | activer un cross-sell préparé entre catégories | toute cape suggère des chapeaux |
 | [3.1](#31-des-filtres-qui-suivent-la-catégorie) | boutique | ouvrir quatre catégories | des filtres différents dans chacune, sans réglage |
 | [3.2](#32-des-compteurs-qui-restent-complets) | boutique | cocher une marque | des compteurs qui restent complets |
 | [3.3](#33-fautes-de-frappe-et-mots-qui-se-prononcent-pareil) | boutique | chercher avec des fautes | les bons produits malgré tout |
@@ -103,31 +107,32 @@ office peut changer l'un et pas l'autre.
 Environ 3 minutes, back office seulement. Ne changez rien encore : nommez chaque zone, et dites
 quelle étape de la partie 2 l'utilisera.
 
-1. **Analyse** - ce que font les acheteurs dans la boutique : **Résultats** et **Utilisation de la
-   recherche**. On y revient en partie 4.
+1. **Analyse** - ce que font les acheteurs dans la boutique : [**Résultats**](https://demo.gally.dev/admin/analyze/results) et [**Utilisation de la
+   recherche**](https://demo.gally.dev/admin/analyze/search_usage). On y revient en partie 4.
 2. **Merchandising** - ce que voit l'acheteur, et dans quel ordre :
-   - **Catégories** : l'arbre des catégories, l'ordre des produits, le tri par défaut, et les
+   - [**Catégories**](https://demo.gally.dev/admin/merchandize/categories) : l'arbre des catégories, l'ordre des produits, le tri par défaut, et les
      catégories construites par une règle (étapes 2.6, 2.7, 2.10).
-   - **Recommandations** : produits associés et suggestions du panier (étapes 2.11, 2.12).
-   - **Boosts** : des règles qui remontent certains produits dans les résultats de recherche
+   - [**Recommandations**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid) : produits associés et suggestions du panier (étapes 2.11, 2.12).
+   - [**Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid) : des règles qui remontent certains produits dans les résultats de recherche
      (étapes 2.4, 2.5).
 3. **Recherche** - comment une recherche est comprise et filtrée :
-   - **Configuration > Attributs** : la page **Attributs recherchables**, combien compte chaque attribut dans
+   - [**Configuration > Attributs**](https://demo.gally.dev/admin/search/configuration/attributes) : la page **Attributs recherchables**, combien compte chaque attribut dans
      une recherche, et comment son texte est lu (encadré de l'étape 2.9).
-   - **Facettes** : quels filtres s'affichent, dans quelle catégorie, dans quel ordre (étape 2.8).
-   - **Thésaurus** : synonymes et expansions (étapes 2.1, 2.2).
-   - **Recherche vectorielle** : quels attributs alimentent la recherche vectorielle (encadré de
+   - [**Facettes**](https://demo.gally.dev/admin/search/facets) : quels filtres s'affichent, dans quelle catégorie, dans quel ordre (étape 2.8).
+   - [**Thésaurus**](https://demo.gally.dev/admin/search/thesaurus/grid) : synonymes et expansions (étapes 2.1, 2.2).
+   - [**Recherche vectorielle**](https://demo.gally.dev/admin/search/vector) : quels attributs alimentent la recherche vectorielle (encadré de
      l'étape 2.3).
 4. **Paramètres** - le comportement de toute la boutique :
-   - **Attributs** : quels attributs sont recherchables, triables, ou affichés dans
+   - [**Attributs**](https://demo.gally.dev/admin/settings/attributes) : quels attributs sont recherchables, triables, ou affichés dans
      l'autocomplete (étape 2.9, encadré de l'étape 2.7).
-   - **Configurations** : la recherche vectorielle en cas d'absence de résultat (étape 2.3), et
+   - [**Configurations**](https://demo.gally.dev/admin/settings/configurations) : la recherche vectorielle en cas d'absence de résultat (étape 2.3), et
      les réglages de pertinence de l'étape 3.3.
 
 Il n'y a pas de sélecteur de catalogue pour tout le back office : chaque écran a le sien. Il
 s'appelle **Choisir un catalogue** sur Catégories et Utilisation de la recherche,
 **La configuration s'applique à:** sur Configurations, et **Catalogue localisé** sur Résultats.
-Ici, choisissez toujours Fiora Fashion, en français.
+Ici, choisissez toujours Fashion, en français ("Fashion - Mode (fr)"
+dans une liste de catalogues localisés).
 
 ---
 
@@ -141,7 +146,7 @@ Chaque étape suit le même schéma :
 
 N'annulez pas le changement : l'étape suivante s'appuie dessus.
 
-### 2.1 Créer un synonyme
+### 2.1 Activer un synonyme préparé
 
 > [!NOTE]
 > 💡 **En bref**
@@ -151,18 +156,18 @@ N'annulez pas le changement : l'étape suivante s'appuie dessus.
 > - **L'impact :** Moins de recherches sans résultat, sans toucher aux données produit.
 > - **À dire :** "Vos clients ne parlent pas la langue de votre catalogue. Un synonyme, et l'impasse devient une vente."
 
-1. **Avant :** cherchez `futal` - **0 résultat**. Les acheteurs disent futal, le catalogue dit
-   pantalon. Les deux mots désignent les mêmes pantalons.
-2. **Back office :** allez dans **Recherche > Thésaurus**, cliquez **Créer thésaurus**.
-3. Remplissez :
-   - Nom : "Demo futal", Actif : oui
-   - Type de contexte : **Catalog localisé**, puis Catalogue(s) localisé(s) : Fiora Français
+1. **Avant :** cherchez `stiletto` - **0 résultat**. Les acheteuses disent stiletto, le catalogue
+   dit talon aiguille. Les deux mots désignent les mêmes chaussures.
+2. **Back office :** ouvrez [**Recherche > Thésaurus**](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20fsh%202.1). Ouvrez **"Demo fsh 2.1 fr: stiletto = talon aiguille"**. Il
+   est livré désactivé. Il est réglé ainsi :
+   - Type de contexte : **Catalog localisé**, Catalogue(s) localisé(s) : Mode (fr)
    - Type de thésaurus : **Synonyme**
-   - Synonymes : `futal`, `pantalon`
-4. Cliquez **Créer**.
-5. **Après :** cherchez `futal` - **36 résultats**, les pantalons : Tregging pantalon-legging
-   Hybrid, Pantalon palazzo fluide Liberté, Pantalon velours côtelé Automnal, et d'autres.
-6. Cherchez `pantalon` - les mêmes 36, dans le même ordre.
+   - Synonymes : `stiletto`, `talon aiguille`
+3. Cochez **Actif**. Enregistrez.
+4. **Après :** cherchez `stiletto` - **4 résultats**, les talons aiguilles : Mule à talon aiguille
+   satin Soirée, Bottine chaussette stretch Moderne, Escarpin classique cuir noir Diva 85, Escarpin
+   rouge verni Passion.
+5. Cherchez `talon aiguille` - les mêmes 4, dans le même ordre.
 
 **À souligner :**
 
@@ -177,7 +182,7 @@ N'annulez pas le changement : l'étape suivante s'appuie dessus.
 - Le thésaurus compare le mot exact. Gardez des mots simples : `cache-nez`, avec son trait
   d'union, n'a pas ramené `écharpe` lors d'un test.
 
-### 2.2 Créer une expansion
+### 2.2 Activer une expansion préparée
 
 > [!NOTE]
 > 💡 **En bref**
@@ -188,15 +193,14 @@ N'annulez pas le changement : l'étape suivante s'appuie dessus.
 > - **À dire :** "Vous décidez ce qu'un mot large veut dire chez vous. Un terme, et toute une saison répond."
 
 1. **Avant :** cherchez `réveillon` - **0 résultat**.
-2. **Back office :** **Recherche > Thésaurus**, cliquez **Créer thésaurus**.
-3. Remplissez :
-   - Nom : "Demo réveillon", Actif : oui
-   - Type de contexte : Catalog localisé, puis Catalogue(s) localisé(s) : Fiora Français
+2. **Back office :** ouvrez [**Recherche > Thésaurus**](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20fsh%202.2). Ouvrez **"Demo fsh 2.2 fr: réveillon + soirée, sequins, ..."**. Il
+   est livré désactivé. Il est réglé ainsi :
+   - Type de contexte : **Catalog localisé**, Catalogue(s) localisé(s) : Mode (fr)
    - Type de thésaurus : **Expansion**
    - Terme de référence : `réveillon`
    - Termes étendus : `soirée`, `sequins`, `paillettes`, `fourreau`, `taffetas`
-4. Cliquez **Créer**.
-5. **Après :** cherchez `réveillon` - **28 résultats**, les pièces de soirée en tête : Robe
+3. Cochez **Actif**. Enregistrez.
+4. **Après :** cherchez `réveillon` - **28 résultats**, les pièces de soirée en tête : Robe
    bustier taffetas Opéra, Escarpin pailleté Sparkle, Robe fourreau pailletée Midnight, puis d'autres robes de soirée,
    une mule en satin et une pochette plus bas.
 
@@ -206,7 +210,7 @@ fait ramener à un mot large les mots plus précis.
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> Dans **Merchandising > Catégories**, une catégorie a **Nom de la catégorie cherchable**.
+> Dans [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories), une catégorie a **Nom de la catégorie cherchable**.
 > Aujourd'hui `maroquinerie` ne trouve rien, alors que le rayon Sacs & Maroquinerie existe. Avec ce
 > réglage et une réindexation, le nom de la catégorie deviendrait un mot de recherche et les sacs
 > et portefeuilles reviendraient.
@@ -223,8 +227,8 @@ fait ramener à un mot large les mots plus précis.
 
 1. **Avant :** cherchez `lunettes soleil femme` - **0 résultat**. Pareil pour `tenue yoga` et
    `sandales plage`.
-2. **Back office :** allez dans **Paramètres > Configurations**, onglet **Recherche vectorielle**.
-3. Dans **La configuration s'applique à:**, choisissez Fiora Français.
+2. **Back office :** allez dans [**Paramètres > Configurations**](https://demo.gally.dev/admin/settings/configurations/vector_search), onglet **Recherche vectorielle**.
+3. Dans **La configuration s'applique à:**, choisissez Mode.
 4. Activez **Utiliser en cas d'absence de résultat**. Cliquez **Enregistrer**.
 5. **Après :**
    - `lunettes soleil femme` - trois paires de lunettes de soleil en tête
@@ -238,14 +242,14 @@ thésaurus couvre les mots qu'on attend ; ceci couvre ceux auxquels on n'a pas p
 
 - N'utilisez que ces trois phrases. Les phrases avec "chaussures" ramènent d'abord des chaussettes,
   et `tenue de plage` ramène un portefeuille.
-- Le compteur affiche environ 100 produits, quelle que soit la phrase : c'est la **Valeur K** du même
-  formulaire, pas un nombre de produits pertinents. Parlez de la première ligne, pas du nombre.
+- Le compteur affiche 237 produits, quelle que soit la phrase (mesuré le 2026-12-11) : ce n'est
+  pas un nombre de produits pertinents. Parlez de la première ligne, pas du nombre.
 - À partir d'ici, aucune recherche n'affiche "0 résultat". Toutes les étapes qui partent de 0
   viennent avant celle-ci.
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> Dans **Recherche > Recherche vectorielle**, les colonnes **Vectorisable** et
+> Dans [**Recherche > Recherche vectorielle**](https://demo.gally.dev/admin/search/vector), les colonnes **Vectorisable** et
 > **Prompt** choisissent quels attributs alimentent la recherche vectorielle, et le texte que Gally
 > construit à partir d'eux. Ne cochez rien : une case est enregistrée tout de suite.
 
@@ -254,26 +258,32 @@ thésaurus couvre les mots qu'on attend ; ceci couvre ceux auxquels on n'a pas p
 > [!NOTE]
 > 💡 **En bref**
 >
-> - **Le problème :** Une campagne ou un accord avec une marque demande de mettre certains produits en avant, à une date donnée.
+> - **Le problème :** Une campagne, comme une semaine du cuir, demande de mettre certains produits en avant, à une date donnée.
 > - **Ce que ça fait :** Une règle de boost préparée à l'avance, activée d'un clic.
 > - **L'impact :** Les campagnes démarrent et s'arrêtent à l'heure, sans retravail.
 > - **À dire :** "Préparez votre campagne à l'avance, activez-la le jour J, coupez-la après."
 
-1. **Avant :** cherchez `cuir` - 100 produits, un seul article LuxeLine dans les huit premiers.
-2. **Back office :** **Merchandising > Boosts**. Ouvrez **"LuxeLine en tête"**. Il est livré
+1. **Avant :** cherchez `pochette` - 12 produits, cuir et non-cuir mélangés : la Pochette perlée
+   brodée Maharani en 1re place, la Pochette transparente en PVC Summer en 3e. Les articles en cuir
+   portent l'étiquette **Cuir** en haut à droite de la photo.
+2. **Back office :** [**Merchandising > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20fsh%202.4). Ouvrez **"Demo fsh 2.4: leather first"**. Il est livré
    désactivé.
 3. Cochez **Actif**. Enregistrer.
-4. **Après :** cherchez `cuir` - les sept premiers sont tous LuxeLine : pochettes, portefeuilles,
-   une trousse.
-5. Cherchez `portefeuille` - les cinq portefeuilles LuxeLine passent des places 4-8 aux places
-   1-5.
+4. **Après :** cherchez `pochette` - les cinq pochettes en cuir prennent les places 1 à 5 :
+   Minaudière, Lettre, Festival, Travel Wallet, Wild. Les pochettes perlée, en PVC et en satin
+   passent 6e à 8e.
+5. Cherchez `bottine` - la Bottine chaussette stretch Moderne, la seule sans cuir, passe de la 1re
+   à la dernière place.
 
 **À souligner :** une règle peut attendre, désactivée ou datée, et passer en ligne au bon moment.
+L'étiquette et la règle lisent le même attribut, Cuir : ce que le boost pousse se voit sur la
+photo. Le boost s'ajoute à la pertinence, il ne la remplace pas : la Ballerine pliable voyage
+Travel, en cuir, reste 9e sur `pochette`, car seule sa description parle de pochette.
 
-**Attention :** utilisez `cuir` ou `portefeuille`. Sur `robe`, `jupe` ou `lunettes` rien ne
-change - aucun produit LuxeLine.
+**Attention :** utilisez `pochette` ou `bottine`. Sur `sac`, presque tout est déjà en cuir : rien
+ne bouge à l'œil.
 
-### 2.5 Créer un boost
+### 2.5 Activer un boost nouveautés préparé
 
 > [!NOTE]
 > 💡 **En bref**
@@ -285,24 +295,22 @@ change - aucun produit LuxeLine.
 
 1. **Avant :** cherchez `jean`. Jean bio regular Natural, avec le badge "Nouveau", est 4e. Jean
    slim brut selvedge Premium, nouveau lui aussi, est 16e.
-2. **Back office :** allez dans **Merchandising > Boosts**, cliquez **Créer boost**.
-3. Remplissez :
-   - Nom : "Demo nouveautés", Actif : oui
-   - Catalogue(s) localisé(s) : Fiora Français
+2. **Back office :** ouvrez [**Merchandising > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20fsh%202.5). Ouvrez **"Demo fsh 2.5: new products first"**. Il
+   est livré désactivé. Il est réglé ainsi :
+   - Catalogue(s) localisé(s) : Mode (fr), Fashion (en), Mode (de)
    - Type de requête : **Search result**, Tous les termes de recherches
-   - Règle virtuelle : **Ajouter une condition > Condition attribut**, **Nouveauté** est égal
-     **vrai**
+   - Règle virtuelle : **Nouveauté** est égal **vrai**
    - Modèle : **Constante**, Valeur du boost (%) : 100
-4. Cliquez **Créer**.
-5. **Après :** cherchez `jean` - les deux jeans nouveaux sont 1er et 2e.
-6. Cherchez `veste` - Veste Shacket passe de la 13e place à la 1re.
+3. Cochez **Actif**. Enregistrez.
+4. **Après :** cherchez `jean` - les deux jeans nouveaux sont 1er et 2e.
+5. Cherchez `veste` - Veste Shacket passe de la 13e place à la 1re.
 
 **À souligner :**
 
-- La boutique a déjà une règle de promotions ("Promotions en tête") sur les robes. Celle-ci
+- La boutique a déjà une règle de promotions ("fsh: sale items first in Dresses & Jumpsuits") sur les robes. Celle-ci
   remonte les nouveautés - une règle de plus, sur un autre attribut.
-- Le formulaire a un bloc **Preview** : choisissez le catalogue localisé et un terme de recherche,
-  puis cliquez **Prévisualiser** pour vérifier la règle avant de l'enregistrer.
+- La page d'édition a un bloc **Preview** : choisissez le catalogue localisé et un terme de recherche,
+  puis cliquez **Prévisualiser** pour vérifier une règle avant de l'enregistrer.
 - Les boosts s'additionnent. Le boost LuxeLine de l'étape 2.4 est toujours actif : un nouveau
   produit LuxeLine reçoit les deux. Cherchez à nouveau `cuir` - Ceinture boucle dorée et Montre
   Rose, nouvelles et LuxeLine, sont maintenant 1re et 2e, puis trois chaussures Fiora nouvelles,
@@ -320,14 +328,14 @@ change - aucun produit LuxeLine.
 
 1. **Avant :** la rangée "Notre sélection" de la page d'accueil montre Robe longue drapée en jersey
    Muse, Robe cocktail en dentelle Guipure Sublime, Robe de soirée bustier en taffetas Opéra.
-2. **Back office :** allez dans **Merchandising > Catégories**.
-3. Dans **Choisir un catalogue**, prenez Fiora Fashion ; dans **Choisir une langue**, prenez
+2. **Back office :** allez dans [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories).
+3. Dans **Choisir un catalogue**, prenez Fashion ; dans **Choisir une langue**, prenez
    la langue française.
-4. Sélectionnez la **catégorie de tête** de l'arbre, **Fiora Mode**.
+4. Sélectionnez la **catégorie de tête** de l'arbre, **Mode**.
 5. Vérifiez que **Tri par défaut** est **Position**. Sinon l'épinglage est refusé.
    L'épingle vaut pour toutes les langues de la boutique.
 6. Dans la liste des produits, trouvez **Basket minimaliste en cuir blanc Essential**
-   (`FIO-CHA-BA-001`).
+   (`FSH-CHA-BA-001`).
 7. Cliquez **Épingler** et placez-la en premier. Cliquez **Enregistrer**.
 8. **Après :** rechargez la page d'accueil. La basket ouvre la rangée "Notre sélection", avec son
    badge "Nouveau".
@@ -345,16 +353,16 @@ Le marchand décide de ce qui accueille l'acheteur.
 > - **L'impact :** Chaque catégorie s'ouvre sur ce qui la vend le mieux.
 > - **À dire :** "Chaque catégorie s'ouvre triée comme ses acheteurs achètent."
 
-1. **Avant :** ouvrez [Accessoires & Bijoux > Bijoux](https://demo.gally.dev/example/fashion_fr/category/cat_fio_58) (16 produits). Collier rivière Éternité
+1. **Avant :** ouvrez [Accessoires & Bijoux > Bijoux](https://demo.gally.dev/example/fashion_fr/category/cat_fsh_58) (16 produits). Collier rivière Éternité
    (89,90 €) est premier.
-2. **Back office :** **Merchandising > Catégories**, sélectionnez **Fiora Mode > Accessoires & Bijoux > Bijoux**.
-3. Passez **Tri par défaut** à **Price**. Enregistrer.
+2. **Back office :** [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories), sélectionnez **Mode > Accessoires & Bijoux > Bijoux**.
+3. Passez **Tri par défaut** à **Price**. Enregistrer. Si le premier enregistrement renvoie une erreur, enregistrez à nouveau.
 4. **Après :** rechargez la boutique avec **F5**. Bijoux s'ouvre du moins cher au plus cher :
    Chaîne de cheville Summer à 15,90 €, et les boucles puces diamant à 199,90 € en dernier.
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> Dans **Paramètres**, onglet **Attributs**, la colonne **Triable** fait d'un
+> Dans [**Paramètres**, onglet **Attributs**](https://demo.gally.dev/admin/settings/attributes), la colonne **Triable** fait d'un
 > attribut une option de tri dans la boutique, par exemple **Poids**, le poids d'un produit, dans
 > **Sacs & Maroquinerie** : du porte-cartes Eco Card à la valise cabine Jet.
 > L'option apparaîtrait tout de suite, mais le tri ne marcherait qu'après une réindexation.
@@ -369,12 +377,12 @@ Le marchand décide de ce qui accueille l'acheteur.
 > - **L'impact :** Le marchand met en avant le filtre qui vend la marque ou aide l'acheteur à choisir.
 > - **À dire :** "Gally choisit les filtres tout seul. Vous pouvez quand même imposer celui qui compte pour vous, en tête."
 
-1. **Avant :** ouvrez [Accessoires & Bijoux](https://demo.gally.dev/example/fashion_fr/category/cat_fio_54). Pas de filtre "Couleur" : seuls 28 des 52
+1. **Avant :** ouvrez [Accessoires & Bijoux](https://demo.gally.dev/example/fashion_fr/category/cat_fsh_54). Pas de filtre "Couleur" : seuls 28 des 52
    produits en ont une (54 %) - ceintures, lunettes et chapeaux. Par défaut, Gally n'affiche un
    filtre que si au moins 90 % des produits de la page ont cet attribut, et il le recalcule pour
    chaque page, chaque recherche et chaque filtre.
-2. **Back office :** allez dans **Recherche > Facettes**. Dans le panneau **Catégories** à gauche,
-   sous **Par catégorie**, sélectionnez **Fiora Mode > Accessoires & Bijoux**.
+2. **Back office :** allez dans [**Recherche > Facettes**](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=fsh_color). Dans le panneau **Catégories** à gauche,
+   sous **Par catégorie**, sélectionnez **Mode > Accessoires & Bijoux**.
 3. Sur la ligne **Couleur** :
    - Affichage : **Affiché**
    - Position : **1**
@@ -396,13 +404,13 @@ l'a mise en premier. Le réglage ne vaut que pour cette catégorie.
 > - **L'impact :** L'acheteur affine en tapant : moins d'étapes jusqu'au produit.
 > - **À dire :** "Vous choisissez quels attributs peuvent apparaître pendant la saisie. Gally montre ceux qui vont avec la recherche."
 
-1. **Avant :** tapez `robe`. Pas de section de longueur.
-2. **Back office :** allez dans **Paramètres**, onglet **Attributs**.
+1. **Avant :** tapez `robe`. Une seule section, Marque. Pas de section de longueur.
+2. **Back office :** allez dans [**Paramètres**, onglet **Attributs**](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=fsh_dress_length).
 3. Sur **Longueur robe**, cochez **Affiché dans l'autocomplete**. La case est enregistrée
    tout de suite, sans bouton Enregistrer.
-4. **Après :** tapez `robe` - une nouvelle section Longueur robe : Maxi 16, Midi 9, Au-dessus du
-   genou 8.
-5. Tapez `soirée` - la même section avec Maxi 9 en tête. Tapez `jean` - pas de section : aucun
+4. **Après :** tapez `robe` - une nouvelle section Longueur robe : Maxi 14, Midi 10, Au-dessus du
+   genou 9.
+5. Tapez `soirée` - la même section avec Maxi 7 en tête. Tapez `jean` - pas de section : aucun
    jean n'a de longueur de robe. Les valeurs suivent la requête.
 
 **À souligner :** le marchand choisit quels attributs peuvent apparaître. Gally choisit ceux qui
@@ -411,8 +419,8 @@ une.
 
 > 🔧 **Demande une réindexation - expliquer, ne pas cliquer**
 >
-> **Recherchable** est sur cet écran. Les autres colonnes sont dans **Recherche > Configuration >
-> Attributs**, page **Attributs recherchables**. Montrez les colonnes, ne les cochez pas :
+> **Recherchable** est sur cet écran. Les autres colonnes sont dans [**Recherche > Configuration >
+> Attributs**](https://demo.gally.dev/admin/search/configuration/attributes), page **Attributs recherchables**. Montrez les colonnes, ne les cochez pas :
 > une case est enregistrée tout de suite.
 >
 > - **Recherchable** - cette case est cochée pour **Couleur robe**. C'est pour cela que
@@ -438,12 +446,13 @@ une.
 > - **L'impact :** Des pages thème, nouveautés ou collection qui s'entretiennent toutes seules.
 > - **À dire :** "Écrivez la règle une fois. La catégorie reste à jour toute seule."
 
-1. **Avant :** ouvrez [Nouveautés](https://demo.gally.dev/example/fashion_fr/category/cat_fio_64), le dernier élément du menu du haut. La page est
+1. **Avant :** ouvrez [Nouveautés](https://demo.gally.dev/example/fashion_fr/category/cat_fsh_64), le dernier élément du menu du haut. La page est
    vide : "0 produit dans cette catégorie", puis "Aucun produit trouvé". Dites : "Le marchand a
    créé le rayon. Il n'y a encore rien dedans."
-2. **Back office :** **Merchandising > Catégories**, sélectionnez **Fiora Mode > Nouveautés**.
-3. Activez **Catégorie virtuelle**.
-4. Règle : **Nouveauté** est égal **vrai**. Enregistrer.
+2. **Back office :** [**Merchandising > Catégories**](https://demo.gally.dev/admin/merchandize/categories), sélectionnez **Mode > Nouveautés**.
+3. Activez **Catégorie virtuelle**. La règle apparaît, déjà remplie : **Nouveauté** est égal
+   **vrai**. Dites : "Le merchandiser a préparé la règle. Il suffit de l'activer."
+4. Enregistrer. Si le premier enregistrement renvoie une erreur, enregistrez à nouveau.
 5. **Après :** rechargez. **36 produits** venus de toute la boutique, tous avec le badge "Nouveau" :
    Robe longue drapée en jersey Muse, Blouse en lin lavé Côte d'Azur, Robe longue côtelée fendue
    Minimaliste en tête. 15 pour femme, 5 pour homme, 6 chaussures, 9 accessoires, 1 article de
@@ -452,7 +461,7 @@ une.
 **À souligner :** la règle tient la catégorie à jour : un produit marqué nouveau y entre de
 lui-même, et en sort quand la marque disparaît.
 
-### 2.11 Créer des produits associés pour toute une catégorie
+### 2.11 Activer des produits associés préparés pour toute une catégorie
 
 > [!NOTE]
 > 💡 **En bref**
@@ -462,24 +471,21 @@ lui-même, et en sort quand la marque disparaît.
 > - **L'impact :** Chaque fiche produit suggère quelque chose, pour le travail d'une seule règle : plus de pages vues, des paniers plus gros.
 > - **À dire :** "Une règle, et chaque produit de la catégorie en recommande d'autres."
 
-1. **Avant :** ouvrez [Collant opaque 80 deniers Everyday](https://demo.gally.dev/example/fashion_fr/product/FIO-LIN-CC-001) (`FIO-LIN-CC-001`). Pas de bandeau de
-   recommandation : collants et chaussettes n'ont aucune règle.
-2. **Back office :** allez dans **Merchandising > Recommandations > Recommandations automatiques**, cliquez
-   **Créer recommandation automatique**.
-3. Remplissez :
-   - Actif : oui, Nom : "Demo related"
-   - Catalogue(s) localisé(s) : Fiora Français
+1. **Avant :** ouvrez [Collant opaque 80 deniers Everyday](https://demo.gally.dev/example/fashion_fr/product/FSH-LIN-CC-001) (`FSH-LIN-CC-001`). Le bandeau "Dans le
+   même esprit" montre six soutiens-gorge : collants et chaussettes n'ont pas de règle à eux, donc
+   la règle générale de la boutique pour Lingerie & Homewear remplit le bandeau.
+2. **Back office :** ouvrez [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20fsh%202.11).
+   Ouvrez **"Demo fsh 2.11: related within Collants & Chaussettes"**. Elle est livrée désactivée. Elle est réglée ainsi :
+   - Catalogue(s) localisé(s) : Mode (fr), Fashion (en), Mode (de)
    - Applied to : **Related product**
-4. Règle source (**Source rule engine**) - quels produits reçoivent la recommandation :
-   1. Cliquez **Ajouter une condition**, puis **Condition attribut**.
-   2. Attribut : **Catégorie**. Opérateur : **est égal**.
-   3. Dans l'arbre des catégories, choisissez **Fiora Mode > Femme > Lingerie & Homewear >
-      Collants & Chaussettes**.
-5. Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même catégorie.
-6. Cliquez **Créer**.
-7. **Après :** rechargez le collant. Un bandeau montre six autres collants et chaussettes.
-8. Ouvrez un autre produit de la même catégorie - il en reçoit six lui aussi.
-9. Ouvrez [un legging](https://demo.gally.dev/example/fashion_fr/product/FIO-FBA-LE-001) (`FIO-FBA-LE-001`) - rien n'a changé.
+   - Règle source (**Source rule engine**) - quels produits reçoivent la recommandation :
+     **Catégorie** est égal **Mode > Femme > Lingerie & Homewear > Collants & Chaussettes**
+   - Règle cible (**Target rule engine**) - ce qui est recommandé : la même condition, la même
+     catégorie.
+3. Cochez **Actif**. Enregistrez.
+4. **Après :** rechargez le collant. Le bandeau montre maintenant six autres collants et chaussettes.
+5. Ouvrez un autre produit de la même catégorie - il en reçoit six lui aussi.
+6. Ouvrez [un legging](https://demo.gally.dev/example/fashion_fr/product/FSH-FBA-LE-001) (`FSH-FBA-LE-001`) - rien n'a changé.
 
 **À souligner :**
 
@@ -487,8 +493,10 @@ lui-même, et en sort quand la marque disparaît.
   rejoint tout seul.
 - Ce sont des règles, pas un apprentissage sur les acheteurs. La liste vient dans un ordre fixe,
   moins le produit affiché - "le même rayon", pas une recommandation personnelle.
+- La règle de démo passe avant la règle générale : elle a la priorité 0, la valeur par défaut
+  d'une règle créée ici, et la priorité la plus basse passe en premier. Les règles générales livrées ont la priorité 100.
 
-### 2.12 Créer un cross-sell pour le panier
+### 2.12 Activer un cross-sell préparé pour le panier
 
 > [!NOTE]
 > 💡 **En bref**
@@ -498,21 +506,20 @@ lui-même, et en sort quand la marque disparaît.
 > - **L'impact :** Un panier moyen plus élevé, au moment où l'acheteur achète.
 > - **À dire :** "Ce qui va avec le panier, suggéré au moment de payer."
 
-1. **Avant :** ajoutez [Cape Élégance](https://demo.gally.dev/example/fashion_fr/product/FIO-MAN-CP-001) (`FIO-MAN-CP-001`) au panier et ouvrez le panier. Pas de
+1. **Avant :** ajoutez [Cape Élégance](https://demo.gally.dev/example/fashion_fr/product/FSH-MAN-CP-001) (`FSH-MAN-CP-001`) au panier et ouvrez le panier. Pas de
    bandeau de suggestion.
-2. **Back office :** **Merchandising > Recommandations > Recommandations automatiques**, cliquez **Créer recommandation automatique**.
-3. Remplissez :
-   - Actif : oui, Nom : "Demo cross-sell"
-   - Catalogue(s) localisé(s) : Fiora Français
+2. **Back office :** ouvrez [**Merchandising > Recommandations > Recommandations automatiques**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20fsh%202.12).
+   Ouvrez **"Demo fsh 2.12: cross-sell Capes & Ponchos to Chapeaux & Bonnets"**. Elle est livrée désactivée. Elle est réglée ainsi :
+   - Catalogue(s) localisé(s) : Mode (fr), Fashion (en), Mode (de)
    - Applied to : **Cross-sell**
-4. Règle source (**Source rule engine**) : **Catégorie** est égal **Fiora Mode > Femme > Manteaux & Vestes > Capes &
-   Ponchos**. Prenez celle sous Femme : Homme a aussi un "Manteaux & Vestes".
-5. Règle cible (**Target rule engine**) : **Catégorie** est égal **Fiora Mode > Accessoires & Bijoux > Chapeaux &
-   Bonnets**.
-6. Cliquez **Créer**.
-7. **Après :** rechargez le panier. Un bandeau de suggestion montre les sept chapeaux : un fedora,
+   - Règle source (**Source rule engine**) : **Catégorie** est égal **Mode > Femme > Manteaux
+     & Vestes > Capes & Ponchos**. Celle sous Femme : Homme a aussi un "Manteaux & Vestes".
+   - Règle cible (**Target rule engine**) : **Catégorie** est égal **Mode > Accessoires &
+     Bijoux > Chapeaux & Bonnets**.
+3. Cochez **Actif**. Enregistrez.
+4. **Après :** rechargez le panier. Un bandeau de suggestion montre les sept chapeaux : un fedora,
    un bonnet mérinos, une casquette, un bob, un béret, un Panama, un bonnet cachemire.
-8. Remplacez la cape par [un poncho](https://demo.gally.dev/example/fashion_fr/product/FIO-MAN-CP-004) (`FIO-MAN-CP-004`) - les mêmes sept. Toute cape ou tout poncho
+5. Remplacez la cape par [un poncho](https://demo.gally.dev/example/fashion_fr/product/FSH-MAN-CP-004) (`FSH-MAN-CP-004`) - les mêmes sept. Toute cape ou tout poncho
    les reçoit.
 
 ---
@@ -533,13 +540,13 @@ partie 2 en place : les exemples ci-dessous évitent ce qu'elle a changé.
 > - **L'impact :** Des filtres utiles sur chaque page, sans réglage par catégorie.
 > - **À dire :** "Personne n'a configuré ces filtres. Gally les choisit pour chaque page."
 
-1. Ouvrez la catégorie de tête, [Fiora Mode](https://demo.gally.dev/example/fashion_fr/category/cat_fio_1), et regardez les filtres du catalogue entier
+1. Ouvrez la catégorie de tête, [Mode](https://demo.gally.dev/example/fashion_fr/category/cat_fsh_1), et regardez les filtres du catalogue entier
    (433 produits) : Catégorie, Prix, Disponibilité, Nouveauté, En promotion, Couleur, Marque.
-2. Ouvrez [Femme > Robes & Combinaisons](https://demo.gally.dev/example/fashion_fr/category/cat_fio_16) (40 produits). S'ajoutent : Taille vêtement, Occasion, Matière
+2. Ouvrez [Femme > Robes & Combinaisons](https://demo.gally.dev/example/fashion_fr/category/cat_fsh_16) (40 produits). S'ajoutent : Taille vêtement, Occasion, Matière
    robe, Dos nu, Couleur robe, Longueur robe.
-3. Ouvrez [Chaussures](https://demo.gally.dev/example/fashion_fr/category/cat_fio_44) (50 produits). Les filtres des robes ont disparu. S'ajoutent : Pointure,
+3. Ouvrez [Chaussures](https://demo.gally.dev/example/fashion_fr/category/cat_fsh_44) (50 produits). Les filtres des robes ont disparu. S'ajoutent : Pointure,
    Hauteur de talon, Matière chaussure, Type de semelle, Vegan.
-4. Ouvrez [Sport & Performance](https://demo.gally.dev/example/fashion_fr/category/cat_fio_60) (40 produits). S'ajoutent : Taille sport, Tissu technique,
+4. Ouvrez [Sport & Performance](https://demo.gally.dev/example/fashion_fr/category/cat_fsh_60) (40 produits). S'ajoutent : Taille sport, Tissu technique,
    Intensité, Protection UV, Séchage rapide.
 
 **À souligner :** la règle des 90 % de l'étape 2.8 à l'œuvre. Personne n'a configuré ces
@@ -558,14 +565,14 @@ N'utilisez pas Accessoires & Bijoux ici : l'étape 2.8 y a forcé Couleur.
 > - **L'impact :** L'acheteur combine ses choix librement et voit toujours où sont les produits.
 > - **À dire :** "Cochez une marque : les autres marques restent là, avec leurs compteurs."
 
-1. Ouvrez [Femme > Robes & Combinaisons](https://demo.gally.dev/example/fashion_fr/category/cat_fio_16) (40 produits).
+1. Ouvrez [Femme > Robes & Combinaisons](https://demo.gally.dev/example/fashion_fr/category/cat_fsh_16) (40 produits).
 2. Dans **Marque**, cochez **PureBasics**.
 
 **Vous devez voir :**
 
 - 8 produits.
-- Le filtre Marque liste toujours toutes les marques avec leur compteur complet : Fiora 28,
-  PureBasics 8, UrbanEdge 4. L'acheteur peut ajouter une deuxième marque.
+- Le filtre Marque liste toujours toutes les marques avec leur compteur complet : Fiora 29,
+  PureBasics 8, UrbanEdge 3. L'acheteur peut ajouter une deuxième marque.
 - Occasion ne compte plus que les robes PureBasics : Casual 4, Bureau 3, Cocktail 1.
 
 ### 3.3 Fautes de frappe et mots qui se prononcent pareil
@@ -588,7 +595,7 @@ N'utilisez pas Accessoires & Bijoux ici : l'étape 2.8 y a forcé Couleur.
 - L'étape 3 change la première lettre, ce que la tolérance aux fautes ne fait jamais. Elle marche
   parce que les mots se prononcent pareil (correspondance phonétique).
 - Aucun message "vouliez-vous dire". L'acheteur obtient simplement des résultats.
-- Ce sont des réglages par défaut de toute la boutique, dans **Paramètres > Configurations**,
+- Ce sont des réglages par défaut de toute la boutique, dans [**Paramètres > Configurations**](https://demo.gally.dev/admin/settings/configurations/relevance),
   onglet **Pertinence** : **Recherche approchante**, **Recherche phonétique**, **Minimum should
   match**, **Recherche par proximité**. Ils s'appliquent tout de suite, mais cette démo ne les
   change pas.
@@ -619,7 +626,7 @@ sont ni nouveaux ni LuxeLine : ils restent en dernier.
   matière.
 
 **À souligner :** par défaut, le nom du produit pèse dix fois plus que les autres champs. Le poids
-de chaque attribut se règle dans **Recherche > Configuration > Attributs**, page **Attributs recherchables**
+de chaque attribut se règle dans [**Recherche > Configuration > Attributs**](https://demo.gally.dev/admin/search/configuration/attributes), page **Attributs recherchables**
 (étape 2.9), et s'applique après une réindexation.
 
 ### 3.5 Des recherches suggérées
@@ -651,7 +658,7 @@ dans cette boutique. Personne ne les a écrites.
 > - **À dire :** "Une barre de recherche pour les produits, les catégories et les articles."
 
 1. Tapez `robe` et attendez, sans appuyer sur Entrée. Sous les catégories, le popup a une section
-   **Blog** : les articles qui correspondent au mot, les mêmes qu'à l'étape 3. Si le popup montre
+   **Blog** : les articles qui correspondent au mot, les mêmes que l'onglet Articles au point 3 ci-dessous. Si le popup montre
    des onglets, la fenêtre est trop étroite : cliquez **Blog**.
 2. Appuyez sur Entrée. La page de résultats montre 44 produits.
 3. Passez de **Produits** à **Articles**. 4 articles, menés par "Choisir sa robe de soirée" et "S'habiller pour un mariage sans se tromper".
@@ -681,10 +688,12 @@ Chaque recherche, vue de produit et ajout au panier dans la boutique est envoyé
 
 1. Dans la boutique, cliquez le bouton **Gally Insights**, en bas à gauche. Le panneau "Ce que
    Gally sait" liste les événements envoyés par la boutique.
-2. Dans le back office, ouvrez **Analyse > Utilisation de la recherche** : recherches, produits
+2. Dans le back office, ouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage) : recherches, produits
    vus, ajouts au panier, sessions, et le tableau **Recherches populaires** avec sa colonne
    **Taux de conv.**
-3. Ouvrez **Analyse > Résultats**. Choisissez le catalogue, le **Type de requête** (Search result
+   Montrez le graphique **Taux de conversion** : les sessions avec recherche convertissent au
+   moins deux fois plus que les sessions sans recherche.
+3. Ouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results). Choisissez le catalogue, le **Type de requête** (Search result
    ou Category listing), puis un terme de recherche ou une catégorie. Il montre le classement ;
    cliquez une ligne pour le détail de ce produit. Essayez `cuir`, avec le boost de l'étape 2.4
    actif.
@@ -701,8 +710,8 @@ filtre : pas de fautes de frappe, pas de recherche sans résultat, rien de plus 
 ## Si quelque chose cloche
 
 - **Une recherche donne des résultats là où le guide dit 0** - la démo précédente n'a pas été
-  remise à zéro, ou l'étape 2.3 est déjà faite. Vérifiez Recherche > Thésaurus et Paramètres >
-  Configurations, onglet Recherche vectorielle.
+  remise à zéro, ou l'étape 2.3 est déjà faite. Vérifiez [Recherche > Thésaurus](https://demo.gally.dev/admin/search/thesaurus/grid) et [Paramètres >
+  Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), onglet Recherche vectorielle.
 - **Le tri n'a pas changé** - rechargez avec F5.
 - **Le popup ne montre ni articles ni recherches suggérées** - la fenêtre de la boutique fait 768
   pixels ou moins, le popup utilise donc des onglets. Élargissez la fenêtre, ou cliquez **Blog**
@@ -720,7 +729,7 @@ changements de cette démo. Chacun est expliqué, sans cliquer, dans l'étape qu
 sujet :
 
 - les attributs vectorisés et leurs prompts - étape [2.3](#23-répondre-aux-recherches-que-personne-na-prévues)
-- utiliser le nom de la catégorie dans la recherche de produits - étape [2.2](#22-créer-une-expansion)
+- utiliser le nom de la catégorie dans la recherche de produits - étape [2.2](#22-activer-une-expansion-préparée)
 - rendre un attribut triable - étape [2.7](#27-changer-le-tri-par-défaut-dune-catégorie)
 - attributs recherchables, poids dans la recherche, correcteur, recherche par proximité,
   analyseur - étape [2.9](#29-ajouter-un-attribut-à-la-barre-de-recherche)
@@ -735,7 +744,7 @@ Ne présentez pas ceci comme des fonctions de Gally :
 - les catégories du popup de recherche (une recherche de texte faite dans le navigateur)
 - les pastilles de couleur, "voir plus" après cinq options, le popup qui attend deux caractères
 - la règle de disponibilité et le bouton "ajouter au panier" désactivé
-- l'upsell : Gally a des règles d'upsell, mais la boutique ne les affiche jamais
+- les titres des bandeaux de recommandation, choisis par la boutique pour chaque vitrine
 
 ## À éviter dans cette boutique
 
@@ -745,29 +754,31 @@ trouvait rien renvoie à la place la liste de la recherche vectorielle.
 - **Les recherches de plusieurs mots** - chaque mot doit correspondre : `tenue de soirée` renvoie
   0, alors que `soirée` renvoie 27.
 - **`lin`** - 86 résultats : les 12 produits en lin, puis 74 articles de lingerie.
-- **Les fautes de frappe en montrant "Promotions en tête"** - ce boost livré se déclenche quand la
+- **Les fautes de frappe en montrant "fsh: sale items first in Dresses & Jumpsuits"** - ce boost livré se déclenche quand la
   recherche contient "robe", donc `rboe` trouve les robes mais dans un autre ordre.
 - **Un synonyme avec un trait d'union** - `nu-pieds` tapé avec son trait d'union n'a pas
   correspondu lors d'un test ; préférez des mots simples, comme à l'étape 2.1.
 - **Passer la boutique en anglais** - certains produits y ont un autre nom (par exemple
-  `FIO-FTP-BL-002`, `FIO-FTP-BL-003`).
+  `FSH-FTP-BL-002`, `FSH-FTP-BL-003`).
 
 ## Remise à zéro
 
 Parcourez cette liste après la démo, ou avant si la vérification de l'état de départ a échoué.
 
-1. Recherche > Thésaurus - supprimez "Demo futal" et "Demo réveillon".
-2. Paramètres > Configurations, onglet Recherche vectorielle, Fiora Français -
+1. [Recherche > Thésaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20fsh) - "Demo fsh 2.1 fr: stiletto = talon aiguille" et "Demo fsh 2.2 fr: réveillon + soirée, sequins, ..."
+   **désactivés**.
+2. [Paramètres > Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), onglet Recherche vectorielle, Mode -
    Utiliser en cas d'absence de résultat **désactivé**.
-3. Merchandising > Boosts - supprimez "Demo nouveautés" ; "LuxeLine en tête" **désactivé**.
-4. Merchandising > Catégories, catégorie de tête (**Fiora Mode**) - Basket minimaliste en cuir blanc Essential
+3. [Merchandising > Boosts](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20fsh) - "Demo fsh 2.5: new products first" **désactivé** ; ["Demo fsh 2.4: leather first"](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20fsh%202.4) **désactivé**.
+4. [Merchandising > Catégories](https://demo.gally.dev/admin/merchandize/categories), catégorie de tête (**Mode**) - Basket minimaliste en cuir blanc Essential
    **désépinglée** (bouton **Détacher**).
-5. Merchandising > Catégories, **Fiora Mode > Accessoires & Bijoux > Bijoux** - Tri par défaut **Position**.
-6. Merchandising > Catégories, **Fiora Mode > Nouveautés** - Catégorie virtuelle **désactivée**, règle vidée.
-7. Recherche > Facettes, panneau Catégories, **Fiora Mode > Accessoires & Bijoux**, Couleur - Affichage **Auto**, sans position.
-8. Paramètres, onglet Attributs - Longueur robe, Affiché dans l'autocomplete
+5. [Merchandising > Catégories](https://demo.gally.dev/admin/merchandize/categories), **Mode > Accessoires & Bijoux > Bijoux** - Tri par défaut **Position**.
+6. [Merchandising > Catégories](https://demo.gally.dev/admin/merchandize/categories), **Mode > Nouveautés** - Catégorie virtuelle **désactivée**. Gardez la règle : elle fait partie de l'état de départ.
+7. [Recherche > Facettes](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=fsh_color), panneau Catégories, **Mode > Accessoires & Bijoux**, Couleur - Affichage **Auto**, sans position.
+8. [Paramètres, onglet Attributs](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=fsh_dress_length) - Longueur robe, Affiché dans l'autocomplete
    **décoché**.
-9. Merchandising > Recommandations > Recommandations automatiques - supprimez "Demo related" et "Demo cross-sell".
+9. [Merchandising > Recommandations > Recommandations automatiques](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20fsh) - "Demo fsh 2.11: related within Collants & Chaussettes" et
+   "Demo fsh 2.12: cross-sell Capes & Ponchos to Chapeaux & Bonnets" **désactivées**.
 10. Dans la boutique, videz le panier.
 11. Vérifiez à nouveau l'état de départ (Avant de commencer, étape 4).
 

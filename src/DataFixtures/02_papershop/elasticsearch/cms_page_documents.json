@@ -13,11 +13,11 @@
         "meta_title": "Le grammage, et pourquoi 80 g ne suffit pas toujours",
         "tags": [
           {
-            "value": "llv_paper",
+            "value": "pap_paper",
             "label": "Papier"
           },
           {
-            "value": "llv_notebooks",
+            "value": "pap_notebooks",
             "label": "Carnets"
           }
         ],
@@ -26,21 +26,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "llv_paper_choice",
+          "value": "pap_paper_choice",
           "label": "Choisir son papier"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-3d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-pap-mac-002.jpg",
+        "image": "/papershop/p/a/pap-pap-mac-002.jpg",
         "related_skus": [
-          "LLV-PAP-MAC-002",
-          "LLV-PAP-MAC-003",
-          "LLV-PAP-DES-001"
+          "PAP-PAP-MAC-002",
+          "PAP-PAP-MAC-003",
+          "PAP-PAP-DES-001"
         ]
       },
       {
@@ -54,11 +54,11 @@
         "meta_title": "Seyès, ligné, pointillé : quelle réglure pour quel usage",
         "tags": [
           {
-            "value": "llv_notebooks",
+            "value": "pap_notebooks",
             "label": "Carnets"
           },
           {
-            "value": "llv_paper",
+            "value": "pap_paper",
             "label": "Papier"
           }
         ],
@@ -67,21 +67,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "llv_paper_choice",
+          "value": "pap_paper_choice",
           "label": "Choisir son papier"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-11d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-pap-cah-001.jpg",
+        "image": "/papershop/p/a/pap-pap-cah-001.jpg",
         "related_skus": [
-          "LLV-PAP-CAH-001",
-          "LLV-PAP-CAH-002",
-          "LLV-PAP-CAH-008"
+          "PAP-PAP-CAH-001",
+          "PAP-PAP-CAH-002",
+          "PAP-PAP-CAH-008"
         ]
       },
       {
@@ -95,7 +95,7 @@
         "meta_title": "Entretenir un stylo plume sans le démonter",
         "tags": [
           {
-            "value": "llv_fountain_pens",
+            "value": "pap_fountain_pens",
             "label": "Stylos plume"
           }
         ],
@@ -104,21 +104,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "llv_writing",
+          "value": "pap_writing",
           "label": "Écriture"
         },
         "author": {
-          "value": "llv_thomas_reverdy",
+          "value": "pap_thomas_reverdy",
           "label": "Thomas Reverdy"
         },
         "published_at": "@now:-6d",
         "reading_time": 7,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-pap-plu-001.jpg",
+        "image": "/papershop/p/a/pap-pap-plu-001.jpg",
         "related_skus": [
-          "LLV-PAP-PLU-001",
-          "LLV-PAP-PLU-002",
-          "LLV-PAP-ENC-001"
+          "PAP-PAP-PLU-001",
+          "PAP-PAP-PLU-002",
+          "PAP-PAP-ENC-001"
         ]
       },
       {
@@ -132,7 +132,7 @@
         "meta_title": "Encres lavables : ce que cela veut dire vraiment",
         "tags": [
           {
-            "value": "llv_fountain_pens",
+            "value": "pap_fountain_pens",
             "label": "Stylos plume"
           }
         ],
@@ -141,21 +141,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "llv_writing",
+          "value": "pap_writing",
           "label": "Écriture"
         },
         "author": {
-          "value": "llv_thomas_reverdy",
+          "value": "pap_thomas_reverdy",
           "label": "Thomas Reverdy"
         },
         "published_at": "@now:-19d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-pap-enc-003.jpg",
+        "image": "/papershop/p/a/pap-pap-enc-003.jpg",
         "related_skus": [
-          "LLV-PAP-ENC-001",
-          "LLV-PAP-ENC-003",
-          "LLV-PAP-ENC-005"
+          "PAP-PAP-ENC-001",
+          "PAP-PAP-ENC-003",
+          "PAP-PAP-ENC-005"
         ]
       },
       {
@@ -169,7 +169,7 @@
         "meta_title": "Monter une bibliothèque qui ne plie pas sous les livres",
         "tags": [
           {
-            "value": "llv_bookcases",
+            "value": "pap_bookcases",
             "label": "Bibliothèques"
           }
         ],
@@ -178,21 +178,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "llv_furniture_care",
+          "value": "pap_furniture_care",
           "label": "Entretien du mobilier"
         },
         "author": {
-          "value": "llv_julien_ferrand",
+          "value": "pap_julien_ferrand",
           "label": "Julien Ferrand"
         },
         "published_at": "@now:-2d",
         "reading_time": 8,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-mob-bib-002.jpg",
+        "image": "/papershop/p/a/pap-mob-bib-002.jpg",
         "related_skus": [
-          "LLV-MOB-BIB-001",
-          "LLV-MOB-BIB-002",
-          "LLV-MOB-BIB-007"
+          "PAP-MOB-BIB-001",
+          "PAP-MOB-BIB-002",
+          "PAP-MOB-BIB-007"
         ]
       },
       {
@@ -206,11 +206,11 @@
         "meta_title": "Chêne, hêtre ou noyer : ce qui les sépare à l'usage",
         "tags": [
           {
-            "value": "llv_desks",
+            "value": "pap_desks",
             "label": "Bureaux"
           },
           {
-            "value": "llv_bookcases",
+            "value": "pap_bookcases",
             "label": "Bibliothèques"
           }
         ],
@@ -219,21 +219,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "llv_furniture_care",
+          "value": "pap_furniture_care",
           "label": "Entretien du mobilier"
         },
         "author": {
-          "value": "llv_julien_ferrand",
+          "value": "pap_julien_ferrand",
           "label": "Julien Ferrand"
         },
         "published_at": "@now:-26d",
         "reading_time": 7,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-bur-003.jpg",
+        "image": "/papershop/p/a/pap-mob-bur-003.jpg",
         "related_skus": [
-          "LLV-MOB-BUR-001",
-          "LLV-MOB-BUR-003",
-          "LLV-MOB-BIB-004"
+          "PAP-MOB-BUR-001",
+          "PAP-MOB-BUR-003",
+          "PAP-MOB-BIB-004"
         ]
       },
       {
@@ -247,11 +247,11 @@
         "meta_title": "Régler un bureau assis-debout à la bonne hauteur",
         "tags": [
           {
-            "value": "llv_desks",
+            "value": "pap_desks",
             "label": "Bureaux"
           },
           {
-            "value": "llv_ergonomics",
+            "value": "pap_ergonomics",
             "label": "Ergonomie"
           }
         ],
@@ -260,21 +260,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Espace de travail"
         },
         "author": {
-          "value": "llv_nadia_belkacem",
+          "value": "pap_nadia_belkacem",
           "label": "Nadia Belkacem"
         },
         "published_at": "@now:-8d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-mob-asd-001.jpg",
+        "image": "/papershop/p/a/pap-mob-asd-001.jpg",
         "related_skus": [
-          "LLV-MOB-ASD-001",
-          "LLV-MOB-ASD-004",
-          "LLV-MOB-CHB-001"
+          "PAP-MOB-ASD-001",
+          "PAP-MOB-ASD-004",
+          "PAP-MOB-CHB-001"
         ]
       },
       {
@@ -288,11 +288,11 @@
         "meta_title": "Éclairer un plan de travail sans fatiguer les yeux",
         "tags": [
           {
-            "value": "llv_lighting",
+            "value": "pap_lighting",
             "label": "Éclairage"
           },
           {
-            "value": "llv_ergonomics",
+            "value": "pap_ergonomics",
             "label": "Ergonomie"
           }
         ],
@@ -301,21 +301,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Espace de travail"
         },
         "author": {
-          "value": "llv_nadia_belkacem",
+          "value": "pap_nadia_belkacem",
           "label": "Nadia Belkacem"
         },
         "published_at": "@now:-14d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-lam-001.jpg",
+        "image": "/papershop/p/a/pap-mob-lam-001.jpg",
         "related_skus": [
-          "LLV-MOB-LAM-001",
-          "LLV-MOB-LAM-004",
-          "LLV-MOB-LIS-001"
+          "PAP-MOB-LAM-001",
+          "PAP-MOB-LAM-004",
+          "PAP-MOB-LIS-001"
         ]
       },
       {
@@ -329,11 +329,11 @@
         "meta_title": "Ce que veut dire « domaine public » sur une couverture",
         "tags": [
           {
-            "value": "llv_public_domain",
+            "value": "pap_public_domain",
             "label": "Domaine public"
           },
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Classiques"
           }
         ],
@@ -342,21 +342,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "llv_reading",
+          "value": "pap_reading",
           "label": "Lecture"
         },
         "author": {
-          "value": "llv_margaux_dubreuil",
+          "value": "pap_margaux_dubreuil",
           "label": "Margaux Dubreuil"
         },
         "published_at": "@now:-5d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-liv-cla-001.jpg",
+        "image": "/papershop/p/a/pap-liv-cla-001.jpg",
         "related_skus": [
-          "LLV-LIV-CLA-001",
-          "LLV-LIV-CLA-002",
-          "LLV-LIV-POE-001"
+          "PAP-LIV-CLA-001",
+          "PAP-LIV-CLA-002",
+          "PAP-LIV-POE-001"
         ]
       },
       {
@@ -370,11 +370,11 @@
         "meta_title": "Par où commencer quand les classiques font peur",
         "tags": [
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Classiques"
           },
           {
-            "value": "llv_gift_ideas",
+            "value": "pap_gift_ideas",
             "label": "Idées cadeaux"
           }
         ],
@@ -383,21 +383,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "llv_reading",
+          "value": "pap_reading",
           "label": "Lecture"
         },
         "author": {
-          "value": "llv_margaux_dubreuil",
+          "value": "pap_margaux_dubreuil",
           "label": "Margaux Dubreuil"
         },
         "published_at": "@now:-22d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-liv-sff-001.jpg",
+        "image": "/papershop/p/a/pap-liv-sff-001.jpg",
         "related_skus": [
-          "LLV-LIV-SFF-001",
-          "LLV-LIV-ADO-001",
-          "LLV-LIV-CLA-005"
+          "PAP-LIV-SFF-001",
+          "PAP-LIV-ADO-001",
+          "PAP-LIV-CLA-005"
         ]
       },
       {
@@ -411,11 +411,11 @@
         "meta_title": "Broché, relié, dos carré collé : lequel dure",
         "tags": [
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Classiques"
           },
           {
-            "value": "llv_notebooks",
+            "value": "pap_notebooks",
             "label": "Carnets"
           }
         ],
@@ -424,21 +424,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "llv_bookbinding",
+          "value": "pap_bookbinding",
           "label": "Reliure"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-31d",
         "reading_time": 6,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-liv-cla-002.jpg",
+        "image": "/papershop/p/a/pap-liv-cla-002.jpg",
         "related_skus": [
-          "LLV-LIV-CLA-002",
-          "LLV-LIV-CLA-006",
-          "LLV-PAP-CAH-004"
+          "PAP-LIV-CLA-002",
+          "PAP-LIV-CLA-006",
+          "PAP-PAP-CAH-004"
         ]
       },
       {
@@ -452,7 +452,7 @@
         "meta_title": "Réparer une reliure abîmée sans la recoller entièrement",
         "tags": [
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Classiques"
           }
         ],
@@ -461,21 +461,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "llv_bookbinding",
+          "value": "pap_bookbinding",
           "label": "Reliure"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-44d",
         "reading_time": 8,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-liv-nou-004.jpg",
+        "image": "/papershop/p/a/pap-liv-nou-004.jpg",
         "related_skus": [
-          "LLV-LIV-NOU-004",
-          "LLV-LIV-HIS-001",
-          "LLV-LIV-CLA-008"
+          "PAP-LIV-NOU-004",
+          "PAP-LIV-HIS-001",
+          "PAP-LIV-CLA-008"
         ]
       },
       {
@@ -489,11 +489,11 @@
         "meta_title": "Un carnet de croquis qui tient l'aquarelle",
         "tags": [
           {
-            "value": "llv_paper",
+            "value": "pap_paper",
             "label": "Papier"
           },
           {
-            "value": "llv_notebooks",
+            "value": "pap_notebooks",
             "label": "Carnets"
           }
         ],
@@ -502,21 +502,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "llv_paper_choice",
+          "value": "pap_paper_choice",
           "label": "Choisir son papier"
         },
         "author": {
-          "value": "llv_thomas_reverdy",
+          "value": "pap_thomas_reverdy",
           "label": "Thomas Reverdy"
         },
         "published_at": "@now:-17d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-pap-cro-002.jpg",
+        "image": "/papershop/p/a/pap-pap-cro-002.jpg",
         "related_skus": [
-          "LLV-PAP-CRO-001",
-          "LLV-PAP-CRO-002",
-          "LLV-PAP-DES-003"
+          "PAP-PAP-CRO-001",
+          "PAP-PAP-CRO-002",
+          "PAP-PAP-DES-003"
         ]
       },
       {
@@ -530,7 +530,7 @@
         "meta_title": "Choisir une chaise de bureau sans se fier au nombre de réglages",
         "tags": [
           {
-            "value": "llv_ergonomics",
+            "value": "pap_ergonomics",
             "label": "Ergonomie"
           }
         ],
@@ -539,21 +539,21 @@
           "label": "Guide d'achat"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Espace de travail"
         },
         "author": {
-          "value": "llv_nadia_belkacem",
+          "value": "pap_nadia_belkacem",
           "label": "Nadia Belkacem"
         },
         "published_at": "@now:-9d",
         "reading_time": 7,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-chb-002.jpg",
+        "image": "/papershop/p/a/pap-mob-chb-002.jpg",
         "related_skus": [
-          "LLV-MOB-CHB-001",
-          "LLV-MOB-CHB-002",
-          "LLV-MOB-CHB-008"
+          "PAP-MOB-CHB-001",
+          "PAP-MOB-CHB-002",
+          "PAP-MOB-CHB-008"
         ]
       },
       {
@@ -567,11 +567,11 @@
         "meta_title": "Ranger cinq cents livres dans huit mètres carrés",
         "tags": [
           {
-            "value": "llv_bookcases",
+            "value": "pap_bookcases",
             "label": "Bibliothèques"
           },
           {
-            "value": "llv_desks",
+            "value": "pap_desks",
             "label": "Bureaux"
           }
         ],
@@ -580,21 +580,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Espace de travail"
         },
         "author": {
-          "value": "llv_julien_ferrand",
+          "value": "pap_julien_ferrand",
           "label": "Julien Ferrand"
         },
         "published_at": "@now:-37d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-eta-004.jpg",
+        "image": "/papershop/p/a/pap-mob-eta-004.jpg",
         "related_skus": [
-          "LLV-MOB-ETA-001",
-          "LLV-MOB-ETA-004",
-          "LLV-MOB-CAI-003"
+          "PAP-MOB-ETA-001",
+          "PAP-MOB-ETA-004",
+          "PAP-MOB-CAI-003"
         ]
       },
       {
@@ -608,11 +608,11 @@
         "meta_title": "Offrir un livre à quelqu'un dont on ignore les goûts",
         "tags": [
           {
-            "value": "llv_gift_ideas",
+            "value": "pap_gift_ideas",
             "label": "Idées cadeaux"
           },
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Classiques"
           }
         ],
@@ -621,21 +621,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "llv_reading",
+          "value": "pap_reading",
           "label": "Lecture"
         },
         "author": {
-          "value": "llv_margaux_dubreuil",
+          "value": "pap_margaux_dubreuil",
           "label": "Margaux Dubreuil"
         },
         "published_at": "@now:-12d",
         "reading_time": 4,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-liv-alb-003.jpg",
+        "image": "/papershop/p/a/pap-liv-alb-003.jpg",
         "related_skus": [
-          "LLV-LIV-ALB-003",
-          "LLV-LIV-ART-002",
-          "LLV-LIV-POE-001"
+          "PAP-LIV-ALB-003",
+          "PAP-LIV-ART-002",
+          "PAP-LIV-POE-001"
         ]
       },
       {
@@ -649,7 +649,7 @@
         "meta_title": "Le papier recyclé passe-t-il vraiment en imprimante",
         "tags": [
           {
-            "value": "llv_paper",
+            "value": "pap_paper",
             "label": "Papier"
           }
         ],
@@ -658,21 +658,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "llv_paper_choice",
+          "value": "pap_paper_choice",
           "label": "Choisir son papier"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-28d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-pap-mac-001.jpg",
+        "image": "/papershop/p/a/pap-pap-mac-001.jpg",
         "related_skus": [
-          "LLV-PAP-MAC-001",
-          "LLV-PAP-MAC-004",
-          "LLV-PAP-MAC-007"
+          "PAP-PAP-MAC-001",
+          "PAP-PAP-MAC-004",
+          "PAP-PAP-MAC-007"
         ]
       },
       {
@@ -686,11 +686,11 @@
         "meta_title": "Une liseuse qui ne réveille pas la personne à côté",
         "tags": [
           {
-            "value": "llv_lighting",
+            "value": "pap_lighting",
             "label": "Éclairage"
           },
           {
-            "value": "llv_gift_ideas",
+            "value": "pap_gift_ideas",
             "label": "Idées cadeaux"
           }
         ],
@@ -699,21 +699,21 @@
           "label": "Article de blog"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Espace de travail"
         },
         "author": {
-          "value": "llv_nadia_belkacem",
+          "value": "pap_nadia_belkacem",
           "label": "Nadia Belkacem"
         },
         "published_at": "@now:-48d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-lis-002.jpg",
+        "image": "/papershop/p/a/pap-mob-lis-002.jpg",
         "related_skus": [
-          "LLV-MOB-LIS-001",
-          "LLV-MOB-LIS-002",
-          "LLV-MOB-FAU-001"
+          "PAP-MOB-LIS-001",
+          "PAP-MOB-LIS-002",
+          "PAP-MOB-FAU-001"
         ]
       }
     ]
@@ -732,11 +732,11 @@
         "meta_title": "Paper weight, and why 80 gsm is not always enough",
         "tags": [
           {
-            "value": "llv_paper",
+            "value": "pap_paper",
             "label": "Paper"
           },
           {
-            "value": "llv_notebooks",
+            "value": "pap_notebooks",
             "label": "Notebooks"
           }
         ],
@@ -745,21 +745,21 @@
           "label": "Buying guide"
         },
         "topic": {
-          "value": "llv_paper_choice",
+          "value": "pap_paper_choice",
           "label": "Choosing paper"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-3d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-pap-mac-002.jpg",
+        "image": "/papershop/p/a/pap-pap-mac-002.jpg",
         "related_skus": [
-          "LLV-PAP-MAC-002",
-          "LLV-PAP-MAC-003",
-          "LLV-PAP-DES-001"
+          "PAP-PAP-MAC-002",
+          "PAP-PAP-MAC-003",
+          "PAP-PAP-DES-001"
         ]
       },
       {
@@ -773,11 +773,11 @@
         "meta_title": "French ruled, lined or dotted: which ruling for which use",
         "tags": [
           {
-            "value": "llv_notebooks",
+            "value": "pap_notebooks",
             "label": "Notebooks"
           },
           {
-            "value": "llv_paper",
+            "value": "pap_paper",
             "label": "Paper"
           }
         ],
@@ -786,21 +786,21 @@
           "label": "Buying guide"
         },
         "topic": {
-          "value": "llv_paper_choice",
+          "value": "pap_paper_choice",
           "label": "Choosing paper"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-11d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-pap-cah-001.jpg",
+        "image": "/papershop/p/a/pap-pap-cah-001.jpg",
         "related_skus": [
-          "LLV-PAP-CAH-001",
-          "LLV-PAP-CAH-002",
-          "LLV-PAP-CAH-008"
+          "PAP-PAP-CAH-001",
+          "PAP-PAP-CAH-002",
+          "PAP-PAP-CAH-008"
         ]
       },
       {
@@ -814,7 +814,7 @@
         "meta_title": "Looking after a fountain pen without taking it apart",
         "tags": [
           {
-            "value": "llv_fountain_pens",
+            "value": "pap_fountain_pens",
             "label": "Fountain pens"
           }
         ],
@@ -823,21 +823,21 @@
           "label": "Buying guide"
         },
         "topic": {
-          "value": "llv_writing",
+          "value": "pap_writing",
           "label": "Writing"
         },
         "author": {
-          "value": "llv_thomas_reverdy",
+          "value": "pap_thomas_reverdy",
           "label": "Thomas Reverdy"
         },
         "published_at": "@now:-6d",
         "reading_time": 7,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-pap-plu-001.jpg",
+        "image": "/papershop/p/a/pap-pap-plu-001.jpg",
         "related_skus": [
-          "LLV-PAP-PLU-001",
-          "LLV-PAP-PLU-002",
-          "LLV-PAP-ENC-001"
+          "PAP-PAP-PLU-001",
+          "PAP-PAP-PLU-002",
+          "PAP-PAP-ENC-001"
         ]
       },
       {
@@ -851,7 +851,7 @@
         "meta_title": "Washable inks: what the word actually means",
         "tags": [
           {
-            "value": "llv_fountain_pens",
+            "value": "pap_fountain_pens",
             "label": "Fountain pens"
           }
         ],
@@ -860,21 +860,21 @@
           "label": "Blog post"
         },
         "topic": {
-          "value": "llv_writing",
+          "value": "pap_writing",
           "label": "Writing"
         },
         "author": {
-          "value": "llv_thomas_reverdy",
+          "value": "pap_thomas_reverdy",
           "label": "Thomas Reverdy"
         },
         "published_at": "@now:-19d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-pap-enc-003.jpg",
+        "image": "/papershop/p/a/pap-pap-enc-003.jpg",
         "related_skus": [
-          "LLV-PAP-ENC-001",
-          "LLV-PAP-ENC-003",
-          "LLV-PAP-ENC-005"
+          "PAP-PAP-ENC-001",
+          "PAP-PAP-ENC-003",
+          "PAP-PAP-ENC-005"
         ]
       },
       {
@@ -888,7 +888,7 @@
         "meta_title": "Building a bookcase that will not sag under the books",
         "tags": [
           {
-            "value": "llv_bookcases",
+            "value": "pap_bookcases",
             "label": "Bookcases"
           }
         ],
@@ -897,21 +897,21 @@
           "label": "Buying guide"
         },
         "topic": {
-          "value": "llv_furniture_care",
+          "value": "pap_furniture_care",
           "label": "Furniture care"
         },
         "author": {
-          "value": "llv_julien_ferrand",
+          "value": "pap_julien_ferrand",
           "label": "Julien Ferrand"
         },
         "published_at": "@now:-2d",
         "reading_time": 8,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-mob-bib-002.jpg",
+        "image": "/papershop/p/a/pap-mob-bib-002.jpg",
         "related_skus": [
-          "LLV-MOB-BIB-001",
-          "LLV-MOB-BIB-002",
-          "LLV-MOB-BIB-007"
+          "PAP-MOB-BIB-001",
+          "PAP-MOB-BIB-002",
+          "PAP-MOB-BIB-007"
         ]
       },
       {
@@ -925,11 +925,11 @@
         "meta_title": "Oak, beech or walnut: what separates them in use",
         "tags": [
           {
-            "value": "llv_desks",
+            "value": "pap_desks",
             "label": "Desks"
           },
           {
-            "value": "llv_bookcases",
+            "value": "pap_bookcases",
             "label": "Bookcases"
           }
         ],
@@ -938,21 +938,21 @@
           "label": "Buying guide"
         },
         "topic": {
-          "value": "llv_furniture_care",
+          "value": "pap_furniture_care",
           "label": "Furniture care"
         },
         "author": {
-          "value": "llv_julien_ferrand",
+          "value": "pap_julien_ferrand",
           "label": "Julien Ferrand"
         },
         "published_at": "@now:-26d",
         "reading_time": 7,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-bur-003.jpg",
+        "image": "/papershop/p/a/pap-mob-bur-003.jpg",
         "related_skus": [
-          "LLV-MOB-BUR-001",
-          "LLV-MOB-BUR-003",
-          "LLV-MOB-BIB-004"
+          "PAP-MOB-BUR-001",
+          "PAP-MOB-BUR-003",
+          "PAP-MOB-BIB-004"
         ]
       },
       {
@@ -966,11 +966,11 @@
         "meta_title": "Setting a sit-stand desk to the right height",
         "tags": [
           {
-            "value": "llv_desks",
+            "value": "pap_desks",
             "label": "Desks"
           },
           {
-            "value": "llv_ergonomics",
+            "value": "pap_ergonomics",
             "label": "Ergonomics"
           }
         ],
@@ -979,21 +979,21 @@
           "label": "Buying guide"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Workspace"
         },
         "author": {
-          "value": "llv_nadia_belkacem",
+          "value": "pap_nadia_belkacem",
           "label": "Nadia Belkacem"
         },
         "published_at": "@now:-8d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-mob-asd-001.jpg",
+        "image": "/papershop/p/a/pap-mob-asd-001.jpg",
         "related_skus": [
-          "LLV-MOB-ASD-001",
-          "LLV-MOB-ASD-004",
-          "LLV-MOB-CHB-001"
+          "PAP-MOB-ASD-001",
+          "PAP-MOB-ASD-004",
+          "PAP-MOB-CHB-001"
         ]
       },
       {
@@ -1007,11 +1007,11 @@
         "meta_title": "Lighting a work surface without tiring your eyes",
         "tags": [
           {
-            "value": "llv_lighting",
+            "value": "pap_lighting",
             "label": "Lighting"
           },
           {
-            "value": "llv_ergonomics",
+            "value": "pap_ergonomics",
             "label": "Ergonomics"
           }
         ],
@@ -1020,21 +1020,21 @@
           "label": "Buying guide"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Workspace"
         },
         "author": {
-          "value": "llv_nadia_belkacem",
+          "value": "pap_nadia_belkacem",
           "label": "Nadia Belkacem"
         },
         "published_at": "@now:-14d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-lam-001.jpg",
+        "image": "/papershop/p/a/pap-mob-lam-001.jpg",
         "related_skus": [
-          "LLV-MOB-LAM-001",
-          "LLV-MOB-LAM-004",
-          "LLV-MOB-LIS-001"
+          "PAP-MOB-LAM-001",
+          "PAP-MOB-LAM-004",
+          "PAP-MOB-LIS-001"
         ]
       },
       {
@@ -1048,11 +1048,11 @@
         "meta_title": "What public domain actually means on a cover",
         "tags": [
           {
-            "value": "llv_public_domain",
+            "value": "pap_public_domain",
             "label": "Public domain"
           },
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Classics"
           }
         ],
@@ -1061,21 +1061,21 @@
           "label": "Blog post"
         },
         "topic": {
-          "value": "llv_reading",
+          "value": "pap_reading",
           "label": "Reading"
         },
         "author": {
-          "value": "llv_margaux_dubreuil",
+          "value": "pap_margaux_dubreuil",
           "label": "Margaux Dubreuil"
         },
         "published_at": "@now:-5d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-liv-cla-001.jpg",
+        "image": "/papershop/p/a/pap-liv-cla-001.jpg",
         "related_skus": [
-          "LLV-LIV-CLA-001",
-          "LLV-LIV-CLA-002",
-          "LLV-LIV-POE-001"
+          "PAP-LIV-CLA-001",
+          "PAP-LIV-CLA-002",
+          "PAP-LIV-POE-001"
         ]
       },
       {
@@ -1089,11 +1089,11 @@
         "meta_title": "Where to start when the classics feel daunting",
         "tags": [
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Classics"
           },
           {
-            "value": "llv_gift_ideas",
+            "value": "pap_gift_ideas",
             "label": "Gift ideas"
           }
         ],
@@ -1102,21 +1102,21 @@
           "label": "Blog post"
         },
         "topic": {
-          "value": "llv_reading",
+          "value": "pap_reading",
           "label": "Reading"
         },
         "author": {
-          "value": "llv_margaux_dubreuil",
+          "value": "pap_margaux_dubreuil",
           "label": "Margaux Dubreuil"
         },
         "published_at": "@now:-22d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-liv-sff-001.jpg",
+        "image": "/papershop/p/a/pap-liv-sff-001.jpg",
         "related_skus": [
-          "LLV-LIV-SFF-001",
-          "LLV-LIV-ADO-001",
-          "LLV-LIV-CLA-005"
+          "PAP-LIV-SFF-001",
+          "PAP-LIV-ADO-001",
+          "PAP-LIV-CLA-005"
         ]
       },
       {
@@ -1130,11 +1130,11 @@
         "meta_title": "Paperback, hardcover, perfect bound: which one lasts",
         "tags": [
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Classics"
           },
           {
-            "value": "llv_notebooks",
+            "value": "pap_notebooks",
             "label": "Notebooks"
           }
         ],
@@ -1143,21 +1143,21 @@
           "label": "Buying guide"
         },
         "topic": {
-          "value": "llv_bookbinding",
+          "value": "pap_bookbinding",
           "label": "Bookbinding"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-31d",
         "reading_time": 6,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-liv-cla-002.jpg",
+        "image": "/papershop/p/a/pap-liv-cla-002.jpg",
         "related_skus": [
-          "LLV-LIV-CLA-002",
-          "LLV-LIV-CLA-006",
-          "LLV-PAP-CAH-004"
+          "PAP-LIV-CLA-002",
+          "PAP-LIV-CLA-006",
+          "PAP-PAP-CAH-004"
         ]
       },
       {
@@ -1171,7 +1171,7 @@
         "meta_title": "Repairing a damaged binding without regluing the whole thing",
         "tags": [
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Classics"
           }
         ],
@@ -1180,21 +1180,21 @@
           "label": "Buying guide"
         },
         "topic": {
-          "value": "llv_bookbinding",
+          "value": "pap_bookbinding",
           "label": "Bookbinding"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-44d",
         "reading_time": 8,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-liv-nou-004.jpg",
+        "image": "/papershop/p/a/pap-liv-nou-004.jpg",
         "related_skus": [
-          "LLV-LIV-NOU-004",
-          "LLV-LIV-HIS-001",
-          "LLV-LIV-CLA-008"
+          "PAP-LIV-NOU-004",
+          "PAP-LIV-HIS-001",
+          "PAP-LIV-CLA-008"
         ]
       },
       {
@@ -1208,11 +1208,11 @@
         "meta_title": "A sketchbook that will take a watercolour wash",
         "tags": [
           {
-            "value": "llv_paper",
+            "value": "pap_paper",
             "label": "Paper"
           },
           {
-            "value": "llv_notebooks",
+            "value": "pap_notebooks",
             "label": "Notebooks"
           }
         ],
@@ -1221,21 +1221,21 @@
           "label": "Buying guide"
         },
         "topic": {
-          "value": "llv_paper_choice",
+          "value": "pap_paper_choice",
           "label": "Choosing paper"
         },
         "author": {
-          "value": "llv_thomas_reverdy",
+          "value": "pap_thomas_reverdy",
           "label": "Thomas Reverdy"
         },
         "published_at": "@now:-17d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-pap-cro-002.jpg",
+        "image": "/papershop/p/a/pap-pap-cro-002.jpg",
         "related_skus": [
-          "LLV-PAP-CRO-001",
-          "LLV-PAP-CRO-002",
-          "LLV-PAP-DES-003"
+          "PAP-PAP-CRO-001",
+          "PAP-PAP-CRO-002",
+          "PAP-PAP-DES-003"
         ]
       },
       {
@@ -1249,7 +1249,7 @@
         "meta_title": "Choosing a desk chair without trusting the number of adjustments",
         "tags": [
           {
-            "value": "llv_ergonomics",
+            "value": "pap_ergonomics",
             "label": "Ergonomics"
           }
         ],
@@ -1258,21 +1258,21 @@
           "label": "Buying guide"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Workspace"
         },
         "author": {
-          "value": "llv_nadia_belkacem",
+          "value": "pap_nadia_belkacem",
           "label": "Nadia Belkacem"
         },
         "published_at": "@now:-9d",
         "reading_time": 7,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-chb-002.jpg",
+        "image": "/papershop/p/a/pap-mob-chb-002.jpg",
         "related_skus": [
-          "LLV-MOB-CHB-001",
-          "LLV-MOB-CHB-002",
-          "LLV-MOB-CHB-008"
+          "PAP-MOB-CHB-001",
+          "PAP-MOB-CHB-002",
+          "PAP-MOB-CHB-008"
         ]
       },
       {
@@ -1286,11 +1286,11 @@
         "meta_title": "Fitting five hundred books into eight square metres",
         "tags": [
           {
-            "value": "llv_bookcases",
+            "value": "pap_bookcases",
             "label": "Bookcases"
           },
           {
-            "value": "llv_desks",
+            "value": "pap_desks",
             "label": "Desks"
           }
         ],
@@ -1299,21 +1299,21 @@
           "label": "Blog post"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Workspace"
         },
         "author": {
-          "value": "llv_julien_ferrand",
+          "value": "pap_julien_ferrand",
           "label": "Julien Ferrand"
         },
         "published_at": "@now:-37d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-eta-004.jpg",
+        "image": "/papershop/p/a/pap-mob-eta-004.jpg",
         "related_skus": [
-          "LLV-MOB-ETA-001",
-          "LLV-MOB-ETA-004",
-          "LLV-MOB-CAI-003"
+          "PAP-MOB-ETA-001",
+          "PAP-MOB-ETA-004",
+          "PAP-MOB-CAI-003"
         ]
       },
       {
@@ -1327,11 +1327,11 @@
         "meta_title": "Giving a book to someone whose taste you do not know",
         "tags": [
           {
-            "value": "llv_gift_ideas",
+            "value": "pap_gift_ideas",
             "label": "Gift ideas"
           },
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Classics"
           }
         ],
@@ -1340,21 +1340,21 @@
           "label": "Blog post"
         },
         "topic": {
-          "value": "llv_reading",
+          "value": "pap_reading",
           "label": "Reading"
         },
         "author": {
-          "value": "llv_margaux_dubreuil",
+          "value": "pap_margaux_dubreuil",
           "label": "Margaux Dubreuil"
         },
         "published_at": "@now:-12d",
         "reading_time": 4,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-liv-alb-003.jpg",
+        "image": "/papershop/p/a/pap-liv-alb-003.jpg",
         "related_skus": [
-          "LLV-LIV-ALB-003",
-          "LLV-LIV-ART-002",
-          "LLV-LIV-POE-001"
+          "PAP-LIV-ALB-003",
+          "PAP-LIV-ART-002",
+          "PAP-LIV-POE-001"
         ]
       },
       {
@@ -1368,7 +1368,7 @@
         "meta_title": "Does recycled paper really go through a printer",
         "tags": [
           {
-            "value": "llv_paper",
+            "value": "pap_paper",
             "label": "Paper"
           }
         ],
@@ -1377,21 +1377,21 @@
           "label": "Blog post"
         },
         "topic": {
-          "value": "llv_paper_choice",
+          "value": "pap_paper_choice",
           "label": "Choosing paper"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-28d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-pap-mac-001.jpg",
+        "image": "/papershop/p/a/pap-pap-mac-001.jpg",
         "related_skus": [
-          "LLV-PAP-MAC-001",
-          "LLV-PAP-MAC-004",
-          "LLV-PAP-MAC-007"
+          "PAP-PAP-MAC-001",
+          "PAP-PAP-MAC-004",
+          "PAP-PAP-MAC-007"
         ]
       },
       {
@@ -1405,11 +1405,11 @@
         "meta_title": "A reading lamp that will not wake the person beside you",
         "tags": [
           {
-            "value": "llv_lighting",
+            "value": "pap_lighting",
             "label": "Lighting"
           },
           {
-            "value": "llv_gift_ideas",
+            "value": "pap_gift_ideas",
             "label": "Gift ideas"
           }
         ],
@@ -1418,21 +1418,21 @@
           "label": "Blog post"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Workspace"
         },
         "author": {
-          "value": "llv_nadia_belkacem",
+          "value": "pap_nadia_belkacem",
           "label": "Nadia Belkacem"
         },
         "published_at": "@now:-48d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-lis-002.jpg",
+        "image": "/papershop/p/a/pap-mob-lis-002.jpg",
         "related_skus": [
-          "LLV-MOB-LIS-001",
-          "LLV-MOB-LIS-002",
-          "LLV-MOB-FAU-001"
+          "PAP-MOB-LIS-001",
+          "PAP-MOB-LIS-002",
+          "PAP-MOB-FAU-001"
         ]
       }
     ]
@@ -1451,11 +1451,11 @@
         "meta_title": "Papiergewicht, und warum 80 g nicht immer reichen",
         "tags": [
           {
-            "value": "llv_paper",
+            "value": "pap_paper",
             "label": "Papiersorten"
           },
           {
-            "value": "llv_notebooks",
+            "value": "pap_notebooks",
             "label": "Notizbücher"
           }
         ],
@@ -1464,21 +1464,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "llv_paper_choice",
+          "value": "pap_paper_choice",
           "label": "Papierwahl"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-3d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-pap-mac-002.jpg",
+        "image": "/papershop/p/a/pap-pap-mac-002.jpg",
         "related_skus": [
-          "LLV-PAP-MAC-002",
-          "LLV-PAP-MAC-003",
-          "LLV-PAP-DES-001"
+          "PAP-PAP-MAC-002",
+          "PAP-PAP-MAC-003",
+          "PAP-PAP-DES-001"
         ]
       },
       {
@@ -1492,11 +1492,11 @@
         "meta_title": "Lineatur 28, liniert oder gepunktet: welche Linierung wofür",
         "tags": [
           {
-            "value": "llv_notebooks",
+            "value": "pap_notebooks",
             "label": "Notizbücher"
           },
           {
-            "value": "llv_paper",
+            "value": "pap_paper",
             "label": "Papiersorten"
           }
         ],
@@ -1505,21 +1505,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "llv_paper_choice",
+          "value": "pap_paper_choice",
           "label": "Papierwahl"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-11d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-pap-cah-001.jpg",
+        "image": "/papershop/p/a/pap-pap-cah-001.jpg",
         "related_skus": [
-          "LLV-PAP-CAH-001",
-          "LLV-PAP-CAH-002",
-          "LLV-PAP-CAH-008"
+          "PAP-PAP-CAH-001",
+          "PAP-PAP-CAH-002",
+          "PAP-PAP-CAH-008"
         ]
       },
       {
@@ -1533,7 +1533,7 @@
         "meta_title": "Einen Füllhalter pflegen, ohne ihn zu zerlegen",
         "tags": [
           {
-            "value": "llv_fountain_pens",
+            "value": "pap_fountain_pens",
             "label": "Füllhalter"
           }
         ],
@@ -1542,21 +1542,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "llv_writing",
+          "value": "pap_writing",
           "label": "Schreiben"
         },
         "author": {
-          "value": "llv_thomas_reverdy",
+          "value": "pap_thomas_reverdy",
           "label": "Thomas Reverdy"
         },
         "published_at": "@now:-6d",
         "reading_time": 7,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-pap-plu-001.jpg",
+        "image": "/papershop/p/a/pap-pap-plu-001.jpg",
         "related_skus": [
-          "LLV-PAP-PLU-001",
-          "LLV-PAP-PLU-002",
-          "LLV-PAP-ENC-001"
+          "PAP-PAP-PLU-001",
+          "PAP-PAP-PLU-002",
+          "PAP-PAP-ENC-001"
         ]
       },
       {
@@ -1570,7 +1570,7 @@
         "meta_title": "Auswaschbare Tinten: was das Wort wirklich heißt",
         "tags": [
           {
-            "value": "llv_fountain_pens",
+            "value": "pap_fountain_pens",
             "label": "Füllhalter"
           }
         ],
@@ -1579,21 +1579,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "llv_writing",
+          "value": "pap_writing",
           "label": "Schreiben"
         },
         "author": {
-          "value": "llv_thomas_reverdy",
+          "value": "pap_thomas_reverdy",
           "label": "Thomas Reverdy"
         },
         "published_at": "@now:-19d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-pap-enc-003.jpg",
+        "image": "/papershop/p/a/pap-pap-enc-003.jpg",
         "related_skus": [
-          "LLV-PAP-ENC-001",
-          "LLV-PAP-ENC-003",
-          "LLV-PAP-ENC-005"
+          "PAP-PAP-ENC-001",
+          "PAP-PAP-ENC-003",
+          "PAP-PAP-ENC-005"
         ]
       },
       {
@@ -1607,7 +1607,7 @@
         "meta_title": "Ein Bücherregal bauen, das unter Büchern nicht durchhängt",
         "tags": [
           {
-            "value": "llv_bookcases",
+            "value": "pap_bookcases",
             "label": "Bücherregale"
           }
         ],
@@ -1616,21 +1616,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "llv_furniture_care",
+          "value": "pap_furniture_care",
           "label": "Möbelpflege"
         },
         "author": {
-          "value": "llv_julien_ferrand",
+          "value": "pap_julien_ferrand",
           "label": "Julien Ferrand"
         },
         "published_at": "@now:-2d",
         "reading_time": 8,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-mob-bib-002.jpg",
+        "image": "/papershop/p/a/pap-mob-bib-002.jpg",
         "related_skus": [
-          "LLV-MOB-BIB-001",
-          "LLV-MOB-BIB-002",
-          "LLV-MOB-BIB-007"
+          "PAP-MOB-BIB-001",
+          "PAP-MOB-BIB-002",
+          "PAP-MOB-BIB-007"
         ]
       },
       {
@@ -1644,11 +1644,11 @@
         "meta_title": "Eiche, Buche oder Nussbaum: was sie im Gebrauch unterscheidet",
         "tags": [
           {
-            "value": "llv_desks",
+            "value": "pap_desks",
             "label": "Schreibtische"
           },
           {
-            "value": "llv_bookcases",
+            "value": "pap_bookcases",
             "label": "Bücherregale"
           }
         ],
@@ -1657,21 +1657,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "llv_furniture_care",
+          "value": "pap_furniture_care",
           "label": "Möbelpflege"
         },
         "author": {
-          "value": "llv_julien_ferrand",
+          "value": "pap_julien_ferrand",
           "label": "Julien Ferrand"
         },
         "published_at": "@now:-26d",
         "reading_time": 7,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-bur-003.jpg",
+        "image": "/papershop/p/a/pap-mob-bur-003.jpg",
         "related_skus": [
-          "LLV-MOB-BUR-001",
-          "LLV-MOB-BUR-003",
-          "LLV-MOB-BIB-004"
+          "PAP-MOB-BUR-001",
+          "PAP-MOB-BUR-003",
+          "PAP-MOB-BIB-004"
         ]
       },
       {
@@ -1685,11 +1685,11 @@
         "meta_title": "Einen Steh-Sitz-Schreibtisch richtig einstellen",
         "tags": [
           {
-            "value": "llv_desks",
+            "value": "pap_desks",
             "label": "Schreibtische"
           },
           {
-            "value": "llv_ergonomics",
+            "value": "pap_ergonomics",
             "label": "Ergonomie"
           }
         ],
@@ -1698,21 +1698,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Arbeitsplatz"
         },
         "author": {
-          "value": "llv_nadia_belkacem",
+          "value": "pap_nadia_belkacem",
           "label": "Nadia Belkacem"
         },
         "published_at": "@now:-8d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-mob-asd-001.jpg",
+        "image": "/papershop/p/a/pap-mob-asd-001.jpg",
         "related_skus": [
-          "LLV-MOB-ASD-001",
-          "LLV-MOB-ASD-004",
-          "LLV-MOB-CHB-001"
+          "PAP-MOB-ASD-001",
+          "PAP-MOB-ASD-004",
+          "PAP-MOB-CHB-001"
         ]
       },
       {
@@ -1726,11 +1726,11 @@
         "meta_title": "Eine Arbeitsfläche beleuchten, ohne die Augen zu ermüden",
         "tags": [
           {
-            "value": "llv_lighting",
+            "value": "pap_lighting",
             "label": "Beleuchtung"
           },
           {
-            "value": "llv_ergonomics",
+            "value": "pap_ergonomics",
             "label": "Ergonomie"
           }
         ],
@@ -1739,21 +1739,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Arbeitsplatz"
         },
         "author": {
-          "value": "llv_nadia_belkacem",
+          "value": "pap_nadia_belkacem",
           "label": "Nadia Belkacem"
         },
         "published_at": "@now:-14d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-lam-001.jpg",
+        "image": "/papershop/p/a/pap-mob-lam-001.jpg",
         "related_skus": [
-          "LLV-MOB-LAM-001",
-          "LLV-MOB-LAM-004",
-          "LLV-MOB-LIS-001"
+          "PAP-MOB-LAM-001",
+          "PAP-MOB-LAM-004",
+          "PAP-MOB-LIS-001"
         ]
       },
       {
@@ -1767,11 +1767,11 @@
         "meta_title": "Was Gemeinfreiheit auf einem Buchdeckel bedeutet",
         "tags": [
           {
-            "value": "llv_public_domain",
+            "value": "pap_public_domain",
             "label": "Gemeinfreiheit"
           },
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Klassiker"
           }
         ],
@@ -1780,21 +1780,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "llv_reading",
+          "value": "pap_reading",
           "label": "Lesen"
         },
         "author": {
-          "value": "llv_margaux_dubreuil",
+          "value": "pap_margaux_dubreuil",
           "label": "Margaux Dubreuil"
         },
         "published_at": "@now:-5d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-liv-cla-001.jpg",
+        "image": "/papershop/p/a/pap-liv-cla-001.jpg",
         "related_skus": [
-          "LLV-LIV-CLA-001",
-          "LLV-LIV-CLA-002",
-          "LLV-LIV-POE-001"
+          "PAP-LIV-CLA-001",
+          "PAP-LIV-CLA-002",
+          "PAP-LIV-POE-001"
         ]
       },
       {
@@ -1808,11 +1808,11 @@
         "meta_title": "Womit anfangen, wenn Klassiker abschrecken",
         "tags": [
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Klassiker"
           },
           {
-            "value": "llv_gift_ideas",
+            "value": "pap_gift_ideas",
             "label": "Geschenkideen"
           }
         ],
@@ -1821,21 +1821,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "llv_reading",
+          "value": "pap_reading",
           "label": "Lesen"
         },
         "author": {
-          "value": "llv_margaux_dubreuil",
+          "value": "pap_margaux_dubreuil",
           "label": "Margaux Dubreuil"
         },
         "published_at": "@now:-22d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-liv-sff-001.jpg",
+        "image": "/papershop/p/a/pap-liv-sff-001.jpg",
         "related_skus": [
-          "LLV-LIV-SFF-001",
-          "LLV-LIV-ADO-001",
-          "LLV-LIV-CLA-005"
+          "PAP-LIV-SFF-001",
+          "PAP-LIV-ADO-001",
+          "PAP-LIV-CLA-005"
         ]
       },
       {
@@ -1849,11 +1849,11 @@
         "meta_title": "Broschiert, gebunden, klebegebunden: was hält",
         "tags": [
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Klassiker"
           },
           {
-            "value": "llv_notebooks",
+            "value": "pap_notebooks",
             "label": "Notizbücher"
           }
         ],
@@ -1862,21 +1862,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "llv_bookbinding",
+          "value": "pap_bookbinding",
           "label": "Buchbinderei"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-31d",
         "reading_time": 6,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-liv-cla-002.jpg",
+        "image": "/papershop/p/a/pap-liv-cla-002.jpg",
         "related_skus": [
-          "LLV-LIV-CLA-002",
-          "LLV-LIV-CLA-006",
-          "LLV-PAP-CAH-004"
+          "PAP-LIV-CLA-002",
+          "PAP-LIV-CLA-006",
+          "PAP-PAP-CAH-004"
         ]
       },
       {
@@ -1890,7 +1890,7 @@
         "meta_title": "Eine beschädigte Bindung reparieren, ohne alles neu zu leimen",
         "tags": [
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Klassiker"
           }
         ],
@@ -1899,21 +1899,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "llv_bookbinding",
+          "value": "pap_bookbinding",
           "label": "Buchbinderei"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-44d",
         "reading_time": 8,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-liv-nou-004.jpg",
+        "image": "/papershop/p/a/pap-liv-nou-004.jpg",
         "related_skus": [
-          "LLV-LIV-NOU-004",
-          "LLV-LIV-HIS-001",
-          "LLV-LIV-CLA-008"
+          "PAP-LIV-NOU-004",
+          "PAP-LIV-HIS-001",
+          "PAP-LIV-CLA-008"
         ]
       },
       {
@@ -1927,11 +1927,11 @@
         "meta_title": "Ein Skizzenbuch, das Aquarell verträgt",
         "tags": [
           {
-            "value": "llv_paper",
+            "value": "pap_paper",
             "label": "Papiersorten"
           },
           {
-            "value": "llv_notebooks",
+            "value": "pap_notebooks",
             "label": "Notizbücher"
           }
         ],
@@ -1940,21 +1940,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "llv_paper_choice",
+          "value": "pap_paper_choice",
           "label": "Papierwahl"
         },
         "author": {
-          "value": "llv_thomas_reverdy",
+          "value": "pap_thomas_reverdy",
           "label": "Thomas Reverdy"
         },
         "published_at": "@now:-17d",
         "reading_time": 6,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-pap-cro-002.jpg",
+        "image": "/papershop/p/a/pap-pap-cro-002.jpg",
         "related_skus": [
-          "LLV-PAP-CRO-001",
-          "LLV-PAP-CRO-002",
-          "LLV-PAP-DES-003"
+          "PAP-PAP-CRO-001",
+          "PAP-PAP-CRO-002",
+          "PAP-PAP-DES-003"
         ]
       },
       {
@@ -1968,7 +1968,7 @@
         "meta_title": "Einen Bürostuhl wählen, ohne auf die Zahl der Einstellungen zu achten",
         "tags": [
           {
-            "value": "llv_ergonomics",
+            "value": "pap_ergonomics",
             "label": "Ergonomie"
           }
         ],
@@ -1977,21 +1977,21 @@
           "label": "Kaufberatung"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Arbeitsplatz"
         },
         "author": {
-          "value": "llv_nadia_belkacem",
+          "value": "pap_nadia_belkacem",
           "label": "Nadia Belkacem"
         },
         "published_at": "@now:-9d",
         "reading_time": 7,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-chb-002.jpg",
+        "image": "/papershop/p/a/pap-mob-chb-002.jpg",
         "related_skus": [
-          "LLV-MOB-CHB-001",
-          "LLV-MOB-CHB-002",
-          "LLV-MOB-CHB-008"
+          "PAP-MOB-CHB-001",
+          "PAP-MOB-CHB-002",
+          "PAP-MOB-CHB-008"
         ]
       },
       {
@@ -2005,11 +2005,11 @@
         "meta_title": "Fünfhundert Bücher auf acht Quadratmetern unterbringen",
         "tags": [
           {
-            "value": "llv_bookcases",
+            "value": "pap_bookcases",
             "label": "Bücherregale"
           },
           {
-            "value": "llv_desks",
+            "value": "pap_desks",
             "label": "Schreibtische"
           }
         ],
@@ -2018,21 +2018,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Arbeitsplatz"
         },
         "author": {
-          "value": "llv_julien_ferrand",
+          "value": "pap_julien_ferrand",
           "label": "Julien Ferrand"
         },
         "published_at": "@now:-37d",
         "reading_time": 5,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-eta-004.jpg",
+        "image": "/papershop/p/a/pap-mob-eta-004.jpg",
         "related_skus": [
-          "LLV-MOB-ETA-001",
-          "LLV-MOB-ETA-004",
-          "LLV-MOB-CAI-003"
+          "PAP-MOB-ETA-001",
+          "PAP-MOB-ETA-004",
+          "PAP-MOB-CAI-003"
         ]
       },
       {
@@ -2046,11 +2046,11 @@
         "meta_title": "Ein Buch verschenken, wenn man den Geschmack nicht kennt",
         "tags": [
           {
-            "value": "llv_gift_ideas",
+            "value": "pap_gift_ideas",
             "label": "Geschenkideen"
           },
           {
-            "value": "llv_classics",
+            "value": "pap_classics",
             "label": "Klassiker"
           }
         ],
@@ -2059,21 +2059,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "llv_reading",
+          "value": "pap_reading",
           "label": "Lesen"
         },
         "author": {
-          "value": "llv_margaux_dubreuil",
+          "value": "pap_margaux_dubreuil",
           "label": "Margaux Dubreuil"
         },
         "published_at": "@now:-12d",
         "reading_time": 4,
         "is_featured": true,
-        "image": "/papershop/l/l/llv-liv-alb-003.jpg",
+        "image": "/papershop/p/a/pap-liv-alb-003.jpg",
         "related_skus": [
-          "LLV-LIV-ALB-003",
-          "LLV-LIV-ART-002",
-          "LLV-LIV-POE-001"
+          "PAP-LIV-ALB-003",
+          "PAP-LIV-ART-002",
+          "PAP-LIV-POE-001"
         ]
       },
       {
@@ -2087,7 +2087,7 @@
         "meta_title": "Läuft Recyclingpapier wirklich durch den Drucker",
         "tags": [
           {
-            "value": "llv_paper",
+            "value": "pap_paper",
             "label": "Papiersorten"
           }
         ],
@@ -2096,21 +2096,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "llv_paper_choice",
+          "value": "pap_paper_choice",
           "label": "Papierwahl"
         },
         "author": {
-          "value": "llv_elise_marchand",
+          "value": "pap_elise_marchand",
           "label": "Élise Marchand"
         },
         "published_at": "@now:-28d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-pap-mac-001.jpg",
+        "image": "/papershop/p/a/pap-pap-mac-001.jpg",
         "related_skus": [
-          "LLV-PAP-MAC-001",
-          "LLV-PAP-MAC-004",
-          "LLV-PAP-MAC-007"
+          "PAP-PAP-MAC-001",
+          "PAP-PAP-MAC-004",
+          "PAP-PAP-MAC-007"
         ]
       },
       {
@@ -2124,11 +2124,11 @@
         "meta_title": "Eine Leseleuchte, die den Menschen daneben nicht weckt",
         "tags": [
           {
-            "value": "llv_lighting",
+            "value": "pap_lighting",
             "label": "Beleuchtung"
           },
           {
-            "value": "llv_gift_ideas",
+            "value": "pap_gift_ideas",
             "label": "Geschenkideen"
           }
         ],
@@ -2137,21 +2137,21 @@
           "label": "Blogbeitrag"
         },
         "topic": {
-          "value": "llv_workspace",
+          "value": "pap_workspace",
           "label": "Arbeitsplatz"
         },
         "author": {
-          "value": "llv_nadia_belkacem",
+          "value": "pap_nadia_belkacem",
           "label": "Nadia Belkacem"
         },
         "published_at": "@now:-48d",
         "reading_time": 4,
         "is_featured": false,
-        "image": "/papershop/l/l/llv-mob-lis-002.jpg",
+        "image": "/papershop/p/a/pap-mob-lis-002.jpg",
         "related_skus": [
-          "LLV-MOB-LIS-001",
-          "LLV-MOB-LIS-002",
-          "LLV-MOB-FAU-001"
+          "PAP-MOB-LIS-001",
+          "PAP-MOB-LIS-002",
+          "PAP-MOB-FAU-001"
         ]
       }
     ]

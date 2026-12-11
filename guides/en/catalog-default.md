@@ -71,7 +71,8 @@ open the English Venia shop (`com_en`). The strips, once a rule exists, are titl
 Like" (product page) and "Goes well with your cart" (cart).
 
 The product page asks for related products and falls back to cross-sell, up to 6. The cart asks
-for the cross-sell of every product in it and merges the lists, up to 8. Upsell is never asked for.
+for the cross-sell of every product in it and merges the lists, up to 8. The product page also asks for upsell, up to 6, in a
+second strip.
 
 | Where | Open or add | What shows | Why |
 |---|---|---|---|
@@ -80,11 +81,12 @@ for the cross-sell of every product in it and merges the lists, up to 8. Upsell 
 
 - **No recommendation:** every product, in every Venia and Luma shopfront. Demo steps 2.11 and 2.12
   create the first two rules live, on `com_en` only.
-- **Upsell:** not shown anywhere - the shop never asks for it, and this catalog has no upsell rule.
+- **Upsell:** the product page asks for it, but this catalog has no upsell rule, so the strip never
+  shows.
 
 ## Merchandising configured
 
-- **Boost "Tank dress"** - active, +100, `com_en` and `com_fr`. Lifts products whose name contains
+- **Legacy - Tank products first, in Dresses and searches with dress** - active, +100, `com_en` and `com_fr`. Lifts products whose name contains
   "Tank" on searches containing "Dress" and in the Dresses category `cat_14`. Five Tank dresses
   lead both. Not applied to `robe`.
 - **Thesaurus**
@@ -112,7 +114,7 @@ for the cross-sell of every product in it and merges the lists, up to 8. Upsell 
 - French is weak: the popular-searches list is empty and the product descriptions are in English.
 - The third catalog (`en_en` / `en_fr`) has nothing indexed.
 - Luma has products and shares a few synonyms with Venia, but no editorial content and no boost.
-- No recommenders and no rule-built category. Toolbox Bricolage and Le livre & le lièvre each have
+- No recommenders and no rule-built category. The Hardware and Stationery catalogs each have
   one rule-built category.
 - No Brand facet appears in any `com_en` category: the brand covers 4 of 24 products in
   Accessories, below the display threshold.

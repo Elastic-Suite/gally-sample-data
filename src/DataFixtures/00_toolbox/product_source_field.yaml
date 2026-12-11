@@ -10,7 +10,7 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-        isUsedInAutocomplete: true
+        isUsedInAutocomplete: false
     product_tbx_tool_finish:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
         code: tbx_tool_finish
@@ -198,7 +198,7 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-        isUsedInAutocomplete: true
+        isUsedInAutocomplete: false
     product_tbx_paint_finish:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
         code: tbx_paint_finish
@@ -541,3 +541,14 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: false
         isSortable: false
         isUsedForRules: false
+    # Shop by project, across the category tree: one product can serve several projects. The
+    # virtual category "Renover sa salle de bain" (cat_tbx_85) is built on it.
+    product_tbx_project:
+        metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
+        code: tbx_project
+        type: select
+        defaultLabel: 'Project'
+        isSearchable: false
+        isFilterable: true
+        isSortable: false
+        isUsedForRules: true

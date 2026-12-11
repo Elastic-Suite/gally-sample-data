@@ -5,10 +5,11 @@ include:
 # product_catalog reads the category limitation, product_search reads the query text one.
 # product_autocomplete is left out, so the popup keeps plain relevance.
 #
-# fio_boost2 ships inactive on purpose, to be switched on from the admin during a demo.
+# fsh_boost2 ships inactive on purpose, to be switched on from the admin during a demo.
+# fsh_boost_demo ships disabled too, for demo step 2.5.
 Gally\Boost\Entity\Boost:
-    fio_boost1:
-        name: 'Promotions en tête'
+    fsh_boost1:
+        name: 'fsh: sale items first in Dresses & Jumpsuits'
         isActive: true
         fromDate: null
         toDate: null
@@ -16,41 +17,55 @@ Gally\Boost\Entity\Boost:
         model: !php/const Gally\Boost\Service\Model\ConstantScore::MODEL_CONSTANT_SCORE
         modelConfig: '<strval(''{"constant_score_value":"100"}'')>'
         localizedCatalogs: ['@fashion_fr', '@fashion_en', '@fashion_de']
-    fio_boost2:
-        name: 'LuxeLine en tête'
+    fsh_boost2:
+        name: 'Demo fsh 2.4: leather first'
         isActive: false
         fromDate: null
         toDate: null
-        conditionRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"fio_brand","operator":"eq","attribute_type":"select","value":"luxeline"}]}'')>'
+        conditionRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"fsh_is_leather","operator":"eq","attribute_type":"boolean","value":true}]}'')>'
         model: !php/const Gally\Boost\Service\Model\ConstantScore::MODEL_CONSTANT_SCORE
         modelConfig: '<strval(''{"constant_score_value":"80"}'')>'
         localizedCatalogs: ['@fashion_fr', '@fashion_en', '@fashion_de']
+    # Shipped disabled for demo step 2.5: the presenter turns it on.
+    fsh_boost_demo:
+        name: 'Demo fsh 2.5: new products first'
+        isActive: false
+        fromDate: null
+        toDate: null
+        conditionRule: '<strval(''{"type":"combination","operator":"all","value":"true","children":[{"type":"attribute","field":"new","operator":"eq","attribute_type":"boolean","value":true}]}'')>'
+        model: !php/const Gally\Boost\Service\Model\ConstantScore::MODEL_CONSTANT_SCORE
+        modelConfig: '<strval(''{"constant_score_value":"100"}'')>'
+        localizedCatalogs: ['@fashion_fr', '@fashion_en', '@fashion_de']
 
 Gally\Boost\Entity\Boost\RequestType:
-    fio_boost_request_type1:
-        boost: '@fio_boost1'
+    fsh_boost_request_type1:
+        boost: '@fsh_boost1'
         requestType: 'product_catalog'
         applyToAll: false
-    fio_boost_request_type2:
-        boost: '@fio_boost1'
+    fsh_boost_request_type2:
+        boost: '@fsh_boost1'
         requestType: 'product_search'
         applyToAll: false
-    fio_boost_request_type3:
-        boost: '@fio_boost2'
+    fsh_boost_request_type3:
+        boost: '@fsh_boost2'
+        requestType: 'product_search'
+        applyToAll: true
+    fsh_boost_request_type_demo:
+        boost: '@fsh_boost_demo'
         requestType: 'product_search'
         applyToAll: true
 
 Gally\Boost\Entity\Boost\CategoryLimitation:
-    fio_boost_category_limitation1:
-        boost: '@fio_boost1'
-        category: '@cat_fio_16'
+    fsh_boost_category_limitation1:
+        boost: '@fsh_boost1'
+        category: '@cat_fsh_16'
 
 Gally\Boost\Entity\Boost\SearchLimitation:
-    fio_boost_search_limitation1:
-        boost: '@fio_boost1'
+    fsh_boost_search_limitation1:
+        boost: '@fsh_boost1'
         operator: !php/const Gally\Boost\Constant\QueryTextOperator::OPERATOR_CONTAINS
         queryText: 'robe'
-    fio_boost_search_limitation2:
-        boost: '@fio_boost1'
+    fsh_boost_search_limitation2:
+        boost: '@fsh_boost1'
         operator: !php/const Gally\Boost\Constant\QueryTextOperator::OPERATOR_CONTAINS
         queryText: 'dress'
