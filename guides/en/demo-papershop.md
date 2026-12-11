@@ -11,7 +11,7 @@ something in the back office, reload the shop, and show what appeared.
 - **The question it answers:** "what do I control, and what do I get without doing anything?"
 - **You need:** basic Gally knowledge (what a catalog, a facet and a boost are) and a local stack
   with the sample data loaded.
-- **Shop used:** Le livre & le lièvre (`papershop_fr`): stationery, books and furniture, in French.
+- **Shop used:** Stationery (`papershop_en`), the English shop of the Stationery catalog: stationery, books and furniture, in English.
   Its facts and references are in [`catalog-papershop.md`](catalog-papershop.md).
 - **Length:** about 30 minutes, or 20 without part 3 **(estimated)**.
 
@@ -28,17 +28,19 @@ The guide has four parts:
 
 ## Before you start
 
-1. Open the shop: `https://demo.gally.dev/example/papershop_fr`. The homepage must load.
+1. Open the shop: `https://demo.gally.dev/example/papershop_en`. The homepage must load.
 2. Open the back office: `https://demo.gally.dev/`. Log in with `admin@example.com` /
    `apassword`.
 3. Put the two windows side by side. Keep the shop window **wider than 768 pixels**: narrower,
    the search popup switches to tabs (Products, Blog, Suggestions) and shows only the Products tab
    until you click another one.
 4. Check the starting state in the shop:
-   - search `rame` - **0 results**
-   - search `rentrée` - **0 results**
-   - search `siège de bureau` - **0 results**
-   - the homepage row "Notre sélection" starts with Crayon graphite Tourbière
+   - search `crime novel` - **0 results**
+   - [Search > Thesaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20pap%202.1%20en): "Demo pap 2.1 en: crime novel = detective novel" is **disabled**
+   - search `school` - **0 results**
+   - search `set up my home office` - **0 results**
+   - the homepage row "Our selection" starts with Graphite pencil Tourbière
+   - the prepared "Demo" rules of steps 2.2, 2.5, 2.11 and 2.12 are **disabled**: [Thesaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20pap%202.2%20en), [Boosts](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20pap), [Recommenders](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20pap)
 
    If any of these differ, a previous demo was not undone. Go to [Reset](#reset) first.
 
@@ -47,7 +49,12 @@ Good to know:
 - **A change shows when you reload the shop page.** Nothing is cached between the shop and Gally.
 - **Three things need a full reload (F5):** the sort options, the category menu and the list of
   shops. The shop reads them once per browser tab.
-- **Back office labels are in English** in this guide, as the back office shows them.
+- **Back office labels are in English** in this guide, as the back office shows them. Attribute
+  names are the exception: the back office shows the catalog's default labels, which are in
+  French (Pays de fabrication, Matières durables, Exclusivité, Promotion). The guide gives the
+  English name the shop shows next to them.
+- **The French demo items are for the French shop.** The thesaurus list also shows "Demo pap 2.1
+  fr" and "Demo pap 2.2 fr". They apply to the French shop only. Leave them as they are.
 - **Do the steps in order, and keep every change.** Each step was checked with all the previous
   ones still in place. The order matters: for example, step 2.3 gives results to every search that
   had none, so the "0 results" steps come before it. Undo everything at the end, with [Reset](#reset).
@@ -69,24 +76,24 @@ can change one and not the other.
 | Step | Where | Action | What the audience sees |
 |---|---|---|---|
 | [1](#part-1---the-back-office) | back office | tour the menus | where each setting lives |
-| [2.1](#21-create-a-synonym) | back office | create a synonym | 0 results become 7 |
-| [2.2](#22-create-an-expansion) | back office | create an expansion | 0 results become 46 |
-| [2.3](#23-answer-searches-nobody-planned-for) | back office | turn on vector search on no result | a phrase finds office chairs |
-| [2.4](#24-enable-a-prepared-boost) | back office | enable a prepared boost | one brand takes the top |
-| [2.5](#25-create-a-boost) | back office | create a boost | books on promotion take the top |
+| [2.1](#21-turn-on-a-synonym) | back office | turn on the synonym for the top zero-result search | 0 results become 5 |
+| [2.2](#22-enable-a-prepared-expansion) | back office | enable a prepared expansion | 0 results become 46 |
+| [2.3](#23-answer-searches-nobody-planned-for) | back office | turn on vector search on no result | a phrase finds desks |
+| [2.4](#24-enable-a-prepared-boost) | back office | enable a prepared boost | the exclusives take the top |
+| [2.5](#25-enable-a-prepared-promotions-boost) | back office | enable a prepared promotions boost | books on promotion take the top |
 | [2.6](#26-pin-a-product-on-the-homepage) | back office | pin a product | the homepage changes |
 | [2.7](#27-change-a-categorys-default-sort) | back office | change a category's default sort | the category opens by price |
 | [2.8](#28-force-a-facet-and-move-it-first) | back office | force a facet and move it | a hidden filter appears first |
 | [2.9](#29-add-an-attribute-to-the-search-box) | back office | add an attribute to autocomplete | a new section in the search box |
 | [2.10](#210-make-a-category-virtual) | back office | make a category virtual | an empty category gets 92 products |
-| [2.11](#211-create-related-products-for-a-whole-category) | back office | create related products for a category | every classic shows other classics |
-| [2.12](#212-create-a-cross-sell-for-the-cart) | back office | create a cross-sell between categories | any fountain pen suggests inks |
+| [2.11](#211-enable-prepared-related-products-for-a-whole-category) | back office | enable prepared related products for a category | every classic shows other classics |
+| [2.12](#212-enable-a-prepared-cross-sell-for-the-cart) | back office | enable a prepared cross-sell between categories | any fountain pen suggests inks |
 | [3.1](#31-filters-that-follow-the-category) | shop | open four categories | different filters in each, with no setting |
 | [3.2](#32-counts-that-stay-complete) | shop | tick a brand | counts that stay complete |
 | [3.3](#33-typos-and-sound-alikes) | shop | search with typos | the right products anyway |
-| [3.4](#34-the-name-counts-more-than-the-description) | shop | search `voyage` | titles ranked above descriptions |
-| [3.5](#35-suggested-searches) | shop | type `rom` | suggested searches from real shoppers |
-| [3.6](#36-one-search-box-several-kinds-of-content) | shop | type, then search `papier` | products and articles from one search box |
+| [3.4](#34-the-name-counts-more-than-the-description) | shop | search `stories` | titles ranked above descriptions |
+| [3.5](#35-suggested-searches) | shop | type `fou` | suggested searches from real shoppers |
+| [3.6](#36-one-search-box-several-kinds-of-content) | shop | type, then search `paper` | products and articles from one search box |
 | [4](#part-4---the-other-direction) | both | open Analyze | the shop's activity in the back office |
 
 ---
@@ -96,29 +103,30 @@ can change one and not the other.
 About 3 minutes, back office only. Change nothing yet: name each area, and say which step of
 part 2 will use it.
 
-1. **Analyze** - what shoppers do in the shop: **Results** and **Search usage**. It comes back in
+1. **Analyze** - what shoppers do in the shop: [**Results**](https://demo.gally.dev/admin/analyze/results) and [**Search usage**](https://demo.gally.dev/admin/analyze/search_usage). It comes back in
    part 4.
 2. **Merchandize** - what the shopper sees, and in which order:
-   - **Categories**: the category tree, the product order, the default sort, and categories built
+   - [**Categories**](https://demo.gally.dev/admin/merchandize/categories): the category tree, the product order, the default sort, and categories built
      from a rule (steps 2.6, 2.7, 2.10).
-   - **Recommenders**: related products and cart suggestions (steps 2.11, 2.12).
-   - **Boosts**: rules that lift some products in search results (steps 2.4, 2.5).
+   - [**Recommenders**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid): related products and cart suggestions (steps 2.11, 2.12).
+   - [**Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid): rules that lift some products in search results (steps 2.4, 2.5).
 3. **Search** - how a search is understood and filtered:
-   - **Configuration > Attributes**: how much each attribute counts in a search, and how its text
+   - [**Configuration > Attributes**](https://demo.gally.dev/admin/search/configuration/attributes): how much each attribute counts in a search, and how its text
      is read (box of step 2.9).
-   - **Facets**: which filters show, in which category, in which order (step 2.8).
-   - **Thesaurus**: synonyms and expansions (steps 2.1, 2.2).
-   - **Vector search**: which attributes feed vector search (box of step 2.3).
+   - [**Facets**](https://demo.gally.dev/admin/search/facets): which filters show, in which category, in which order (step 2.8).
+   - [**Thesaurus**](https://demo.gally.dev/admin/search/thesaurus/grid): synonyms and expansions (steps 2.1, 2.2).
+   - [**Vector search**](https://demo.gally.dev/admin/search/vector): which attributes feed vector search (box of step 2.3).
 4. **Settings** - shop-wide behaviour:
-   - **Attributes**: which attributes are searchable, sortable, or shown in the autocomplete
+   - [**Attributes**](https://demo.gally.dev/admin/settings/attributes): which attributes are searchable, sortable, or shown in the autocomplete
      (step 2.9, box of step 2.7).
-   - **Configurations**: vector search on no result (step 2.3), and the relevance defaults of
+   - [**Configurations**](https://demo.gally.dev/admin/settings/configurations): vector search on no result (step 2.3), and the relevance defaults of
      step 3.3.
 
 There is no catalog selector for the whole back office: each screen has its own. It is called
 **Choose a catalog** on Categories and Search usage, **Configuration applies to:** on
-Configurations, and **Localized catalog** on Results. Here, always pick Le livre & le lièvre, in
-French.
+Configurations, and **Localized catalog** on Results. Here, always pick Stationery, in
+English ("Stationery - Stationery (en)" in a list of localized catalogs). Where a screen asks for a
+locale, pick English: the default sort and the virtual category are saved per language.
 
 **Point out:** everything in this demo is done here, by the merchant, and shows in the shop on the
 next reload. No developer and no reindex.
@@ -135,7 +143,7 @@ Every step follows the same pattern:
 
 Do not undo the change: the next step builds on it.
 
-### 2.1 Create a synonym
+### 2.1 Turn on a synonym
 
 > [!NOTE]
 > 💡 **In short**
@@ -145,31 +153,30 @@ Do not undo the change: the next step builds on it.
 > - **Impact:** Fewer searches with no result, without touching the product data.
 > - **Say it:** "Shoppers don't speak your catalog's language. One synonym, and the dead end becomes a sale."
 
-1. **Before:** search `rame` - **0 results**. Shoppers say rame, the catalogue says ramette. Both
-   words name the same pack of paper.
-2. **Back office:** go to **Search > Thesaurus**, click **Create thesaurus**.
-3. Fill in:
-   - Name: anything, for example "Demo rame"
-   - Enable: on
-   - Context type: **Localized catalog**, then Localized catalog(s): Le livre & le lièvre France
-   - Thesaurus type: **Synonym**
-   - Synonyms: `rame`, `ramette`
-4. Click **Create**.
-5. **After:** search `rame` - **7 results**, the seven paper reams. Search `ramette` - the same 7,
-   in the same order.
+1. **Before:** search `crime novel` - **0 results**. Shoppers say crime novel, the catalog says
+   detective novel. Both name the same kind of book.
+2. **Back office:** open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage), choose Stationery, in English. In
+   **0 result search terms**, `crime novel` is first: 7 sessions. Say: "This is the shop's most
+   frequent lost sale."
+3. Click **Create thesaurus** under the table. The thesaurus list opens. The synonym
+   **Demo pap 2.1 en: crime novel = detective novel** is already there, but disabled.
+4. Open it, set **Enable** to on, save.
+5. **After:** search `crime novel` - **5 results**, the five Sherlock Holmes books. Search
+   `detective novel` - the same 5, in the same order.
 
 **Point out:**
 
 - No developer and no reindex. It applies on save.
 - A synonym joins words that mean exactly the same thing, in the shop's language: a familiar
   word, a regional word, an abbreviation. It works in every direction.
-- A broad word that should bring narrower ones (`siège` for chairs and armchairs) is not a
-  synonym. As a synonym, `chaise` would also bring armchairs. That is an expansion - next step.
+- A broad word that should bring narrower ones (`seat` for chairs and armchairs) is not a
+  synonym. As a synonym, `chair` would also bring armchairs. That is an expansion - next step.
 - Do not use a thesaurus to translate (`pen` = `stylo`). Each language has its own catalog and
   its own thesaurus.
-- The thesaurus matches the exact word: `rames`, in the plural, still finds nothing.
+- The thesaurus matches the exact words: `crime novels`, in the plural, still finds nothing.
+  `a crime novel` finds the same 5 books.
 
-### 2.2 Create an expansion
+### 2.2 Enable a prepared expansion
 
 > [!NOTE]
 > 💡 **In short**
@@ -179,27 +186,26 @@ Do not undo the change: the next step builds on it.
 > - **Impact:** The merchant builds a theme or a season from the search box, without creating a category.
 > - **Say it:** "You decide what a broad word means in your shop. One term, and a whole season answers."
 
-1. **Before:** search `rentrée` - **0 results**.
-2. **Back office:** **Search > Thesaurus**, click **Create thesaurus**.
-3. Fill in:
-   - Name: "Demo rentrée", Enable: on
-   - Context type: **Localized catalog**, then Localized catalog(s): Le livre & le lièvre France
+1. **Before:** search `school` - **0 results**.
+2. **Back office:** [**Search > Thesaurus**](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20pap%202.2%20en). Open **"Demo pap 2.2 en: school + exercise book, pencil, ..."**. It is
+   shipped disabled. It is set to:
+   - Context type: **Localized catalog**, Localized catalog(s): Stationery (en)
    - Thesaurus type: **Expansion**
-   - Reference term: `rentrée`
-   - Expansion terms: `cahier`, `crayon`, `stylo`, `agenda`
-4. Click **Create**.
-5. **After:** search `rentrée` - **46 results**, all stationery: pencils first, then diaries,
-   notebooks, sketchbooks, inks, pens. `rentree` without the accent works too.
+   - Reference term: `school`
+   - Expansion terms: `exercise book`, `pencil`, `pen`, `diary`
+3. Turn on **Enable**. Save.
+4. **After:** search `school` - **46 results**, all stationery: graphite pencils first, then
+   diaries, fountain pens and inks, exercise books, sketchbooks.
 
-**Point out:** an expansion goes one way. `rentrée` brings notebooks; `cahier` does not bring
+**Point out:** an expansion goes one way. `school` brings pencils; `pencil` does not bring
 anything else. This is how a merchant prepares a season, or makes a broad word bring the
 narrower ones.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> In **Merchandize > Categories**, a category has **Use category name in product search**. Today
-> `policier` finds nothing, although the category exists. With this setting and a reindex, the
-> category name would become a search word and the crime novels would come back.
+> In [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories), a category has **Use category name in product search**. Today
+> `thriller` finds nothing, although the category "Crime & thriller" exists. With this setting and
+> a reindex, the category name would become a search word and the crime books would come back.
 
 ### 2.3 Answer searches nobody planned for
 
@@ -211,16 +217,16 @@ narrower ones.
 > - **Impact:** The empty results page almost disappears, with no word list to maintain.
 > - **Say it:** "When the words don't match, Gally searches by meaning. The shopper never hits a blank page."
 
-1. **Before:** search `siège de bureau` - **0 results**. Same for `meubler un bureau` and
-   `histoire de détective`.
-2. **Back office:** go to **Settings > Configurations**, tab **Vector Search**.
-3. Set **Configuration applies to:** Le livre & le lièvre France.
+1. **Before:** search `set up my home office` - **0 results**. Same for `organise my schedule`
+   and `spooky stories`.
+2. **Back office:** go to [**Settings > Configurations**](https://demo.gally.dev/admin/settings/configurations/vector_search), tab **Vector Search**.
+3. Set **Configuration applies to:** Stationery, in English.
 4. Turn on **Use on no result**. Click **Save**.
 5. **After:**
-   - `siège de bureau` - office chairs first
-   - `meubler un bureau` - standing desks first
-   - `histoire de détective` - Histoires extraordinaires, Nouvelles histoires extraordinaires, then
-     a Sherlock Holmes
+   - `set up my home office` - desks first, then a desk chair
+   - `organise my schedule` - calendars first
+   - `spooky stories` - Tales of Mystery and Imagination, Children's and Household Tales, then
+     other collections of tales
 
 **Point out:** when keyword search finds nothing, Gally searches by meaning. The thesaurus covers
 the words you expect; this covers the ones you did not.
@@ -228,13 +234,14 @@ the words you expect; this covers the ones you did not.
 **Careful:**
 
 - Use only these three phrases. Some others give odd first results.
-- The count shows about 100 products, ranked by closeness: it is the **K value** of the same form, not a
-  number of relevant products. Talk about the first row, not the number.
+- The count shows 100 results (101 for `spooky stories`), ranked by closeness. 100 is the **K
+  value** of the same form, not a number of relevant products. Talk about the first row, not the
+  number.
 - From now on, no search shows "0 results". Every step that starts from 0 comes before this one.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> In **Search > Vector search**, the columns **Vectorisable** and
+> In [**Search > Vector search**](https://demo.gally.dev/admin/search/vector), the columns **Vectorisable** and
 > **Prompt** choose which attributes feed vector search, and the text Gally builds from them. Do not
 > tick anything there: a box is saved at once.
 
@@ -243,23 +250,29 @@ the words you expect; this covers the ones you did not.
 > [!NOTE]
 > 💡 **In short**
 >
-> - **Problem:** A campaign or a partner deal needs some products seen first, on a given day.
+> - **Problem:** The merchant wants their exclusive products seen first, from a given day.
 > - **What it does:** A boost rule prepared in advance, switched on with one toggle.
 > - **Impact:** Campaigns start and stop on time, with no rework.
 > - **Say it:** "Prepare your campaign ahead, switch it on the day, switch it off after."
 
-1. **Before:** search `cahier`. Cahier piqué Bastide is 4th, Cahier piqué Colombage 6th.
-2. **Back office:** **Merchandize > Boosts**. Open **"Reliure du Nord en tête"**. It is shipped
-   disabled.
+1. **Before:** search `sketchbook`. Two sketchbooks carry the black **Exclusive** badge: Sketchbook
+   Pigeonnier is 7th, Sketchbook Vasque 8th - the last two.
+2. **Back office:** [**Merchandize > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20pap%202.4). Open **"Demo pap 2.4: exclusives first"**. It is shipped
+   disabled. Its rule reads the **Exclusivité** attribute (Exclusive in the shop).
 3. Turn on **Enable**. Save.
-4. **After:** search `cahier` - the two Reliure du Nord notebooks are 1st and 2nd.
-5. Search `carnet` - Carnet de croquis Pigeonnier goes from 4th to 1st.
+4. **After:** search `sketchbook` - the two exclusive sketchbooks are 1st and 2nd.
+5. Search `pen` - Fountain pen Marelle, an exclusive, goes from 3rd to 1st.
 
-**Point out:** a rule can wait, disabled or with dates, and go live at the right time.
+**Point out:**
 
-**Careful:** use `cahier`, not `papier` - on `papier` the first eight do not change.
+- A rule can wait, disabled or with dates, and go live at the right time.
+- The shop's badge and the boost rule read the same attribute. The merchant marks a product as
+  exclusive, and both follow.
 
-### 2.5 Create a boost
+**Careful:** this boost applies to every search. On `pensil` (step 3.3), the two exclusive
+sketchbooks also show up, 8th and 9th, right after the seven pencils.
+
+### 2.5 Enable a prepared promotions boost
 
 > [!NOTE]
 > 💡 **In short**
@@ -269,26 +282,26 @@ the words you expect; this covers the ones you did not.
 > - **Impact:** Commercial priorities show in every result list, without sorting each one by hand.
 > - **Say it:** "Relevance decides what matches. You decide what comes first."
 
-1. **Before:** search `édition` - 69 books. Three of the first eight have the promotion badge: Les Confessions
-   2nd, Les Misérables 6th, Voyage en Italie 7th.
-2. **Back office:** go to **Merchandize > Boosts**, click **Create boost**.
-3. Fill in:
-   - Name: "Demo promotions", Enable: on
-   - Localized catalog(s): Le livre & le lièvre France
+1. **Before:** search `edition` - 69 books. Only two of the first eight have the **On Sale** badge:
+   Meditations, 3rd, and Italian Journey, 5th.
+2. **Back office:** [**Merchandize > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20pap%202.5). Open **"Demo pap 2.5: promotions first"**. It is
+   shipped disabled. It is set to:
+   - Localized catalog(s): Papeterie (fr), Stationery (en), Schreibwaren (de)
    - Request type: **Search result**, All search terms
-   - Virtual rule: **Add condition > Attribute condition**, **Promotion** is equal **true**
+   - Virtual rule: **Attribute condition**, **Promotion** (On sale in the shop) is equal **true**
    - Model: **Constant score**, Boost value (%): 100
-4. Click **Create**.
-5. **After:** search `édition` - **all eight** first books are on promotion: Les Confessions,
-   Les Misérables, Voyage en Italie, Le Voyage du Beagle, and others.
-6. Search `bureau` - the desks on promotion come first too.
+3. Turn on **Enable**. Save.
+4. **After:** search `edition` - **all eight** first books are on promotion: Meditations,
+   Italian Journey, Les Misérables, The Purloined Letter, and others.
+5. Search `desk` - the desks on promotion come first too: Desk Lisière, Desk Passerelle, Desk
+   Bastide.
 
 **Point out:**
 
-- The form has a **Preview** block: choose the localized catalog and a search term, then click
-  **Preview** to check the rule before saving.
-- Boosts add up. The Reliure du Nord boost of step 2.4 is still on: a Reliure du Nord notebook on
-  promotion gets both.
+- The edit page has a **Preview** block: choose the localized catalog and a search term, then click
+  **Preview** to check the rule before turning it on.
+- Boosts add up. The exclusives boost of step 2.4 is still on: an exclusive product on promotion
+  would get both.
 - The search box popup is not affected. It is a separate request type, **Autocomplete**.
 
 ### 2.6 Pin a product on the homepage
@@ -301,18 +314,18 @@ the words you expect; this covers the ones you did not.
 > - **Impact:** Manual control where it matters, automatic everywhere else.
 > - **Say it:** "Put this product exactly here. Gally keeps ordering the rest."
 
-1. **Before:** the homepage row "Notre sélection" shows Crayon graphite Tourbière, Roller Lucarne,
-   Roller Colline.
-2. **Back office:** go to **Merchandize > Categories**.
-3. Choose the catalog Le livre & le lièvre and the French locale.
-4. Select the **top category** (**Le livre & le lièvre**) of the tree.
+1. **Before:** the homepage row "Our selection" shows Graphite pencil Tourbière, Rollerball
+   Lucarne, Rollerball Colline.
+2. **Back office:** go to [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories).
+3. Choose the catalog Stationery and the English locale.
+4. Select the **top category** (**Stationery**) of the tree.
 5. Check that **Default sorting** is **Position**. Pinning is refused otherwise.
    The pin applies to every language of the shop.
-6. In the product list, find **Fauteuil de lecture Pigeonnier** (`LLV-MOB-FAU-004`).
+6. In the product list, find **Reading armchair Pigeonnier, 88 cm** (`PAP-MOB-FAU-004`).
 7. Click **Pin** and move it to the first place. Click **Save**.
-8. **After:** reload the homepage. The armchair opens the "Notre sélection" row.
+8. **After:** reload the homepage. The armchair opens the "Our selection" row.
 
-**Point out:** the homepage row is the whole catalogue in its merchandised order. The merchant
+**Point out:** the homepage row is the whole catalog in its merchandised order. The merchant
 decides what greets the shopper.
 
 ### 2.7 Change a category's default sort
@@ -325,16 +338,17 @@ decides what greets the shopper.
 > - **Impact:** Each category opens on what sells it best.
 > - **Say it:** "Each category opens sorted the way its shoppers buy."
 
-1. **Before:** open [Mobilier > Bureaux & tables > Bureaux](https://demo.gally.dev/example/papershop_fr/category/cat_llv_40). Pigeonnier (829 €) is first.
-2. **Back office:** **Merchandize > Categories**, select **Le livre & le lièvre > Mobilier > Bureaux & tables > Bureaux**.
-3. Set **Default sorting** to **Price**. Save.
-4. **After:** reload the shop with **F5**. Bureaux opens cheapest first: Passerelle 189 €, Guéret
-   249 €, Colombage 329 €, and Pigeonnier last.
+1. **Before:** open [Furniture > Desks & tables > Desks](https://demo.gally.dev/example/papershop_en/category/cat_pap_40). Desk Pigeonnier (€829) is first.
+2. **Back office:** [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories), with the English locale, select **Stationery > Furniture > Desks & tables > Desks**.
+3. Set **Default sorting** to **Price**. Save. If the first save returns an error, save again.
+   The sort is saved for the English shop only.
+4. **After:** reload the shop with **F5**. Desks opens cheapest first: Passerelle €189, Guéret
+   €249, Colombage €329, and Pigeonnier last.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> In **Settings**, tab **Attributes**, the column **Sortable** turns an attribute into a sort
-> option in the shop, for example the number of pages of a book. The option would appear at once,
+> In [**Settings**, tab **Attributes**](https://demo.gally.dev/admin/settings/attributes), the column **Sortable** turns an attribute into a sort
+> option in the shop, for example the page count of a book. The option would appear at once,
 > but the sort would work only after a reindex.
 
 ### 2.8 Force a facet and move it first
@@ -347,20 +361,20 @@ decides what greets the shopper.
 > - **Impact:** The merchant puts forward the filter that sells the brand or helps the shopper choose.
 > - **Say it:** "Gally picks the filters by itself. You can still force the one that matters to you, at the top."
 
-1. **Before:** the whole catalogue has no "Matières durables" filter. Only 160 of 250 products
+1. **Before:** the whole catalog has no "Sustainable materials" filter. Only 160 of 250 products
    have this attribute. By default, Gally shows a filter only when at least 90 % of the products
    on the page have that attribute, and it recomputes this for every page, search and filter.
-2. **Back office:** go to **Search > Facets**. In the **Categories** panel on the left, under **By
-   category**, select the top category, **Le livre & le lièvre**.
-3. On the **Matières durables** row:
+2. **Back office:** go to [**Search > Facets**](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=pap_is_eco). In the **Categories** panel on the left, under **By
+   category**, select the top category **Stationery**.
+3. On the **Matières durables** row (Sustainable materials in the shop):
    - Display: **Displayed**
    - Position: **1**
 
    There is no Save button: each change is saved at once.
-4. **After:** reload. "Matières durables" is the first filter, with a single **Oui** box.
+4. **After:** reload. "Sustainable materials" is the first filter, with a single **Yes** box.
 
 **Point out:** Gally hid it by default. The merchant decided sustainability sells, and put it
-first. The setting applies to this category only.
+first. The setting is made on this category, for every language of the shop.
 
 ### 2.9 Add an attribute to the search box
 
@@ -372,27 +386,29 @@ first. The setting applies to this category only.
 > - **Impact:** Shoppers refine while typing: fewer steps to the product.
 > - **Say it:** "You choose which attributes may appear while typing. Gally shows the ones that fit the query."
 
-1. **Before:** type `cahier`. Sections: Marque, Matière, Couleur, Réglure, Reliure.
-2. **Back office:** go to **Settings**, tab **Attributes**.
-3. On **Pays de fabrication**, tick **Displayed in autocomplete**. The box is saved at once, with no
-   Save button.
-4. **After:** type `cahier` - a new section Pays de fabrication: France 4, Allemagne 1,
-   Espagne 1.
-5. Type `bureau` - the same section, with Pologne first. The values follow the query.
+1. **Before:** type `exercise book`. A single section, Brand.
+2. **Back office:** go to [**Settings**, tab **Attributes**](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=pap_origin).
+3. On **Pays de fabrication** (Country of manufacture in the shop), tick **Displayed in
+   autocomplete**. The box is saved at once, with no Save button.
+4. **After:** type `exercise book` - a new section Country of manufacture: France 4, Germany 1,
+   Poland 1.
+5. Type `lamp` - the same section, with Italy first: Italy 5, France 3, Poland 3. The values
+   follow the query.
 
 **Point out:** the merchant chooses which attributes may appear. Gally picks the ones that fit the
-query, and their values: `bureau` shows no Réglure or Reliure section, `cahier` does.
+query, and their values: `exercise book` puts France first, `lamp` Italy.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> **Searchable** is on this screen. The other columns are on **Search > Configuration >
-> Attributes**, page **Searchable attributes**. Point at the columns, do not tick them: a box is
+> **Searchable** is on this screen. The other columns are on [**Search > Configuration >
+> Attributes**](https://demo.gally.dev/admin/search/configuration/attributes), page **Searchable attributes**. Point at the columns, do not tick them: a box is
 > saved at once.
 >
 > - **Searchable** - the words of this attribute are searched. If **Pays de fabrication** were
->   searchable, `pologne` would find the Polish desks.
-> - **Search weight** - how much a match in this attribute counts. Example: `chêne` finds oak
->   furniture and the brand Chêne & Fer. Give **Marque** more weight, and the brand comes first.
+>   searchable, `poland` would find the Polish desks.
+> - **Search weight** - how much a match in this attribute counts. Example: `darwin` finds the
+>   books by Charles Darwin. Give the author attribute more weight, and a match on the author
+>   counts more than a match in the description.
 > - **Used in spellcheck** - the attribute's words feed the typo correction.
 > - **Use for span queries** - words found close together in this attribute rank higher.
 > - **Analyzer** - a visible column, with a dropdown on each row: how the text is cut into
@@ -408,22 +424,25 @@ query, and their values: `bureau` shows no Réglure or Reliure section, `cahier`
 > - **Impact:** Theme, new-arrival and collection pages that maintain themselves.
 > - **Say it:** "Write the rule once. The category keeps itself up to date."
 
-1. **Before:** open [Fabriqué en France](https://demo.gally.dev/example/papershop_fr/category/cat_llv_55), the last item of the top menu. The page is
-   empty: "0 produit dans cette catégorie", then "Aucun produit trouvé". Say: "The merchant
+1. **Before:** open [Made in France](https://demo.gally.dev/example/papershop_en/category/cat_pap_55), the last item of the top menu. The page is
+   empty: "0 products in this category", then "No products found". Say: "The merchant
    created the shelf. Nothing is in it yet."
-2. **Back office:** **Merchandize > Categories**, select **Le livre & le lièvre > Fabriqué en France**.
-3. Turn on **Virtual category**.
-4. Rule: **Pays de fabrication** is equal **France**. Save.
-5. **After:** reload. **92 products** from the whole shop, all made in France: Roller Fontenay,
-   Roller Guéret, Stylo plume Pigeonnier first. 30 stationery items, 46 books, 16 pieces of
-   furniture.
+2. **Back office:** [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories), with the English locale, select **Stationery > Made in France**.
+3. Turn on **Virtual category**. The rule appears, already filled in: **Pays de fabrication**
+   (Country of manufacture) is equal **France**. Say: "The merchandiser prepared the rule.
+   Switching it on is all it takes."
+4. Save. If the first save returns an error, save again. The setting is saved for the English
+   shop only.
+5. **After:** reload. **92 products** from the whole shop, all made in France: Rollerball
+   Fontenay, Rollerball Guéret, Fountain pen Pigeonnier first. 30 stationery items, 46 books,
+   16 pieces of furniture.
 
 **Point out:**
 
-- The shop already has one such category: "Sélection éco-responsable".
+- The shop already has one such category: "Sustainable selection".
 - The rule keeps the category up to date: a product made in France joins it on its own.
 
-### 2.11 Create related products for a whole category
+### 2.11 Enable prepared related products for a whole category
 
 > [!NOTE]
 > 💡 **In short**
@@ -433,35 +452,34 @@ query, and their values: `bureau` shows no Réglure or Reliure section, `cahier`
 > - **Impact:** Every product page suggests something, for the work of one rule: more pages viewed, bigger baskets.
 > - **Say it:** "One rule, and every product in the category recommends others."
 
-1. **Before:** open [Orgueil et Préjugés](https://demo.gally.dev/example/papershop_fr/product/LLV-LIV-CLA-001) (`LLV-LIV-CLA-001`). The "Vous aimerez aussi" strip
-   shows cross-sell: a sketchbook, a paper ream, a document sorter, an armchair. This shop has no
-   related-product rules.
-2. **Back office:** go to **Merchandize > Recommenders > Auto recommenders**, click **Create
-   auto recommender**.
-3. Fill in:
-   - Enable: on, Name: "Demo related"
-   - Localized catalog(s): Le livre & le lièvre France
+1. **Before:** open [Pride and Prejudice](https://demo.gally.dev/example/papershop_en/product/PAP-LIV-CLA-001) (`PAP-LIV-CLA-001`). The "On the same shelf" strip
+   shows six new arrivals: the generic fallback every product gets, since classics have no
+   related-product rule of their own. Below it, "Our finest pieces" shows pricier classics: Les
+   Misérables, Great Expectations, Moby-Dick.
+2. **Back office:** [**Merchandize > Recommenders > Auto recommenders**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20pap%202.11). Open
+   **"Demo pap 2.11: related within Littérature classique"**. The name keeps the French
+   category name: the rule is shared by the three languages. It is shipped disabled. It is set to:
+   - Localized catalog(s): Papeterie (fr), Stationery (en), Schreibwaren (de)
    - Applied to: **Related product**
-4. Source rule engine - which products get the recommendation:
-   1. Click **Add condition**, then **Attribute condition**.
-   2. Attribute: **Catégorie**. Operator: **is equal**.
-   3. In the category tree, pick **Le livre & le lièvre > Livres > Romans & littérature > Littérature classique**.
-5. Target rule engine - what is recommended: the same condition, the same category.
-6. Click **Create**.
-7. **After:** reload the book. The strip shows six other classics: Les Misérables, Madame Bovary,
-   Les Hauts de Hurlevent, De grandes espérances, Moby Dick, La Métamorphose.
-8. Open **Moby Dick** - it gets six classics too, without Moby Dick itself.
-9. Open **Le Chien des Baskerville**, a crime novel - nothing changed.
+   - Source rule engine - which products get the recommendation: **Category** is equal
+     **Stationery > Books > Fiction & literature > Classic literature**
+   - Target rule engine - what is recommended: the same condition, the same category.
+3. Turn on **Enable**. Save.
+4. **After:** reload the book. The strip shows six other classics: Les Misérables, Madame Bovary,
+   Wuthering Heights, Great Expectations, Moby-Dick, The Metamorphosis.
+5. Open **Moby-Dick** - it gets six classics too, without Moby-Dick itself.
+6. Open **The Hound of the Baskervilles**, a detective novel - nothing changed.
 
 **Point out:**
 
 - One rule, no product list: it covers all 12 classics, and a classic added tomorrow joins it on
   its own.
-- The shop asks for related products first, and falls back to cross-sell when there are none.
+- Rules run by priority. This one has priority 0, the default for a new rule, so it runs before
+  the other shipped ones; the generic fallback only fills the places left.
 - These are rules, not learned from shoppers. The list comes in a fixed order, minus the
   product being viewed - "the same shelf", not a personal recommendation.
 
-### 2.12 Create a cross-sell for the cart
+### 2.12 Enable a prepared cross-sell for the cart
 
 > [!NOTE]
 > 💡 **In short**
@@ -471,22 +489,24 @@ query, and their values: `bureau` shows no Réglure or Reliure section, `cahier`
 > - **Impact:** A higher average basket, at the moment the shopper is buying.
 > - **Say it:** "What goes with the cart, suggested at the moment they buy."
 
-1. **Before:** add [Stylo plume Encrier](https://demo.gally.dev/example/papershop_fr/product/LLV-PAP-PLU-001) (`LLV-PAP-PLU-001`) to the cart and open the cart. No
-   suggestion strip.
-2. **Back office:** **Merchandize > Recommenders > Auto recommenders**, click **Create auto
-   recommender**.
-3. Fill in:
-   - Enable: on, Name: "Demo cross-sell"
-   - Localized catalog(s): Le livre & le lièvre France
+1. **Before:** add [Fountain pen Encrier](https://demo.gally.dev/example/papershop_en/product/PAP-PAP-PLU-001) (`PAP-PAP-PLU-001`) to the cart and open the cart. The
+   "To slip into your bag" strip shows eight eco-friendly exercise books and sketchbooks:
+   fountain pens have no cross-sell rule, so the cart fallback fills it. Say: "By default, our
+   shop pushes responsible products."
+2. **Back office:** [**Merchandize > Recommenders > Auto recommenders**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20pap%202.12). Open
+   **"Demo pap 2.12: cross-sell Stylos plume to Encres & recharges"**. Its name keeps the French category names too. It is shipped disabled. It is set to:
+   - Localized catalog(s): Papeterie (fr), Stationery (en), Schreibwaren (de)
    - Applied to: **Cross-sell**
-4. Source rule engine: **Catégorie** is equal **Le livre & le lièvre > Papeterie > Écriture > Stylos plume**.
-5. Target rule engine: **Catégorie** is equal **Le livre & le lièvre > Papeterie > Écriture > Encres & recharges**.
-6. Click **Create**.
-7. **After:** reload the cart. A "Complète bien votre panier" strip shows the seven inks: Bleu
-   Frimaire, Noir Ardoise, Sauge Clairière, and the others.
-8. Replace the pen with **Stylo plume Sillage** - the same seven inks. Any fountain pen gets them.
+   - Source rule engine: **Category** is equal **Stationery > Paper & writing > Writing instruments > Fountain pens**
+   - Target rule engine: **Category** is equal **Stationery > Paper & writing > Writing instruments > Inks & refills**
+3. Turn on **Enable**. Save.
+4. **After:** reload the cart. The "To slip into your bag" strip shows the seven inks: Fountain
+   pen ink Bleu Frimaire, Noir Ardoise, Sauge Clairière, and the others. The eighth place keeps
+   an eco-friendly exercise book from the fallback.
+5. Replace the pen with **Fountain pen Sillage** - the same seven inks. Any fountain pen gets them.
 
-**Point out:** with two products in the cart, the suggestions of both are merged, up to eight.
+**Point out:** with two products in the cart, the strip fills from the first product, in SKU order.
+The second one's suggestions show only if places are left.
 
 ---
 
@@ -506,15 +526,15 @@ changed.
 > - **Impact:** Relevant filters on every page, with no setup per category.
 > - **Say it:** "Nobody configured these filters. Gally picks them for each page."
 
-1. Open the top category, [Le livre & le lièvre](https://demo.gally.dev/example/papershop_fr/category/cat_llv_1). First comes Matières durables, the filter forced
-   in step 2.8. The others are Gally's choice: Catégorie, Prix, Disponibilité, Nouveauté, En
-   promotion, Marque, Pays de fabrication.
-2. Open [Papeterie](https://demo.gally.dev/example/papershop_fr/category/cat_llv_2). Two filters are added: Matière and Couleur.
-   Matières durables is still there, but after Couleur: the setting of step 2.8 applies to the top
-   category only, and here the 90 % rule shows it.
-3. Open [Livres](https://demo.gally.dev/example/papershop_fr/category/cat_llv_20). The stationery filters are gone. Five book filters are added: Format, Reliure,
-   Auteur, Nombre de pages, Année de parution.
-4. Open [Papeterie > Cahiers & carnets > Cahiers scolaires](https://demo.gally.dev/example/papershop_fr/category/cat_llv_4) (8 products). Grammage (g/m²) and Réglure appear.
+1. Open the top category, [Stationery](https://demo.gally.dev/example/papershop_en/category/cat_pap_1). First comes Sustainable materials, the filter forced
+   in step 2.8. The others are Gally's choice: Category, Price, Availability, New, On sale,
+   Brand, Country of manufacture.
+2. Open [Paper & writing](https://demo.gally.dev/example/papershop_en/category/cat_pap_2). Three filters are added: Material, Colour and Exclusive.
+   Sustainable materials is still there, but after Colour: the step 2.8 setting applies to the
+   top category only, and here the 90 % rule shows it.
+3. Open [Books](https://demo.gally.dev/example/papershop_en/category/cat_pap_20). The stationery filters are gone. Five book filters are added: Size, Binding,
+   Author, Page count, Year of publication.
+4. Open [Paper & writing > Notebooks & journals > School exercise books](https://demo.gally.dev/example/papershop_en/category/cat_pap_4) (8 products). Paper weight (gsm) and Ruling appear.
 
 **Point out:** the 90 % rule of step 2.8 at work. Nobody configured these filters: Gally picks
 them for every page, search and filter.
@@ -529,16 +549,16 @@ them for every page, search and filter.
 > - **Impact:** Shoppers combine choices freely and always see where the products are.
 > - **Say it:** "Tick a brand, and the other brands are still there with their counts."
 
-1. Open [Papeterie](https://demo.gally.dev/example/papershop_fr/category/cat_llv_2) (90 products).
-2. In **Marque**, tick **Papeloup** - 17 products.
+1. Open [Paper & writing](https://demo.gally.dev/example/papershop_en/category/cat_pap_2) (90 products).
+2. In **Brand**, tick **Papeloup** - 17 products.
 
 **You should see:**
 
 - Only the 17 Papeloup products.
-- The Marque filter still lists every brand with its full count: Verso 24, Papeloup 17, Lumen
+- The Brand filter still lists every brand with its full count: Verso 24, Papeloup 17, Lumen
   Atelier 12, Feuillet 10, and so on. The shopper can add a second brand.
-- Couleur and the other filters now count only Papeloup products: Terracotta 6, Vert sauge 6,
-  Bleu nuit 3, and so on. Couleur shows colour dots: hover a dot to see its count.
+- Colour and the other filters now count only Papeloup products: Sage green 6, Terracotta 6,
+  Grey 3, and so on. Colour shows colour dots: hover a dot to see its count.
 
 ### 3.3 Typos and sound-alikes
 
@@ -550,22 +570,23 @@ them for every page, search and filter.
 > - **Impact:** Typos stop costing sales.
 > - **Say it:** "Shoppers type badly. Gally understands them anyway."
 
-1. Search `cahir` - the notebooks come back.
-2. Search `stilo` - the same 15 results as `stylo`.
-3. Search `krayon` - 15 results, among them the 7 graphite pencils.
-4. Search `chèze` - 28 results. The first three are on promotion, lifted by the boost of step
-   2.5: Bureau assis-debout Tramontane, Étagère murale Écluse, Bureau Bastide. Then come the
-   office chairs, starting with Chaise de bureau Grisaille.
+1. Search `calender` - the 6 calendars come back.
+2. Search `pensil` - the same 15 results as `pencil`.
+3. Search `kalendar` - the 6 calendars again. The first two, Calendar Clairière and Calendar
+   Tramontane, are on promotion, lifted by the boost of step 2.5. The 3rd, Calendar Ardoise, is
+   exclusive, lifted by the boost of step 2.4.
+4. Search `filosofy` - the 7 philosophy books. The first one is on promotion: On the Genealogy
+   of Morality.
 
 **Point out:**
 
 - Steps 1-2 are typo tolerance.
-- Steps 3-4 change the first letter, which typo tolerance never does. They work because the words
-  sound alike (phonetic matching).
-- In step 4, phonetic matching found the chairs, and the merchant's promotion boost still
-  applies on top of it.
+- Steps 3-4 change the first letter (`k` for `c`, `f` for `ph`), which typo tolerance never
+  does. They work because the words sound alike (phonetic matching).
+- In steps 3 and 4, phonetic matching found the products, and the merchant's boosts still
+  apply on top of it.
 - There is no "did you mean" message. The shopper just gets results.
-- These are shop-wide defaults, in **Settings > Configurations**, tab **Relevance**: **Fuzzy
+- These are shop-wide defaults, in [**Settings > Configurations**](https://demo.gally.dev/admin/settings/configurations/relevance), tab **Relevance**: **Fuzzy
   search**, **Phonetic search**, **Minimum should match**, **Proximity search**. They apply at
   once, but this demo does not change them.
 
@@ -579,20 +600,21 @@ them for every page, search and filter.
 > - **Impact:** The most obvious products come first.
 > - **Say it:** "A match in the name counts more than one in the description: the obvious product comes first."
 
-1. Search `voyage` - 8 books.
+1. Search `stories` - 10 books.
 
-The promotion boost of step 2.5 applies to every search, but it does not change the order here:
-the five books with "Voyage" in their title are all on promotion.
+The promotion boost of step 2.5 applies to every search, but it does not beat the name here:
+The Purloined Letter is on promotion and still comes after the eight titles.
 
 **You should see:**
 
-- First, the four titles containing "Voyage": Voyage en Italie, Le Voyage du Beagle, Voyage au
-  centre de la Terre, Voyage avec un âne.
-- Then Les Gravures des Voyages extraordinaires, whose title has "Voyages".
-- Last, the three books that mention travel only in their description.
+- First, the eight books whose name says "collected short stories": Day and Night Stories,
+  Woodcock Tales, A Country Doctor, and others.
+- Then The Purloined Letter, on promotion.
+- Last, The Murders in the Rue Morgue. These two mention a "detective story" only in their
+  description.
 
 **Point out:** by default the product name weighs ten times more than other fields. The weight of
-each attribute is set in **Search > Configuration > Attributes**, page **Searchable attributes**
+each attribute is set in [**Search > Configuration > Attributes**](https://demo.gally.dev/admin/search/configuration/attributes), page **Searchable attributes**
 (step 2.9), and applies after a reindex.
 
 ### 3.5 Suggested searches
@@ -605,12 +627,13 @@ each attribute is set in **Search > Configuration > Attributes**, page **Searcha
 > - **Impact:** Shoppers are led to searches that work, and nobody has to maintain the list.
 > - **Say it:** "These suggestions come from your own shoppers. No typos, no dead ends."
 
-1. Type `rom` and wait - do not press Enter. Section **Recherches populaires** (popular searches): "roman policier", "romans ados".
+1. Type `fou` and wait - do not press Enter. Section **Popular search terms**: "fountain pens", "fountain pen".
 
 In a narrow window, the suggested searches are under the **Suggestions** tab.
 
 **Point out:** the suggested searches come from what shoppers really searched in this shop. Nobody
-wrote them.
+wrote them. `cri` suggests nothing: "crime novel" is a real search, but it found nothing, so
+Gally leaves it out.
 
 ### 3.6 One search box, several kinds of content
 
@@ -622,11 +645,11 @@ wrote them.
 > - **Impact:** Content that helps the shopper choose is found from the same box, and leads to products.
 > - **Say it:** "One search box for products, categories and articles."
 
-1. Type `papier` and wait - do not press Enter. Under the categories, the popup has a **Blog**
-   section: the articles that match the word, the same ones as in step 3. If the popup shows tabs,
+1. Type `paper` and wait - do not press Enter. Under the categories, the popup has a **Blog**
+   section: the articles that match the word, the same ones as the Articles tab in point 3 below. If the popup shows tabs,
    the window is too narrow: click **Blog**.
-2. Press Enter. The results page shows 49 products.
-3. Switch from **Products** to **Articles**. 5 articles, led by "Le papier recyclé passe-t-il vraiment en imprimante" and "Le grammage, et pourquoi 80 g ne suffit pas toujours".
+2. Press Enter. The results page shows 42 products.
+3. Switch from **Products** to **Articles**. 4 articles, led by "Does recycled paper really go through a printer" and "Paper weight, and why 80 gsm is not always enough".
 
 **Point out:**
 
@@ -650,13 +673,16 @@ wrote them.
 
 Every search, product view and add-to-cart in the shop is sent to Gally.
 
-1. In the shop, click the **Gally Insights** button, bottom left. The panel "Ce que Gally sait"
+1. In the shop, click the **Gally Insights** button, bottom left. The panel "What Gally knows"
    lists the events the shop sent.
-2. In the back office, open **Analyze > Search usage**: searches, products viewed, add-to-carts,
-   sessions, and the popular searches table with its conversion rate column.
-3. Open **Analyze > Results**. Choose the catalog, the **Request type** (Search result or Category
+2. In the back office, open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage), Stationery in English: searches, products viewed, add-to-carts,
+   sessions, and the popular searches table with its conversion rate column (desk lamp,
+   science & nature, austen, fountain pen first).
+   Show the **Conversion rate** chart: sessions with a search convert about twice as often as
+   sessions without one (22.73 % against 11.54 %).
+3. Open [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results). Choose the catalog, the **Request type** (Search result or Category
    listing), then a search term or a category. It shows the ranking; click a row for that
-   product's details. Try `édition`, with the boost of step 2.5 on.
+   product's details. Try `edition`, with the boost of step 2.5 on.
 
 **Careful:** events are processed every minute, but the delay before the dashboard shows them was
 not measured. Run a few searches before the demo rather than counting on it live.
@@ -669,9 +695,10 @@ typos, no search that found nothing, nothing older than 180 days.
 ## If something looks wrong
 
 - **A search shows results where the guide says 0** - the previous demo was not reset, or step
-  2.3 is already done. Check Search > Thesaurus and Settings > Configurations, tab Vector
-  search.
-- **The sort did not change** - reload with F5.
+  2.3 is already done. Check [Search > Thesaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20pap) and [Settings > Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), tab Vector
+  search, for Stationery in English.
+- **The sort did not change** - reload with F5. Check that the English locale was chosen on
+  Categories.
 - **The popup shows no articles or no suggested searches** - the shop window is 768 pixels wide
   or less, so the popup uses tabs. Widen the window, or click **Blog** or **Suggestions**.
 - **A boost changes nothing** - check the search term. Each boost step names the term to use.
@@ -684,7 +711,7 @@ reloading all sample data, which also erases every change of this demo. Each one
 without clicking, in the step on the same subject:
 
 - vectorised attributes and their prompts - step [2.3](#23-answer-searches-nobody-planned-for)
-- "Use category name in product search" - step [2.2](#22-create-an-expansion)
+- "Use category name in product search" - step [2.2](#22-enable-a-prepared-expansion)
 - making an attribute sortable - step [2.7](#27-change-a-categorys-default-sort)
 - searchable attributes, search weight, spellcheck, span queries, analyzer - step [2.9](#29-add-an-attribute-to-the-search-box)
 - relevance settings (they apply at once, but part 3 relies on the defaults) - step [3.3](#33-typos-and-sound-alikes)
@@ -697,33 +724,34 @@ Do not present these as Gally features:
 - the categories in the search box popup (a text match done in the browser)
 - colour swatches, "show more" after five options, the popup waiting for two characters
 - the availability rule and the disabled "add to cart" button
-- upsell: Gally has upsell rules, but the storefront never shows them
+- the titles of the recommendation strips, chosen by the storefront for each shop
 
 ## Things to avoid in this shop
 
 The results below are those of the starting state. After step 2.3, a search that found nothing
 returns the vector search list instead.
 
-- **Searching a category name** - `policier` and `classique` return nothing, although these
-  categories exist.
+- **Searching a category name** - `thriller` returns nothing, although the category "Crime &
+  thriller" exists. `classic` is safe: it finds 12 books.
 - **Dragging the price filter** - its range is wrong. Use the price sort instead.
 
 ## Reset
 
 Run through this list after the demo, or before it if the starting state check failed.
 
-1. Search > Thesaurus - delete "Demo rame" and "Demo rentrée".
-2. Settings > Configurations, tab Vector Search, Le livre & le lièvre France - Use on no result
+1. [Search > Thesaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20pap) - disable ["Demo pap 2.1 en: crime novel = detective novel"](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20pap%202.1%20en) and
+   ["Demo pap 2.2 en: school + exercise book, pencil, ..."](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20pap%202.2%20en).
+2. [Settings > Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), tab Vector Search, Stationery in English - Use on no result
    **off**.
-3. Merchandize > Boosts - delete "Demo promotions"; "Reliure du Nord en tête" **disabled**.
-4. Merchandize > Categories, top category (**Le livre & le lièvre**) - Fauteuil de lecture Pigeonnier **unpinned**.
-5. Merchandize > Categories, **Le livre & le lièvre > Mobilier > Bureaux & tables > Bureaux** - Default sorting **Position**.
-6. Merchandize > Categories, **Le livre & le lièvre > Fabriqué en France** - Virtual category **off**, rule cleared.
-7. Search > Facets, Categories panel, top category (**Le livre & le lièvre**), Matières durables - Display **Auto**, no
+3. [Merchandize > Boosts](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20pap) - ["Demo pap 2.5: promotions first"](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20pap%202.5) and ["Demo pap 2.4: exclusives first"](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20pap%202.4) **disabled**.
+4. [Merchandize > Categories](https://demo.gally.dev/admin/merchandize/categories), top category (**Stationery**) - Reading armchair Pigeonnier **unpinned** (**Unpin** button).
+5. [Merchandize > Categories](https://demo.gally.dev/admin/merchandize/categories), English locale, **Stationery > Furniture > Desks & tables > Desks** - Default sorting **Position**.
+6. [Merchandize > Categories](https://demo.gally.dev/admin/merchandize/categories), English locale, **Stationery > Made in France** - Virtual category **off**. Keep the rule: it is part of the starting state.
+7. [Search > Facets](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=pap_is_eco), Categories panel, top category (**Stationery**), Matières durables - Display **Auto**, no
    position.
-8. Settings, tab Attributes - Pays de fabrication, Displayed in autocomplete
+8. [Settings, tab Attributes](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=pap_origin) - Pays de fabrication, Displayed in autocomplete
    **unticked**.
-9. Merchandize > Recommenders > Auto recommenders - delete "Demo related" and "Demo cross-sell".
+9. [Merchandize > Recommenders > Auto recommenders](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20pap) - ["Demo pap 2.11: related within Littérature classique"](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20pap%202.11) and ["Demo pap 2.12: cross-sell Stylos plume to Encres & recharges"](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20pap%202.12) **disabled**.
 10. In the shop, empty the cart.
 11. Check the starting state again (Before you start, step 4).
 
@@ -732,9 +760,11 @@ behaves exactly as before.
 
 ---
 
-Every step, count and product name was checked on a live instance on 2026-11-02, through the back
-office API: the steps in this order, each change kept, then the reset. On 2026-11-09, a Playwright
-script went through the whole guide on the back office and shop screens, and the labels were
-corrected from that run. The French screens were checked; the English labels are translations.
-It was re-checked on 2026-12-03 on a local stack: back-office screens read-only, and part 2
-applied with part 3 measured, then reset. The other sample shops are described in their data sheets - see [`README.md`](README.md).
+Every step, count and product name was measured on 2026-12-11 on a local stack, on the English
+shop `papershop_en`: the steps of part 2 in this order through the back office API, each change
+kept, part 3 measured with all of them in place, then everything undone. The shop labels, strip
+titles and displayed counts were read on the English storefront with Playwright. Some "before"
+states were not measured that day, because a setting shared with the French shop was already on:
+the homepage row before the pin of step 2.6 (read from the order behind the pinned product), and
+the top category before step 2.8 and the strips before steps 2.11 and 2.12 (taken from the
+measurement of 2026-12-10). The other sample shops are described in their data sheets - see [`README.md`](README.md).

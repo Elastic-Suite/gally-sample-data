@@ -1,17 +1,17 @@
 Gally\Thesaurus\Entity\Thesaurus:
     thesaurus1:
-        name: 'Thesaurus #1 - Synonym'
+        name: 'Legacy (fr, en) - robe = dress'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_SYNONYM
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG
         localizedCatalogs: ['@com_fr', '@com_en', '@fr_en']
     thesaurus2:
-        name: 'Thesaurus #2 - Expansion'
+        name: 'Legacy (locale fr_FR, fr_CA) - blazer also finds jackets, tanks'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_EXPANSION
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALE
     thesaurus3:
-        name: 'Thesaurus #3 - Expansion'
+        name: 'Legacy (en) - trousers also finds pants, shorts'
         isActive: true
         type: !php/const Gally\Thesaurus\Entity\Thesaurus::TYPE_EXPANSION
         scopeType: !php/const Gally\Thesaurus\Entity\Thesaurus::SCOPE_TYPE_LOCALIZED_CATALOG

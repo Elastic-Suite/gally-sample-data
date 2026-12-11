@@ -1,6 +1,6 @@
 [Français](../fr/demo-fashion.md)
 
-# Gally demo guide - Fiora Fashion
+# Gally demo guide - Fashion
 
 > Demo script. For this shop's facts and numbers, see [`catalog-fashion.md`](catalog-fashion.md).
 
@@ -11,9 +11,10 @@ something in the back office, reload the shop, and show what appeared.
 - **The question it answers:** "what do I control, and what do I get without doing anything?"
 - **You need:** basic Gally knowledge (what a catalog, a facet and a boost are) and a local stack
   with the sample data loaded.
-- **Shop used:** Fiora Fashion (`fashion_fr`): women's and men's clothing, shoes, sportswear,
-  accessories and jewellery, in French. Its facts and references are in
-  [`catalog-fashion.md`](catalog-fashion.md).
+- **Shop used:** Fashion (`fashion_en`), the English shop of the Fashion catalog: women's and men's
+  clothing, shoes, sportswear, accessories and jewellery, in English. Its facts and references are
+  in [`catalog-fashion.md`](catalog-fashion.md). The French guide runs on the French shop, with
+  French search words.
 - **Length:** about 30 minutes, or 20 without part 3 **(estimated)**.
 
 The guide has four parts:
@@ -29,16 +30,21 @@ The guide has four parts:
 
 ## Before you start
 
-1. Open the shop: `https://demo.gally.dev/example/fashion_fr`. The homepage must load.
+1. Open the shop: `https://demo.gally.dev/example/fashion_en`. The homepage must load.
 2. Open the back office: `https://demo.gally.dev/`. Log in with `admin@example.com` /
    `apassword`.
 3. Put the two windows side by side. Keep the shop window **wider than 768 pixels**: narrower,
    the search popup switches to tabs (Products, Blog, Suggestions) and shows only the Products tab
    until you click another one.
 4. Check the starting state in the shop:
-   - search `futal` - **0 results**
-   - search `réveillon` - **0 results**
-   - the homepage row "Notre sélection" starts with Robe longue drapée en jersey Muse
+   - search `pantyhose` - **0 results**
+   - search `nye` - **0 results**
+   - the homepage row "Our selection" starts with Draped jersey evening gown Muse
+
+   In the back office, the "Demo fsh 2.x" items ship disabled. This guide uses six of them: two
+   English thesauri in
+   [Search > Thesaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20fsh), two in [Merchandize > Boosts](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20fsh), two in
+   [Auto recommenders](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20fsh). The two "fr" thesauri belong to the French guide: leave them disabled.
 
    If any of these differ, a previous demo was not undone. Go to [Reset](#reset) first.
 
@@ -48,6 +54,9 @@ Good to know:
 - **Three things need a full reload (F5):** the sort options, the category menu and the list of
   shops. The shop reads them once per browser tab.
 - **Back office labels are in English** in this guide, as the back office shows them.
+- **Pick the English shop wherever the back office asks.** In a list of localized catalogs it is
+  "Fashion - Fashion (en)": catalog Fashion, shop Fashion. On a screen with a locale choice, pick
+  English. Sorts, virtual categories and pins are saved per language.
 - **Do the steps in order, and keep every change.** Each step was checked with all the previous
   ones still in place. The order matters: for example, step 2.3 gives results to every search that
   had none, so the "0 results" steps come before it. Undo everything at the end, with [Reset](#reset).
@@ -69,24 +78,24 @@ can change one and not the other.
 | Step | Where | Action | What the audience sees |
 |---|---|---|---|
 | [1](#part-1---the-back-office) | back office | tour the menus | where each setting lives |
-| [2.1](#21-create-a-synonym) | back office | create a synonym | 0 results become 36 |
-| [2.2](#22-create-an-expansion) | back office | create an expansion | 0 results become 28 evening pieces |
-| [2.3](#23-answer-searches-nobody-planned-for) | back office | turn on vector search on no result | short phrases find sunglasses, yoga wear, sandals |
-| [2.4](#24-enable-a-prepared-boost) | back office | enable a prepared boost | one brand takes the top |
-| [2.5](#25-create-a-boost) | back office | create a boost | new products take the top |
+| [2.1](#21-enable-a-prepared-synonym) | back office | enable a prepared synonym | 0 results become the tights |
+| [2.2](#22-enable-a-prepared-expansion) | back office | enable a prepared expansion | 0 results become 27 evening pieces |
+| [2.3](#23-answer-searches-nobody-planned-for) | back office | turn on vector search on no result | short phrases find sunglasses, running wear, rainwear |
+| [2.4](#24-enable-a-prepared-boost) | back office | enable a prepared boost | leather moves up, labelled |
+| [2.5](#25-enable-a-prepared-new-products-boost) | back office | enable a prepared boost on new products | new products take the top |
 | [2.6](#26-pin-a-product-on-the-homepage) | back office | pin a product | the homepage changes |
 | [2.7](#27-change-a-categorys-default-sort) | back office | change a category's default sort | the category opens by price |
 | [2.8](#28-force-a-facet-and-move-it-first) | back office | force a facet and move it | a hidden filter appears first |
 | [2.9](#29-add-an-attribute-to-the-search-box) | back office | add an attribute to autocomplete | a new section in the search box |
 | [2.10](#210-make-a-category-virtual) | back office | make a category virtual | an empty category gets 36 products |
-| [2.11](#211-create-related-products-for-a-whole-category) | back office | create related products for a category | every pair of tights shows others |
-| [2.12](#212-create-a-cross-sell-for-the-cart) | back office | create a cross-sell between categories | any cape suggests hats |
+| [2.11](#211-enable-prepared-related-products-for-a-whole-category) | back office | enable a prepared related-products rule for a category | every pair of tights shows others |
+| [2.12](#212-enable-a-prepared-cross-sell-for-the-cart) | back office | enable a prepared cross-sell between categories | any cape suggests hats |
 | [3.1](#31-filters-that-follow-the-category) | shop | open four categories | different filters in each, with no setting |
 | [3.2](#32-counts-that-stay-complete) | shop | tick a brand | counts that stay complete |
 | [3.3](#33-typos-and-sound-alikes) | shop | search with typos | the right products anyway |
-| [3.4](#34-the-name-counts-more-than-the-description) | shop | search `velours` | names ranked above descriptions |
-| [3.5](#35-suggested-searches) | shop | type `rob` | suggested searches from real shoppers |
-| [3.6](#36-one-search-box-several-kinds-of-content) | shop | type, then search `robe` | products and articles from one search box |
+| [3.4](#34-the-name-counts-more-than-the-description) | shop | search `cashmere` | names ranked above descriptions |
+| [3.5](#35-suggested-searches) | shop | type `dre` | suggested searches from real shoppers |
+| [3.6](#36-one-search-box-several-kinds-of-content) | shop | type, then search `dress` | products and articles from one search box |
 | [4](#part-4---the-other-direction) | both | open Analyze | the shop's activity in the back office |
 
 ---
@@ -96,28 +105,29 @@ can change one and not the other.
 About 3 minutes, back office only. Change nothing yet: name each area, and say which step of
 part 2 will use it.
 
-1. **Analyze** - what shoppers do in the shop: **Results** and **Search usage**. It comes back in
+1. **Analyze** - what shoppers do in the shop: [**Results**](https://demo.gally.dev/admin/analyze/results) and [**Search usage**](https://demo.gally.dev/admin/analyze/search_usage). It comes back in
    part 4.
 2. **Merchandize** - what the shopper sees, and in which order:
-   - **Categories**: the category tree, the product order, the default sort, and categories built
+   - [**Categories**](https://demo.gally.dev/admin/merchandize/categories): the category tree, the product order, the default sort, and categories built
      from a rule (steps 2.6, 2.7, 2.10).
-   - **Recommenders**: related products and cart suggestions (steps 2.11, 2.12).
-   - **Boosts**: rules that lift some products in search results (steps 2.4, 2.5).
+   - [**Recommenders**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid): related products and cart suggestions (steps 2.11, 2.12).
+   - [**Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid): rules that lift some products in search results (steps 2.4, 2.5).
 3. **Search** - how a search is understood and filtered:
-   - **Configuration > Attributes**: how much each attribute counts in a search, and how its text
+   - [**Configuration > Attributes**](https://demo.gally.dev/admin/search/configuration/attributes): how much each attribute counts in a search, and how its text
      is read (box of step 2.9).
-   - **Facets**: which filters show, in which category, in which order (step 2.8).
-   - **Thesaurus**: synonyms and expansions (steps 2.1, 2.2).
-   - **Vector search**: which attributes feed vector search (box of step 2.3).
+   - [**Facets**](https://demo.gally.dev/admin/search/facets): which filters show, in which category, in which order (step 2.8).
+   - [**Thesaurus**](https://demo.gally.dev/admin/search/thesaurus/grid): synonyms and expansions (steps 2.1, 2.2).
+   - [**Vector search**](https://demo.gally.dev/admin/search/vector): which attributes feed vector search (box of step 2.3).
 4. **Settings** - shop-wide behaviour:
-   - **Attributes**: which attributes are searchable, sortable, or shown in the autocomplete
+   - [**Attributes**](https://demo.gally.dev/admin/settings/attributes): which attributes are searchable, sortable, or shown in the autocomplete
      (step 2.9, box of step 2.7).
-   - **Configurations**: vector search on no result (step 2.3), and the relevance defaults of
+   - [**Configurations**](https://demo.gally.dev/admin/settings/configurations): vector search on no result (step 2.3), and the relevance defaults of
      step 3.3.
 
 There is no catalog selector for the whole back office: each screen has its own. It is called
 **Choose a catalog** on Categories and Search usage, **Configuration applies to:** on
-Configurations, and **Localized catalog** on Results. Here, always pick Fiora Fashion, in French.
+Configurations, and **Localized catalog** on Results. Here, always pick Fashion, in
+English ("Fashion - Fashion (en)" in a list of localized catalogs).
 
 ---
 
@@ -131,7 +141,7 @@ Every step follows the same pattern:
 
 Do not undo the change: the next step builds on it.
 
-### 2.1 Create a synonym
+### 2.1 Enable a prepared synonym
 
 > [!NOTE]
 > 💡 **In short**
@@ -141,18 +151,18 @@ Do not undo the change: the next step builds on it.
 > - **Impact:** Fewer searches with no result, without touching the product data.
 > - **Say it:** "Shoppers don't speak your catalog's language. One synonym, and the dead end becomes a sale."
 
-1. **Before:** search `futal` - **0 results**. Shoppers say futal, the catalogue says pantalon.
-   Both words name the same trousers.
-2. **Back office:** go to **Search > Thesaurus**, click **Create thesaurus**.
-3. Fill in:
-   - Name: "Demo futal", Enable: on
-   - Context type: **Localized catalog**, then Localized catalog(s): Fiora Français
+1. **Before:** search `pantyhose` - **0 results**. American shoppers say pantyhose, the catalogue
+   says tights. Both words name the same product.
+2. **Back office:** open [**Search > Thesaurus**](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20fsh%202.1%20en). Open **"Demo fsh 2.1 en: pantyhose = tights"**. It is
+   shipped disabled. It is set to:
+   - Context type: **Localized catalog**, Localized catalog(s): Fashion (en)
    - Thesaurus type: **Synonym**
-   - Synonyms: `futal`, `pantalon`
-4. Click **Create**.
-5. **After:** search `futal` - **36 results**, the trousers: Tregging pantalon-legging Hybrid,
-   Pantalon palazzo fluide Liberté, Pantalon velours côtelé Automnal, and more.
-6. Search `pantalon` - the same 36, in the same order.
+   - Synonyms: `pantyhose`, `tights`
+3. Turn on **Enable**. Save.
+4. **After:** search `pantyhose` - **4 results**, the three tights first: Rock fine fishnet tights,
+   Everyday 80-denier opaque tights, Rétro polka-dot sheer tights. Then Fleece-lined winter
+   leggings Hiver, whose description mentions thermal tights.
+5. Search `tights` - the same 4, in the same order.
 
 **Point out:**
 
@@ -162,12 +172,12 @@ Do not undo the change: the next step builds on it.
 - A broad word that should bring narrower ones (`anorak` for down jackets, parkas and
   windbreakers) is not a synonym. As a synonym, `parka` would also bring down jackets. That is an
   expansion - next step.
-- Do not use a thesaurus to translate (`dress` = `robe`). Each language has its own catalog and
+- Do not use a thesaurus to translate (`robe` = `dress`). Each language has its own catalog and
   its own thesaurus.
 - The thesaurus matches the exact word. Keep to single words: `cache-nez`, with its hyphen, did
-  not match `écharpe` in a test.
+  not match `écharpe` in a test on the French shop.
 
-### 2.2 Create an expansion
+### 2.2 Enable a prepared expansion
 
 > [!NOTE]
 > 💡 **In short**
@@ -177,29 +187,28 @@ Do not undo the change: the next step builds on it.
 > - **Impact:** The merchant builds a theme or a season from the search box, without creating a category.
 > - **Say it:** "You decide what a broad word means in your shop. One term, and a whole season answers."
 
-1. **Before:** search `réveillon` - **0 results**.
-2. **Back office:** **Search > Thesaurus**, click **Create thesaurus**.
-3. Fill in:
-   - Name: "Demo réveillon", Enable: on
-   - Context type: **Localized catalog**, then Localized catalog(s): Fiora Français
+1. **Before:** search `nye` - **0 results**. NYE is how shoppers write New Year's Eve.
+2. **Back office:** open [**Search > Thesaurus**](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20fsh%202.2%20en). Open **"Demo fsh 2.2 en: nye + evening, sequin, ..."**. It is
+   shipped disabled. It is set to:
+   - Context type: **Localized catalog**, Localized catalog(s): Fashion (en)
    - Thesaurus type: **Expansion**
-   - Reference term: `réveillon`
-   - Expansion terms: `soirée`, `sequins`, `paillettes`, `fourreau`, `taffetas`
-4. Click **Create**.
-5. **After:** search `réveillon` - **28 results**, evening pieces first: Robe bustier taffetas
-   Opéra, Escarpin pailleté Sparkle, Robe fourreau pailletée Midnight, then more evening dresses, a
-   satin mule and a clutch further down.
+   - Reference term: `nye`
+   - Expansion terms: `evening`, `sequin`, `taffeta`
+3. Turn on **Enable**. Save.
+4. **After:** search `nye` - **27 results**, evening pieces first: Strapless taffeta evening gown
+   Opéra, Sparkle sequinned evening court shoe, Sequin sheath dress Midnight, then evening clutches
+   and more evening dresses.
 
-**Point out:** an expansion goes one way. `réveillon` brings the evening dresses; `soirée` still
-returns its own 27. This is how a merchant prepares a season, or makes a broad word bring the
-narrower ones.
+**Point out:** an expansion goes one way. `nye` brings the evening pieces; `sequin` still returns
+its own 2. This is how a merchant prepares a season, or makes a broad word bring the narrower
+ones.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> In **Merchandize > Categories**, a category has **Use category name in product search**. Today
-> `maroquinerie` finds nothing, although the department Sacs & Maroquinerie exists. With this
-> setting and a reindex, the category name would become a search word and the bags and wallets
-> would come back.
+> In [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories), a category has **Use category name in product search**. Today
+> `luggage` finds nothing, although the category Bags & Leather Goods > Luggage & Travel exists.
+> With this setting and a reindex, the category name would become a search word and the suitcases
+> and travel bags would come back.
 
 ### 2.3 Answer searches nobody planned for
 
@@ -211,30 +220,34 @@ narrower ones.
 > - **Impact:** The empty results page almost disappears, with no word list to maintain.
 > - **Say it:** "When the words don't match, Gally searches by meaning. The shopper never hits a blank page."
 
-1. **Before:** search `lunettes soleil femme` - **0 results**. Same for `tenue yoga` and
-   `sandales plage`.
-2. **Back office:** go to **Settings > Configurations**, tab **Vector Search**.
-3. Set **Configuration applies to:** Fiora Français.
+1. **Before:** search `wedding guest outfit` - **0 results**. Same for `hiking in the mountains`
+   and `keep warm in winter`.
+2. **Back office:** go to [**Settings > Configurations**](https://demo.gally.dev/admin/settings/configurations/vector_search), tab **Vector Search**.
+3. Set **Configuration applies to:** Fashion (the English shop).
 4. Turn on **Use on no result**. Click **Save**.
 5. **After:**
-   - `lunettes soleil femme` - three pairs of sunglasses first
-   - `tenue yoga` - Legging yoga Zen, Short yoga Flow, Sweat Pilates
-   - `sandales plage` - three pairs of sandals first
+   - `wedding guest outfit` - Impératrice crepe evening gown, Grâce pleated satin midi dress,
+     Noblesse velvet evening dress
+   - `hiking in the mountains` - Mountain down jacket, Alpine fleece, Altitude micro-fleece,
+     Trail softshell
+   - `keep warm in winter` - Winter sherpa-lined denim jacket, Winter Run thermal legging,
+     Warm-Up zip hoodie
 
 **Point out:** when keyword search finds nothing, Gally searches by meaning. The thesaurus covers
 the words you expect; this covers the ones you did not.
 
 **Careful:**
 
-- Use only these three phrases. Phrases with "chaussures" bring socks first, and `tenue de plage`
-  brings a wallet.
-- The count shows about 100 products, whatever the phrase: it is the **K value** of the same form, not a
-  number of relevant products. Talk about the first row, not the number.
+- Use a need, not a product name: a word swap belongs in the thesaurus. Try any other phrase
+  before the demo: `night out with friends` brings a nightdress, and `bikini` swim shorts, then
+  lingerie.
+- The count shows about 200 products (measured 2026-12-11). It is not a number of relevant
+  products. Talk about the first row, not the number.
 - From now on, no search shows "0 results". Every step that starts from 0 comes before this one.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> In **Search > Vector search**, the columns **Vectorisable** and
+> In [**Search > Vector search**](https://demo.gally.dev/admin/search/vector), the columns **Vectorisable** and
 > **Prompt** choose which attributes feed vector search, and the text Gally builds from them. Do not
 > tick anything there: a box is saved at once.
 
@@ -243,23 +256,30 @@ the words you expect; this covers the ones you did not.
 > [!NOTE]
 > 💡 **In short**
 >
-> - **Problem:** A campaign or a partner deal needs some products seen first, on a given day.
+> - **Problem:** A campaign, such as a leather week, needs some products seen first, on a given day.
 > - **What it does:** A boost rule prepared in advance, switched on with one toggle.
 > - **Impact:** Campaigns start and stop on time, with no rework.
 > - **Say it:** "Prepare your campaign ahead, switch it on the day, switch it off after."
 
-1. **Before:** search `cuir` - 100 products, one LuxeLine item in the first eight.
-2. **Back office:** **Merchandize > Boosts**. Open **"LuxeLine en tête"**. It is shipped disabled.
+1. **Before:** search `clutch` - 6 products, leather and non-leather mixed: Maharani beaded
+   evening clutch is 2nd, Gala draped satin evening clutch 4th. Leather items carry a **Leather**
+   label at the top right of the picture.
+2. **Back office:** [**Merchandize > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20fsh%202.4). Open **"Demo fsh 2.4: leather first"**. It is shipped disabled.
 3. Turn on **Enable**. Save.
-4. **After:** search `cuir` - the first seven are all LuxeLine: clutches, wallets, a pouch.
-5. Search `portefeuille` - the five LuxeLine wallets move from 4th-8th to 1st-5th.
+4. **After:** search `clutch` - the four leather clutches take places 1 to 4: Festival,
+   Minaudière, Lettre, Wild. The beaded and satin clutches drop to 5th and 6th.
+5. Search `boots` - the five leather boots now come first. Moderne stretch sock ankle boot and Rain
+   Day rubber rain boot drop from 3rd and 4th to 6th and 7th.
 
-**Point out:** a rule can wait, disabled or with dates, and go live at the right time.
+**Point out:** a rule can wait, disabled or with dates, and go live at the right time. The label
+and the rule read the same attribute, Leather: what the boost pushes shows on the picture. The
+boost adds to relevance, it does not replace it: a leather product that barely matches the search
+stays below products that match it well.
 
-**Careful:** use `cuir` or `portefeuille`. On `robe`, `jupe` or `lunettes` nothing changes - no
-LuxeLine product there.
+**Careful:** use `clutch` or `boots`. On `bag`, nearly every result is already leather, so nothing
+visibly moves.
 
-### 2.5 Create a boost
+### 2.5 Enable a prepared new-products boost
 
 > [!NOTE]
 > 💡 **In short**
@@ -269,28 +289,28 @@ LuxeLine product there.
 > - **Impact:** Commercial priorities show in every result list, without sorting each one by hand.
 > - **Say it:** "Relevance decides what matches. You decide what comes first."
 
-1. **Before:** search `jean`. Jean bio regular Natural, with the "Nouveau" badge, is 4th. Jean slim
-   brut selvedge Premium, also new, is 16th.
-2. **Back office:** go to **Merchandize > Boosts**, click **Create boost**.
-3. Fill in:
-   - Name: "Demo nouveautés", Enable: on
-   - Localized catalog(s): Fiora Français
+1. **Before:** search `jean`. Organic regular jeans Natural, with the "New" badge, is 4th. Raw
+   selvedge slim jeans Premium, also new, is 10th.
+2. **Back office:** open [**Merchandize > Boosts**](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20fsh%202.5). Open **"Demo fsh 2.5: new products first"**. It is
+   shipped disabled. It is set to:
+   - Localized catalog(s): Mode (fr), Fashion (en), Mode (de)
    - Request type: **Search result**, All search terms
-   - Virtual rule: **Add condition > Attribute condition**, **Nouveauté** is equal **true**
+   - Virtual rule: **New** is equal **true**
    - Model: **Constant score**, Boost value (%): 100
-4. Click **Create**.
-5. **After:** search `jean` - the two new jeans are 1st and 2nd.
-6. Search `veste` - Veste Shacket goes from 13th to 1st.
+3. Turn on **Enable**. Save.
+4. **After:** search `jean` - the two new jeans are 1st and 2nd.
+5. Search `coat` - Wool and cashmere straight coat Parisien goes from 8th to 1st.
 
 **Point out:**
 
-- The shop already has a promotions rule ("Promotions en tête") on dresses. This one lifts new
+- The shop already has a promotions rule ("fsh: sale items first in Dresses & Jumpsuits") on dresses. This one lifts new
   arrivals - one more rule, on another attribute.
-- The form has a **Preview** block: choose the localized catalog and a search term, then click
-  **Preview** to check the rule before saving.
+- The edit page has a **Preview** block: choose the localized catalog and a search term, then click
+  **Preview** to check a rule before saving it.
 - Boosts add up. The LuxeLine boost of step 2.4 is still on: a new LuxeLine product gets both.
-  Search `cuir` again - Ceinture boucle dorée and Montre Rose, new and LuxeLine, are now 1st and
-  2nd, then three new Fiora shoes, then the other LuxeLine items.
+  Search `leather` again - Rose mother-of-pearl leather-strap watch and Classique leather belt with
+  gold buckle, new and LuxeLine, are now 1st and 2nd, then three new Fiora shoes, then the other
+  LuxeLine items.
 
 ### 2.6 Pin a product on the homepage
 
@@ -302,16 +322,16 @@ LuxeLine product there.
 > - **Impact:** Manual control where it matters, automatic everywhere else.
 > - **Say it:** "Put this product exactly here. Gally keeps ordering the rest."
 
-1. **Before:** the homepage row "Notre sélection" shows Robe longue drapée en jersey Muse, Robe
-   cocktail en dentelle Guipure Sublime, Robe de soirée bustier en taffetas Opéra.
-2. **Back office:** go to **Merchandize > Categories**.
-3. Choose the catalog Fiora Fashion and the French locale.
-4. Select the **top category** of the tree, **Fiora Mode**.
+1. **Before:** the homepage row "Our selection" shows Draped jersey evening gown Muse, Guipure lace
+   cocktail dress Sublime, Strapless taffeta evening gown Opéra.
+2. **Back office:** go to [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories).
+3. Choose the catalog Fashion and the English locale.
+4. Select the **top category** of the tree, **Fashion**.
 5. Check that **Default sorting** is **Position**. Pinning is refused otherwise.
-   The pin applies to every language of the shop.
-6. In the product list, find **Basket minimaliste en cuir blanc Essential** (`FIO-CHA-BA-001`).
+   The pin is saved for the language you picked: the French shop does not change.
+6. In the product list, find **Essential minimalist white leather trainer** (`FSH-CHA-BA-001`).
 7. Click **Pin** and move it to the first place. Click **Save**.
-8. **After:** reload the homepage. The sneaker opens the "Notre sélection" row, with its "Nouveau"
+8. **After:** reload the homepage. The trainer opens the "Our selection" row, with its "New"
    badge.
 
 **Point out:** the homepage row is the whole catalogue in its merchandised order. The merchant
@@ -322,23 +342,23 @@ decides what greets the shopper.
 > [!NOTE]
 > 💡 **In short**
 >
-> - **Problem:** One sort order does not suit every category: new books, cheap supplies, best sellers.
+> - **Problem:** One sort order does not suit every category: new arrivals, cheap basics, best sellers.
 > - **What it does:** Sets, per category, the order a page opens with.
 > - **Impact:** Each category opens on what sells it best.
 > - **Say it:** "Each category opens sorted the way its shoppers buy."
 
-1. **Before:** open [Accessoires & Bijoux > Bijoux](https://demo.gally.dev/example/fashion_fr/category/cat_fio_58) (16 products). Collier rivière Éternité
-   (89.90 €) is first.
-2. **Back office:** **Merchandize > Categories**, select **Fiora Mode > Accessoires & Bijoux > Bijoux**.
-3. Set **Default sorting** to **Price**. Save.
-4. **After:** reload the shop with **F5**. Bijoux opens cheapest first: Chaîne de cheville Summer
-   at 15.90 €, and the diamond stud earrings at 199.90 € last.
+1. **Before:** open [Accessories & Jewelry > Jewelry](https://demo.gally.dev/example/fashion_en/category/cat_fsh_58) (16 products). Éternité cubic zirconia
+   rivière necklace (€89.90) is first.
+2. **Back office:** [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories), English locale, select **Fashion > Accessories & Jewelry > Jewelry**.
+3. Set **Default sorting** to **Price**. Save. If the first save returns an error, save again.
+4. **After:** reload the shop with **F5**. Jewelry opens cheapest first: Summer Ankle gold
+   star-and-moon anklet at €15.90, and the Éclat diamond stud earrings at €199.90 last.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> In **Settings**, tab **Attributes**, the column **Sortable** turns an attribute into a sort
-> option in the shop, for example **Poids**, the weight of a product, in **Sacs & Maroquinerie**:
-> from the Eco Card card holder to the Jet cabin suitcase. The option would appear at once, but the
+> In [**Settings**, tab **Attributes**](https://demo.gally.dev/admin/settings/attributes), the column **Sortable** turns an attribute into a sort
+> option in the shop, for example **Weight**, the weight of a product, in **Bags & Leather Goods**:
+> from the Eco Card card holder to the Jet cabin case. The option would appear at once, but the
 > sort would work only after a reindex.
 
 ### 2.8 Force a facet and move it first
@@ -351,22 +371,22 @@ decides what greets the shopper.
 > - **Impact:** The merchant puts forward the filter that sells the brand or helps the shopper choose.
 > - **Say it:** "Gally picks the filters by itself. You can still force the one that matters to you, at the top."
 
-1. **Before:** open [Accessoires & Bijoux](https://demo.gally.dev/example/fashion_fr/category/cat_fio_54). No "Couleur" filter: only 28 of the 52 products have
+1. **Before:** open [Accessories & Jewelry](https://demo.gally.dev/example/fashion_en/category/cat_fsh_54). No "Colour" filter: only 28 of the 52 products have
    one (54 %) - belts, sunglasses and hats. By default, Gally shows a filter only when at least
    90 % of the products on the page have that attribute, and it recomputes this for every page,
    search and filter.
-2. **Back office:** go to **Search > Facets**. In the **Categories** panel on the left, under **By
-   category**, select **Fiora Mode > Accessoires & Bijoux**.
-3. On the **Couleur** row:
+2. **Back office:** go to [**Search > Facets**](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=fsh_color). In the **Categories** panel on the left, under **By
+   category**, select **Fashion > Accessories & Jewelry**.
+3. On the **Colour** row:
    - Display: **Displayed**
    - Position: **1**
 
    There is no Save button: each change is saved at once.
-4. **After:** reload. "Couleur" is the first filter: Beige 15, Bordeaux 13, Camel 12, Gris chiné
+4. **After:** reload. "Colour" is the first filter: Beige 15, Burgundy 13, Camel 12, Heather grey
    11, and the others.
 
 **Point out:** Gally hid it by default. The merchant decided colour matters here, and put it first.
-The setting applies to this category only.
+The setting applies to this category only, in every language of the shop.
 
 ### 2.9 Add an attribute to the search box
 
@@ -378,29 +398,29 @@ The setting applies to this category only.
 > - **Impact:** Shoppers refine while typing: fewer steps to the product.
 > - **Say it:** "You choose which attributes may appear while typing. Gally shows the ones that fit the query."
 
-1. **Before:** type `robe`. No length section.
-2. **Back office:** go to **Settings**, tab **Attributes**.
-3. On **Longueur robe**, tick **Displayed in autocomplete**. The box is saved at once, with no
+1. **Before:** type `dress`. A single section, Brand. No length section.
+2. **Back office:** go to [**Settings**, tab **Attributes**](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=fsh_dress_length).
+3. On **Dress length**, tick **Displayed in autocomplete**. The box is saved at once, with no
    Save button.
-4. **After:** type `robe` - a new section Longueur robe: Maxi 16, Midi 9, Au-dessus du genou 8.
-5. Type `soirée` - the same section with Maxi 9 first. Type `jean` - no section: no jean has a
-   dress length. The values follow the query.
+4. **After:** type `dress` - a new section Dress length: Maxi 11, Midi 10, Above the knee 9.
+5. Type `evening` - the same section with Maxi 7 first. Type `jeans` - no section: no pair of
+   jeans has a dress length. The values follow the query.
 
 **Point out:** the merchant chooses which attributes may appear. Gally picks the ones that fit the
-query, and their values: `jean` shows no Longueur robe section, `robe` does.
+query, and their values: `jeans` shows no Dress length section, `dress` does.
 
 > 🔧 **Needs a reindex - explain, do not click**
 >
-> **Searchable** is on this screen. The other columns are on **Search > Configuration >
-> Attributes**, page **Searchable attributes**. Point at the columns, do not tick them: a box is
+> **Searchable** is on this screen. The other columns are on [**Search > Configuration >
+> Attributes**](https://demo.gally.dev/admin/search/configuration/attributes), page **Searchable attributes**. Point at the columns, do not tick them: a box is
 > saved at once.
 >
-> - **Searchable** - this box is ticked for **Couleur robe**. That is why `émeraude` finds 2
->   dresses, Robe portefeuille imprimée Dolce and Robe fourreau pailletée Midnight: the word is
+> - **Searchable** - this box is ticked for **Dress colour**. That is why `emerald` finds 2
+>   dresses, Printed wrap midi dress Dolce and Sequin sheath dress Midnight: the word is
 >   in no product name or description, only in that attribute. Try it live: it is a search in
 >   the shop, nothing to click here.
-> - **Search weight** - how much a match in this attribute counts. Raise **Couleur**, and
->   `bordeaux` would put the burgundy products above the ones that only mention the colour in their
+> - **Search weight** - how much a match in this attribute counts. Raise **Colour**, and
+>   `burgundy` would put the burgundy products above the ones that only mention the colour in their
 >   description.
 > - **Used in spellcheck** - the attribute's words feed the typo correction.
 > - **Use for span queries** - words found close together in this attribute rank higher.
@@ -417,20 +437,20 @@ query, and their values: `jean` shows no Longueur robe section, `robe` does.
 > - **Impact:** Theme, new-arrival and collection pages that maintain themselves.
 > - **Say it:** "Write the rule once. The category keeps itself up to date."
 
-1. **Before:** open [Nouveautés](https://demo.gally.dev/example/fashion_fr/category/cat_fio_64), the last item of the top menu. The page is empty:
-   "0 produit dans cette catégorie", then "Aucun produit trouvé". Say: "The merchant created the
-   shelf. Nothing is in it yet."
-2. **Back office:** **Merchandize > Categories**, select **Fiora Mode > Nouveautés**.
-3. Turn on **Virtual category**.
-4. Rule: **Nouveauté** is equal **true**. Save.
-5. **After:** reload. **36 products** from the whole shop, all with the "Nouveau" badge: Robe longue
-   drapée en jersey Muse, Blouse en lin lavé Côte d'Azur, Robe longue côtelée fendue Minimaliste
+1. **Before:** open [New arrivals](https://demo.gally.dev/example/fashion_en/category/cat_fsh_64), the last item of the top menu. The page is empty:
+   no product in this category. Say: "The merchant created the shelf. Nothing is in it yet."
+2. **Back office:** [**Merchandize > Categories**](https://demo.gally.dev/admin/merchandize/categories), English locale, select **Fashion > New arrivals**.
+3. Turn on **Virtual category**. The rule appears, already filled in: **New** is equal **true**.
+   Say: "The merchandiser prepared the rule. Switching it on is all it takes."
+4. Save. If the first save returns an error, save again.
+5. **After:** reload. **36 products** from the whole shop, all with the "New" badge: Draped jersey
+   evening gown Muse, Washed linen blouse Côte d'Azur, Ribbed knit column maxi dress Minimaliste
    first. 15 for women, 5 for men, 6 shoes, 9 accessories, 1 sports item.
 
 **Point out:** the rule keeps the category up to date: a product flagged new joins it on its own,
 and leaves when the flag goes.
 
-### 2.11 Create related products for a whole category
+### 2.11 Enable prepared related products for a whole category
 
 > [!NOTE]
 > 💡 **In short**
@@ -440,24 +460,23 @@ and leaves when the flag goes.
 > - **Impact:** Every product page suggests something, for the work of one rule: more pages viewed, bigger baskets.
 > - **Say it:** "One rule, and every product in the category recommends others."
 
-1. **Before:** open [Collant opaque 80 deniers Everyday](https://demo.gally.dev/example/fashion_fr/product/FIO-LIN-CC-001) (`FIO-LIN-CC-001`). No recommendation
-   strip: tights and socks have no rule.
-2. **Back office:** go to **Merchandize > Recommenders > Auto recommenders**, click **Create
-   auto recommender**.
-3. Fill in:
-   - Enable: on, Name: "Demo related"
-   - Localized catalog(s): Fiora Français
+1. **Before:** open [Everyday 80-denier opaque tights](https://demo.gally.dev/example/fashion_en/product/FSH-LIN-CC-001) (`FSH-LIN-CC-001`). The "In the same
+   spirit" strip shows six bras: tights and socks have no rule of their own, so the shop's general
+   rule for Lingerie & Homewear fills the strip.
+2. **Back office:** open [**Merchandize > Recommenders > Auto recommenders**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20fsh%202.11). Open
+   **"Demo fsh 2.11: related within Collants & Chaussettes"**. The name is in French: one rule
+   serves the three Fashion shops. Collants & Chaussettes is Tights & Socks. It is shipped
+   disabled. It is set to:
+   - Localized catalog(s): Mode (fr), Fashion (en), Mode (de)
    - Applied to: **Related product**
-4. Source rule engine - which products get the recommendation:
-   1. Click **Add condition**, then **Attribute condition**.
-   2. Attribute: **Catégorie**. Operator: **is equal**.
-   3. In the category tree, pick **Fiora Mode > Femme > Lingerie & Homewear > Collants &
-      Chaussettes**.
-5. Target rule engine - what is recommended: the same condition, the same category.
-6. Click **Create**.
-7. **After:** reload the tights. A strip shows six other tights and socks.
-8. Open another product of the same category - it gets six too.
-9. Open [a legging](https://demo.gally.dev/example/fashion_fr/product/FIO-FBA-LE-001) (`FIO-FBA-LE-001`) - nothing changed.
+   - Source rule engine - which products get the recommendation: **Category** is equal
+     **Tights & Socks**, under Women > Lingerie & Homewear
+   - Target rule engine - what is recommended: the same condition, the same category.
+3. Turn on **Enable**. Save.
+4. **After:** reload the tights. The strip now shows six other tights and socks: Glamour lace-top
+   hold-ups, Rétro polka-dot sheer tights, Highlands merino knee-highs, and more.
+5. Open another product of the same category - it gets six too.
+6. Open [a legging](https://demo.gally.dev/example/fashion_en/product/FSH-FBA-LE-001) (`FSH-FBA-LE-001`) - nothing changed.
 
 **Point out:**
 
@@ -465,8 +484,10 @@ and leaves when the flag goes.
   its own.
 - These are rules, not learned from shoppers. The list comes in a fixed order, minus the product
   being viewed - "the same shelf", not a personal recommendation.
+- The demo rule wins over the general one: it has priority 0, the default for a rule created
+  here, and the lowest priority runs first. The shipped general rules have priority 100.
 
-### 2.12 Create a cross-sell for the cart
+### 2.12 Enable a prepared cross-sell for the cart
 
 > [!NOTE]
 > 💡 **In short**
@@ -476,22 +497,21 @@ and leaves when the flag goes.
 > - **Impact:** A higher average basket, at the moment the shopper is buying.
 > - **Say it:** "What goes with the cart, suggested at the moment they buy."
 
-1. **Before:** add [Cape Élégance](https://demo.gally.dev/example/fashion_fr/product/FIO-MAN-CP-001) (`FIO-MAN-CP-001`) to the cart and open the cart. No
+1. **Before:** add [Wool-blend cape Élégance](https://demo.gally.dev/example/fashion_en/product/FSH-MAN-CP-001) (`FSH-MAN-CP-001`) to the cart and open the cart. No
    suggestion strip.
-2. **Back office:** **Merchandize > Recommenders > Auto recommenders**, click **Create auto
-   recommender**.
-3. Fill in:
-   - Enable: on, Name: "Demo cross-sell"
-   - Localized catalog(s): Fiora Français
+2. **Back office:** open [**Merchandize > Recommenders > Auto recommenders**](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20fsh%202.12). Open
+   **"Demo fsh 2.12: cross-sell Capes & Ponchos to Chapeaux & Bonnets"**. Chapeaux & Bonnets is
+   Hats & Beanies: the name is in French, as in step 2.11. It is shipped disabled. It is set to:
+   - Localized catalog(s): Mode (fr), Fashion (en), Mode (de)
    - Applied to: **Cross-sell**
-4. Source rule engine: **Catégorie** is equal **Fiora Mode > Femme > Manteaux & Vestes > Capes &
-   Ponchos**. Take the one under Femme: Homme has a "Manteaux & Vestes" too.
-5. Target rule engine: **Catégorie** is equal **Fiora Mode > Accessoires & Bijoux > Chapeaux &
-   Bonnets**.
-6. Click **Create**.
-7. **After:** reload the cart. A suggestion strip shows the seven hats: a fedora, a merino beanie,
-   a cap, a bucket hat, a beret, a Panama, a cashmere beanie.
-8. Replace the cape with [a poncho](https://demo.gally.dev/example/fashion_fr/product/FIO-MAN-CP-004) (`FIO-MAN-CP-004`) - the same seven. Any cape or poncho gets
+   - Source rule engine: **Category** is equal **Capes & Ponchos**, under Women > Coats &
+     Jackets. The one under Women: Men has a "Coats & Jackets" too.
+   - Target rule engine: **Category** is equal **Hats & Beanies**, under Accessories &
+     Jewelry.
+3. Turn on **Enable**. Save.
+4. **After:** reload the cart. The strip "Complete the look" shows the seven hats: a fedora, a
+   merino beanie, a baker boy cap, a bucket hat, a beret, a Panama, a cashmere beanie.
+5. Replace the cape with [a poncho](https://demo.gally.dev/example/fashion_en/product/FSH-MAN-CP-004) (`FSH-MAN-CP-004`) - the same seven. Any cape or poncho gets
    them.
 
 ---
@@ -507,25 +527,25 @@ changed.
 > [!NOTE]
 > 💡 **In short**
 >
-> - **Problem:** One filter list for the whole shop is useless: a book format filter means nothing on a pencil.
+> - **Problem:** One filter list for the whole shop is useless: a shoe size filter means nothing on a scarf.
 > - **What it does:** Gally picks, for each page, the filters that most of its products have.
 > - **Impact:** Relevant filters on every page, with no setup per category.
 > - **Say it:** "Nobody configured these filters. Gally picks them for each page."
 
-1. Open the top category, [Fiora Mode](https://demo.gally.dev/example/fashion_fr/category/cat_fio_1), and look at the filters of the whole catalogue
-   (433 products): Catégorie, Prix, Disponibilité, Nouveauté, En promotion, Couleur, Marque.
-2. Open [Femme > Robes & Combinaisons](https://demo.gally.dev/example/fashion_fr/category/cat_fio_16) (40 products). Added: Taille vêtement, Occasion, Matière robe,
-   Dos nu, Couleur robe, Longueur robe.
-3. Open [Chaussures](https://demo.gally.dev/example/fashion_fr/category/cat_fio_44) (50 products). The dress filters are gone. Added: Pointure, Hauteur de
-   talon, Matière chaussure, Type de semelle, Vegan.
-4. Open [Sport & Performance](https://demo.gally.dev/example/fashion_fr/category/cat_fio_60) (40 products). Added: Taille sport, Tissu technique, Intensité,
-   Protection UV, Séchage rapide.
+1. Open the top category, [Fashion](https://demo.gally.dev/example/fashion_en/category/cat_fsh_1), and look at the filters of the whole catalogue
+   (433 products): Category, Price, Availability, New, On sale, Colour, Brand.
+2. Open [Women > Dresses & Jumpsuits](https://demo.gally.dev/example/fashion_en/category/cat_fsh_16) (40 products). Added: Clothing size, Occasion, Dress fabric,
+   Backless, Dress colour, Dress length.
+3. Open [Shoes](https://demo.gally.dev/example/fashion_en/category/cat_fsh_44) (50 products). The dress filters are gone. Added: Shoe size, Heel height,
+   Shoe material, Sole type, Vegan.
+4. Open [Sport & Performance](https://demo.gally.dev/example/fashion_en/category/cat_fsh_60) (40 products). Added: Sport size, Technical fabric, Intensity,
+   UV protection, Quick dry.
 
 **Point out:** the 90 % rule of step 2.8 at work. Nobody configured these filters: Gally picks
 them for every page, search and filter. Dresses get dress filters and shoes get shoe filters, for
 free.
 
-Do not use Accessoires & Bijoux here: step 2.8 forced Couleur on it.
+Do not use Accessories & Jewelry here: step 2.8 forced Colour on it.
 
 ### 3.2 Counts that stay complete
 
@@ -537,15 +557,15 @@ Do not use Accessoires & Bijoux here: step 2.8 forced Couleur on it.
 > - **Impact:** Shoppers combine choices freely and always see where the products are.
 > - **Say it:** "Tick a brand, and the other brands are still there with their counts."
 
-1. Open [Femme > Robes & Combinaisons](https://demo.gally.dev/example/fashion_fr/category/cat_fio_16) (40 products).
-2. In **Marque**, tick **PureBasics**.
+1. Open [Women > Dresses & Jumpsuits](https://demo.gally.dev/example/fashion_en/category/cat_fsh_16) (40 products).
+2. In **Brand**, tick **PureBasics**.
 
 **You should see:**
 
 - 8 products.
-- The Marque filter still lists every brand with its full count: Fiora 28, PureBasics 8,
-  UrbanEdge 4. The shopper can add a second brand.
-- Occasion now counts only the PureBasics dresses: Casual 4, Bureau 3, Cocktail 1.
+- The Brand filter still lists every brand with its full count: Fiora 29, PureBasics 8,
+  UrbanEdge 3. The shopper can add a second brand.
+- Occasion now counts only the PureBasics dresses: Casual 4, Office 3, Cocktail 1.
 
 ### 3.3 Typos and sound-alikes
 
@@ -557,9 +577,9 @@ Do not use Accessoires & Bijoux here: step 2.8 forced Couleur on it.
 > - **Impact:** Typos stop costing sales.
 > - **Say it:** "Shoppers type badly. Gally understands them anyway."
 
-1. Search `juppe` - 23 results, the same as `jupe`.
-2. Search `ecarpin` - 8 results, the same first three as `escarpin`.
-3. Search `kachemire` - 9 results, the same as `cachemire`.
+1. Search `jaket` - 32 results, the same as `jacket`, with the same first two.
+2. Search `sandel` - 9 results, the same first three as `sandal`.
+3. Search `kardigan` - 5 results, the same five cardigans as `cardigan`.
 
 **Point out:**
 
@@ -567,7 +587,7 @@ Do not use Accessoires & Bijoux here: step 2.8 forced Couleur on it.
 - Step 3 changes the first letter, which typo tolerance never does. It works because the words
   sound alike (phonetic matching).
 - There is no "did you mean" message. The shopper just gets results.
-- These are shop-wide defaults, in **Settings > Configurations**, tab **Relevance**: **Fuzzy
+- These are shop-wide defaults, in [**Settings > Configurations**](https://demo.gally.dev/admin/settings/configurations/relevance), tab **Relevance**: **Fuzzy
   search**, **Phonetic search**, **Minimum should match**, **Proximity search**. They apply at
   once, but this demo does not change them.
 
@@ -581,22 +601,23 @@ Do not use Accessoires & Bijoux here: step 2.8 forced Couleur on it.
 > - **Impact:** The most obvious products come first.
 > - **Say it:** "A match in the name counts more than one in the description: the obvious product comes first."
 
-1. Search `velours` - 8 products.
+1. Search `cashmere` - 9 products.
 
-The new products boost of step 2.5 applies to every search. Sweat à capuche velours Cozy is new,
-so it now comes first. The three products listed last are not new and not LuxeLine, so they stay
-last.
+The new products boost of step 2.5 applies to every search. Douceur pure cashmere scarf and Wool
+and cashmere straight coat Parisien are new, so they come first. The three products listed last
+are not new and not LuxeLine, so they stay last.
 
 **You should see:**
 
-- First, the five products with "velours" in their name: Sweat à capuche velours Cozy, Pantalon
-  velours côtelé Automnal, Blazer en velours côtelé Bohème, Robe de soirée en velours Noblesse,
-  Escarpin kitten heel en velours Rétro.
-- Last, three products whose name does not say velvet: Blouson en daim Seventies and Mocassin
-  Tassel mention it in their description, Veste denim Atelier has Velours as its fabric.
+- First, the six products with "cashmere" in their name: Douceur pure cashmere scarf, Wool and
+  cashmere straight coat Parisien, Pure cashmere poncho Nuage, Fjord cashmere pom-pom beanie,
+  Crew neck cashmere jumper Douceur, V-neck cashmere jumper Luxe.
+- Last, three products whose name does not say cashmere: Ribbed turtleneck jumper Élégance, Long
+  herringbone wool coat Gentleman and Oversized belted wrap coat Cocooning mention it only in
+  their description or fabric.
 
 **Point out:** by default the product name weighs ten times more than other fields. The weight of
-each attribute is set in **Search > Configuration > Attributes**, page **Searchable attributes**
+each attribute is set in [**Search > Configuration > Attributes**](https://demo.gally.dev/admin/search/configuration/attributes), page **Searchable attributes**
 (step 2.9), and applies after a reindex.
 
 ### 3.5 Suggested searches
@@ -609,7 +630,7 @@ each attribute is set in **Search > Configuration > Attributes**, page **Searcha
 > - **Impact:** Shoppers are led to searches that work, and nobody has to maintain the list.
 > - **Say it:** "These suggestions come from your own shoppers. No typos, no dead ends."
 
-1. Type `rob` and wait - do not press Enter. Section **Recherches populaires** (popular searches): "robe longue", "robe noire", "robe soirée" and others.
+1. Type `dre` and wait - do not press Enter. Section **Popular search terms**: "evening dress sequins", "black dress evening", "evening dress" and others.
 
 In a narrow window, the suggested searches are under the **Suggestions** tab.
 
@@ -626,11 +647,11 @@ wrote them.
 > - **Impact:** Content that helps the shopper choose is found from the same box, and leads to products.
 > - **Say it:** "One search box for products, categories and articles."
 
-1. Type `robe` and wait - do not press Enter. Under the categories, the popup has a **Blog**
-   section: the articles that match the word, the same ones as in step 3. If the popup shows tabs,
+1. Type `dress` and wait - do not press Enter. Under the categories, the popup has a **Blog**
+   section: the articles that match the word, the same ones as the Articles tab in point 3 below. If the popup shows tabs,
    the window is too narrow: click **Blog**.
-2. Press Enter. The results page shows 44 products.
-3. Switch from **Products** to **Articles**. 4 articles, led by "Choisir sa robe de soirée" and "S'habiller pour un mariage sans se tromper".
+2. Press Enter. The results page shows 45 products.
+3. Switch from **Products** to **Articles**. 3 articles, led by "Choosing an evening dress" and "Dressing for a wedding and getting it right".
 
 **Point out:**
 
@@ -654,13 +675,17 @@ wrote them.
 
 Every search, product view and add-to-cart in the shop is sent to Gally.
 
-1. In the shop, click the **Gally Insights** button, bottom left. The panel "Ce que Gally sait"
+1. In the shop, click the **Gally Insights** button, bottom left. The panel "What Gally knows"
    lists the events the shop sent.
-2. In the back office, open **Analyze > Search usage**: searches, products viewed, add-to-carts,
-   sessions, and the popular searches table with its conversion rate column.
-3. Open **Analyze > Results**. Choose the catalog, the **Request type** (Search result or Category
+2. In the back office, open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage), localized catalog Fashion - Fashion (en): searches,
+   products viewed, add-to-carts, sessions, and the popular searches table with its conversion
+   rate column. The searches with no result include `pantyhose` and `nye`: the two words that
+   steps 2.1 and 2.2 fixed.
+   Show the **Conversion rate** chart: sessions with a search convert at least twice as often as
+   sessions without one.
+3. Open [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results). Choose the catalog, the **Request type** (Search result or Category
    listing), then a search term or a category. It shows the ranking; click a row for that
-   product's details. Try `cuir`, with the boost of step 2.4 on.
+   product's details. Try `leather`, with the boost of step 2.4 on.
 
 **Careful:** events are processed every minute, but the delay before the dashboard shows them was
 not measured. Run a few searches before the demo rather than counting on it live.
@@ -673,9 +698,10 @@ typos, no search that found nothing, nothing older than 180 days.
 ## If something looks wrong
 
 - **A search shows results where the guide says 0** - the previous demo was not reset, or step
-  2.3 is already done. Check Search > Thesaurus and Settings > Configurations, tab Vector
-  search.
-- **The sort did not change** - reload with F5.
+  2.3 is already done. Check [Search > Thesaurus](https://demo.gally.dev/admin/search/thesaurus/grid) and [Settings > Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), tab Vector
+  search, for the English shop and for all shops.
+- **The sort did not change** - reload with F5. Check that the English locale was picked in the
+  back office.
 - **The popup shows no articles or no suggested searches** - the shop window is 768 pixels wide
   or less, so the popup uses tabs. Widen the window, or click **Blog** or **Suggestions**.
 - **A boost changes nothing** - check the search term. Each boost step names the term to use.
@@ -689,7 +715,7 @@ reloading all sample data, which also erases every change of this demo. Each one
 without clicking, in the step on the same subject:
 
 - vectorised attributes and their prompts - step [2.3](#23-answer-searches-nobody-planned-for)
-- using the category name in product search - step [2.2](#22-create-an-expansion)
+- using the category name in product search - step [2.2](#22-enable-a-prepared-expansion)
 - making an attribute sortable - step [2.7](#27-change-a-categorys-default-sort)
 - searchable attributes, search weight, spellcheck, span queries, analyzer - step [2.9](#29-add-an-attribute-to-the-search-box)
 - relevance settings (they apply at once, but part 3 relies on the defaults) - step [3.3](#33-typos-and-sound-alikes)
@@ -702,39 +728,42 @@ Do not present these as Gally features:
 - the categories in the search box popup (a text match done in the browser)
 - colour swatches, "show more" after five options, the popup waiting for two characters
 - the availability rule and the disabled "add to cart" button
-- upsell: Gally has upsell rules, but the storefront never shows them
+- the titles of the recommendation strips, chosen by the storefront for each shop
 
 ## Things to avoid in this shop
 
 The results below are those of the starting state. After step 2.3, a search that found nothing
 returns the vector search list instead.
 
-- **Searches of several words** - every word must match: `tenue de soirée` returns 0, while
-  `soirée` returns 27.
-- **`lin`** - 86 results: the 12 linen products, then 74 lingerie items.
-- **Typos while showing "Promotions en tête"** - that shipped boost fires when the search contains
-  "robe", so `rboe` finds the dresses but in another order.
-- **A synonym with a hyphen** - `nu-pieds` typed with its hyphen did not match in a test; prefer
-  single words, as in step 2.1.
-- **Switching the shop to English** - some products have a different name there (for example
-  `FIO-FTP-BL-002`, `FIO-FTP-BL-003`).
+- **Searches of several words** - every word must match: `evening outfit` returns 0, while
+  `evening` returns 27.
+- **`jewellery`** - the British spelling returns 2 unrelated products (a bra and a watch). The
+  catalogue writes "Jewelry".
+- **Typos while showing "fsh: sale items first in Dresses & Jumpsuits"** - that shipped boost fires when the search contains
+  "dress", so `dres` finds the dresses, 55 results, but in another order.
+- **A synonym with a hyphen** - `nu-pieds` typed with its hyphen did not match in a test on the
+  French shop; prefer single words, as in step 2.1.
+- **Switching the shop to French** - the products have French names there, and the search words of
+  this guide find other results. Use the French guide for the French shop.
 
 ## Reset
 
 Run through this list after the demo, or before it if the starting state check failed.
 
-1. Search > Thesaurus - delete "Demo futal" and "Demo réveillon".
-2. Settings > Configurations, tab Vector Search, Fiora Français - Use on no result
+1. [Search > Thesaurus](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20fsh%202.1%20en) - "Demo fsh 2.1 en: pantyhose = tights" and ["Demo fsh 2.2 en: nye + evening, sequin, ..."](https://demo.gally.dev/admin/search/thesaurus/grid?thesaurus_name=Demo%20fsh%202.2%20en)
+   **disabled**.
+2. [Settings > Configurations](https://demo.gally.dev/admin/settings/configurations/vector_search), tab Vector Search, Fashion (the English shop) - Use on no result
    **off**.
-3. Merchandize > Boosts - delete "Demo nouveautés"; "LuxeLine en tête" **disabled**.
-4. Merchandize > Categories, top category (**Fiora Mode**) - Basket minimaliste en cuir blanc Essential
-   **unpinned**.
-5. Merchandize > Categories, **Fiora Mode > Accessoires & Bijoux > Bijoux** - Default sorting **Position**.
-6. Merchandize > Categories, **Fiora Mode > Nouveautés** - Virtual category **off**, rule cleared.
-7. Search > Facets, Categories panel, **Fiora Mode > Accessoires & Bijoux**, Couleur - Display **Auto**, no position.
-8. Settings, tab Attributes - Longueur robe, Displayed in autocomplete
+3. [Merchandize > Boosts](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20fsh) - "Demo fsh 2.5: new products first" **disabled**; ["Demo fsh 2.4: leather first"](https://demo.gally.dev/admin/merchandize/boost/grid?boost_name=Demo%20fsh%202.4) **disabled**.
+4. [Merchandize > Categories](https://demo.gally.dev/admin/merchandize/categories), English locale, top category (**Fashion**) - Essential minimalist white leather trainer
+   **unpinned** (**Unpin** button).
+5. [Merchandize > Categories](https://demo.gally.dev/admin/merchandize/categories), English locale, **Fashion > Accessories & Jewelry > Jewelry** - Default sorting **Position**.
+6. [Merchandize > Categories](https://demo.gally.dev/admin/merchandize/categories), English locale, **Fashion > New arrivals** - Virtual category **off**. Keep the rule: it is part of the starting state.
+7. [Search > Facets](https://demo.gally.dev/admin/search/facets?facetconfiguration_search=fsh_color), Categories panel, **Fashion > Accessories & Jewelry**, Colour - Display **Auto**, no position.
+8. [Settings, tab Attributes](https://demo.gally.dev/admin/settings/attributes?sourcefield_search=fsh_dress_length) - Dress length, Displayed in autocomplete
    **unticked**.
-9. Merchandize > Recommenders > Auto recommenders - delete "Demo related" and "Demo cross-sell".
+9. [Merchandize > Recommenders > Auto recommenders](https://demo.gally.dev/admin/merchandize/recommender/auto_recommender/grid?recommender_name=Demo%20fsh) - "Demo fsh 2.11: related within Collants & Chaussettes" and
+   "Demo fsh 2.12: cross-sell Capes & Ponchos to Chapeaux & Bonnets" **disabled**.
 10. In the shop, empty the cart.
 11. Check the starting state again (Before you start, step 4).
 
@@ -743,9 +772,9 @@ behaves exactly as before.
 
 ---
 
-Every step, count and product name was checked on a live instance on 2026-11-02, through the back
-office API: the steps in this order, each change kept, then the reset. On 2026-11-09, a Playwright script went through the papershop guide on the back office and
-shop screens, and the screen labels in this guide were corrected from that run. The French screens
-were checked; the English labels are translations.
-It was re-checked on 2026-12-03 on a local stack: back-office screens read-only, and part 2
-applied with part 3 measured, then reset. The other sample shops are described in their data sheets - see [`README.md`](README.md).
+Every step, count and product name was measured on 2026-12-11 on a local stack, on the English
+shop `fashion_en`, through the API: the steps in this order, each change kept, part 3 with all of
+part 2 in place, then the reset. The homepage pin, the vector search count and the sort list were
+checked on the shop screens with Playwright. The back-office labels come from the run of
+2026-11-09 on the back office screens; the back office was not clicked through again for English.
+The other sample shops are described in their data sheets - see [`README.md`](README.md).

@@ -736,3 +736,15 @@ Gally\Metadata\Entity\SourceFieldLabel:
         source_field: <findSourceFieldByCode('product', 'name')>
         localized_catalog: '@toolbox_de'
         label: 'Name'
+    product_tbx_project_toolbox_fr:
+        source_field: '@product_tbx_project'
+        localized_catalog: '@toolbox_fr'
+        label: 'Projet'
+    product_tbx_project_toolbox_en:
+        source_field: '@product_tbx_project'
+        localized_catalog: '@toolbox_en'
+        label: 'Project'
+    product_tbx_project_toolbox_de:
+        source_field: '@product_tbx_project'
+        localized_catalog: '@toolbox_de'
+        label: 'Projekt'

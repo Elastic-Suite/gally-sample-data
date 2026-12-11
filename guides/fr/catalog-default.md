@@ -74,7 +74,8 @@ s'appellent "You May Also Like" (fiche produit) et "Goes well with your cart" (p
 
 La fiche produit demande les produits associés et se rabat sur la vente croisée, jusqu'à 6. Le
 panier demande la vente croisée de chaque produit qu'il contient et fusionne les listes, jusqu'à 8.
-La montée en gamme n'est jamais demandée.
+La fiche produit demande aussi la montée en gamme, jusqu'à 6, dans un second
+bandeau.
 
 | Où | Ouvrir ou ajouter | Ce qui s'affiche | Pourquoi |
 |---|---|---|---|
@@ -83,12 +84,12 @@ La montée en gamme n'est jamais demandée.
 
 - **Aucune recommandation :** tous les produits, dans toutes les vitrines Venia et Luma. Les étapes
   2.11 et 2.12 de la démo créent les deux premières règles en direct, sur `com_en` seulement.
-- **Montée en gamme :** affichée nulle part - la boutique ne la demande jamais, et ce catalogue n'a
-  aucune règle de montée en gamme.
+- **Montée en gamme :** la fiche produit la demande, mais ce catalogue n'a aucune règle de montée en
+  gamme, donc le bandeau ne s'affiche jamais.
 
 ## Merchandising configuré
 
-- **Boost "Tank dress"** - actif, +100, `com_en` et `com_fr`. Remonte les produits dont le nom
+- **Legacy - Tank products first, in Dresses and searches with dress** - actif, +100, `com_en` et `com_fr`. Remonte les produits dont le nom
   contient "Tank" sur les recherches contenant "Dress" et dans la catégorie Dresses `cat_14`. Cinq
   robes Tank arrivent en tête dans les deux cas. Ne s'applique pas à `robe`.
 - **Thésaurus**
@@ -119,8 +120,8 @@ La montée en gamme n'est jamais demandée.
 - Le troisième catalogue (`en_en` / `en_fr`) n'a rien d'indexé.
 - Luma a des produits et partage quelques synonymes avec Venia, mais pas de contenu éditorial ni de
   boost.
-- Pas de recommandations ni de catégorie construite par une règle. Toolbox Bricolage et Le livre &
-  le lièvre en ont chacune une.
+- Pas de recommandations ni de catégorie construite par une règle. Les catalogues
+  Hardware et Stationery en ont chacun une.
 - Aucune facette Brand n'apparaît dans une catégorie de `com_en` : la marque couvre 4 produits sur
   24 dans Accessories, sous le seuil d'affichage.
 - Aucun ordre de tri de facette ne donne les tailles dans l'ordre XS, S, M, L, XL.

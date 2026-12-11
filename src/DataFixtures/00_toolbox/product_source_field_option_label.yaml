@@ -64,6 +64,66 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_tool_material_option_bi_matiere'
         localized_catalog: '@toolbox_de'
         label: 'Bi-Material'
+    product_tbx_tool_material_option_acier_carbone_toolbox_fr:
+        source_field_option: '@product_tbx_tool_material_option_acier_carbone'
+        localized_catalog: '@toolbox_fr'
+        label: 'Acier carbone'
+    product_tbx_tool_material_option_acier_carbone_toolbox_en:
+        source_field_option: '@product_tbx_tool_material_option_acier_carbone'
+        localized_catalog: '@toolbox_en'
+        label: 'Carbon steel'
+    product_tbx_tool_material_option_acier_carbone_toolbox_de:
+        source_field_option: '@product_tbx_tool_material_option_acier_carbone'
+        localized_catalog: '@toolbox_de'
+        label: 'Kohlenstoffstahl'
+    product_tbx_tool_material_option_aluminium_toolbox_fr:
+        source_field_option: '@product_tbx_tool_material_option_aluminium'
+        localized_catalog: '@toolbox_fr'
+        label: 'Aluminium'
+    product_tbx_tool_material_option_aluminium_toolbox_en:
+        source_field_option: '@product_tbx_tool_material_option_aluminium'
+        localized_catalog: '@toolbox_en'
+        label: 'Aluminium'
+    product_tbx_tool_material_option_aluminium_toolbox_de:
+        source_field_option: '@product_tbx_tool_material_option_aluminium'
+        localized_catalog: '@toolbox_de'
+        label: 'Aluminium'
+    product_tbx_tool_material_option_bois_toolbox_fr:
+        source_field_option: '@product_tbx_tool_material_option_bois'
+        localized_catalog: '@toolbox_fr'
+        label: 'Bois'
+    product_tbx_tool_material_option_bois_toolbox_en:
+        source_field_option: '@product_tbx_tool_material_option_bois'
+        localized_catalog: '@toolbox_en'
+        label: 'Wood'
+    product_tbx_tool_material_option_bois_toolbox_de:
+        source_field_option: '@product_tbx_tool_material_option_bois'
+        localized_catalog: '@toolbox_de'
+        label: 'Holz'
+    product_tbx_tool_material_option_laiton_toolbox_fr:
+        source_field_option: '@product_tbx_tool_material_option_laiton'
+        localized_catalog: '@toolbox_fr'
+        label: 'Laiton'
+    product_tbx_tool_material_option_laiton_toolbox_en:
+        source_field_option: '@product_tbx_tool_material_option_laiton'
+        localized_catalog: '@toolbox_en'
+        label: 'Brass'
+    product_tbx_tool_material_option_laiton_toolbox_de:
+        source_field_option: '@product_tbx_tool_material_option_laiton'
+        localized_catalog: '@toolbox_de'
+        label: 'Messing'
+    product_tbx_tool_material_option_caoutchouc_toolbox_fr:
+        source_field_option: '@product_tbx_tool_material_option_caoutchouc'
+        localized_catalog: '@toolbox_fr'
+        label: 'Caoutchouc'
+    product_tbx_tool_material_option_caoutchouc_toolbox_en:
+        source_field_option: '@product_tbx_tool_material_option_caoutchouc'
+        localized_catalog: '@toolbox_en'
+        label: 'Rubber'
+    product_tbx_tool_material_option_caoutchouc_toolbox_de:
+        source_field_option: '@product_tbx_tool_material_option_caoutchouc'
+        localized_catalog: '@toolbox_de'
+        label: 'Gummi'
     product_tbx_tool_finish_option_chrome_toolbox_fr:
         source_field_option: '@product_tbx_tool_finish_option_chrome'
         localized_catalog: '@toolbox_fr'
@@ -520,6 +580,30 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_speed_settings_option_2_vitesses'
         localized_catalog: '@toolbox_de'
         label: '2 Gänge'
+    product_tbx_speed_settings_option_3_vitesses_toolbox_fr:
+        source_field_option: '@product_tbx_speed_settings_option_3_vitesses'
+        localized_catalog: '@toolbox_fr'
+        label: '3 vitesses'
+    product_tbx_speed_settings_option_3_vitesses_toolbox_en:
+        source_field_option: '@product_tbx_speed_settings_option_3_vitesses'
+        localized_catalog: '@toolbox_en'
+        label: '3 speeds'
+    product_tbx_speed_settings_option_3_vitesses_toolbox_de:
+        source_field_option: '@product_tbx_speed_settings_option_3_vitesses'
+        localized_catalog: '@toolbox_de'
+        label: '3 Gänge'
+    product_tbx_speed_settings_option_4_vitesses_toolbox_fr:
+        source_field_option: '@product_tbx_speed_settings_option_4_vitesses'
+        localized_catalog: '@toolbox_fr'
+        label: '4 vitesses'
+    product_tbx_speed_settings_option_4_vitesses_toolbox_en:
+        source_field_option: '@product_tbx_speed_settings_option_4_vitesses'
+        localized_catalog: '@toolbox_en'
+        label: '4 speeds'
+    product_tbx_speed_settings_option_4_vitesses_toolbox_de:
+        source_field_option: '@product_tbx_speed_settings_option_4_vitesses'
+        localized_catalog: '@toolbox_de'
+        label: '4 Gänge'
     product_tbx_speed_settings_option_variateur_electronique_toolbox_fr:
         source_field_option: '@product_tbx_speed_settings_option_variateur_electronique'
         localized_catalog: '@toolbox_fr'
@@ -748,6 +832,18 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_accessory_material_option_acier'
         localized_catalog: '@toolbox_de'
         label: 'Stahl'
+    product_tbx_accessory_material_option_carbure_de_silicium_toolbox_fr:
+        source_field_option: '@product_tbx_accessory_material_option_carbure_de_silicium'
+        localized_catalog: '@toolbox_fr'
+        label: 'Carbure de silicium'
+    product_tbx_accessory_material_option_carbure_de_silicium_toolbox_en:
+        source_field_option: '@product_tbx_accessory_material_option_carbure_de_silicium'
+        localized_catalog: '@toolbox_en'
+        label: 'Silicon carbide'
+    product_tbx_accessory_material_option_carbure_de_silicium_toolbox_de:
+        source_field_option: '@product_tbx_accessory_material_option_carbure_de_silicium'
+        localized_catalog: '@toolbox_de'
+        label: 'Siliziumkarbid'
     product_tbx_compatible_brands_option_forcemax_toolbox_fr:
         source_field_option: '@product_tbx_compatible_brands_option_forcemax'
         localized_catalog: '@toolbox_fr'
@@ -808,6 +904,18 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_pack_quantity_option_3'
         localized_catalog: '@toolbox_de'
         label: '3'
+    product_tbx_pack_quantity_option_4_toolbox_fr:
+        source_field_option: '@product_tbx_pack_quantity_option_4'
+        localized_catalog: '@toolbox_fr'
+        label: '4'
+    product_tbx_pack_quantity_option_4_toolbox_en:
+        source_field_option: '@product_tbx_pack_quantity_option_4'
+        localized_catalog: '@toolbox_en'
+        label: '4'
+    product_tbx_pack_quantity_option_4_toolbox_de:
+        source_field_option: '@product_tbx_pack_quantity_option_4'
+        localized_catalog: '@toolbox_de'
+        label: '4'
     product_tbx_pack_quantity_option_5_toolbox_fr:
         source_field_option: '@product_tbx_pack_quantity_option_5'
         localized_catalog: '@toolbox_fr'
@@ -832,6 +940,18 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_pack_quantity_option_6'
         localized_catalog: '@toolbox_de'
         label: '6'
+    product_tbx_pack_quantity_option_7_toolbox_fr:
+        source_field_option: '@product_tbx_pack_quantity_option_7'
+        localized_catalog: '@toolbox_fr'
+        label: '7'
+    product_tbx_pack_quantity_option_7_toolbox_en:
+        source_field_option: '@product_tbx_pack_quantity_option_7'
+        localized_catalog: '@toolbox_en'
+        label: '7'
+    product_tbx_pack_quantity_option_7_toolbox_de:
+        source_field_option: '@product_tbx_pack_quantity_option_7'
+        localized_catalog: '@toolbox_de'
+        label: '7'
     product_tbx_pack_quantity_option_8_toolbox_fr:
         source_field_option: '@product_tbx_pack_quantity_option_8'
         localized_catalog: '@toolbox_fr'
@@ -844,6 +964,18 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_pack_quantity_option_8'
         localized_catalog: '@toolbox_de'
         label: '8'
+    product_tbx_pack_quantity_option_9_toolbox_fr:
+        source_field_option: '@product_tbx_pack_quantity_option_9'
+        localized_catalog: '@toolbox_fr'
+        label: '9'
+    product_tbx_pack_quantity_option_9_toolbox_en:
+        source_field_option: '@product_tbx_pack_quantity_option_9'
+        localized_catalog: '@toolbox_en'
+        label: '9'
+    product_tbx_pack_quantity_option_9_toolbox_de:
+        source_field_option: '@product_tbx_pack_quantity_option_9'
+        localized_catalog: '@toolbox_de'
+        label: '9'
     product_tbx_pack_quantity_option_10_toolbox_fr:
         source_field_option: '@product_tbx_pack_quantity_option_10'
         localized_catalog: '@toolbox_fr'
@@ -856,6 +988,18 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_pack_quantity_option_10'
         localized_catalog: '@toolbox_de'
         label: '10'
+    product_tbx_pack_quantity_option_12_toolbox_fr:
+        source_field_option: '@product_tbx_pack_quantity_option_12'
+        localized_catalog: '@toolbox_fr'
+        label: '12'
+    product_tbx_pack_quantity_option_12_toolbox_en:
+        source_field_option: '@product_tbx_pack_quantity_option_12'
+        localized_catalog: '@toolbox_en'
+        label: '12'
+    product_tbx_pack_quantity_option_12_toolbox_de:
+        source_field_option: '@product_tbx_pack_quantity_option_12'
+        localized_catalog: '@toolbox_de'
+        label: '12'
     product_tbx_pack_quantity_option_15_toolbox_fr:
         source_field_option: '@product_tbx_pack_quantity_option_15'
         localized_catalog: '@toolbox_fr'
@@ -868,6 +1012,18 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_pack_quantity_option_15'
         localized_catalog: '@toolbox_de'
         label: '15'
+    product_tbx_pack_quantity_option_19_toolbox_fr:
+        source_field_option: '@product_tbx_pack_quantity_option_19'
+        localized_catalog: '@toolbox_fr'
+        label: '19'
+    product_tbx_pack_quantity_option_19_toolbox_en:
+        source_field_option: '@product_tbx_pack_quantity_option_19'
+        localized_catalog: '@toolbox_en'
+        label: '19'
+    product_tbx_pack_quantity_option_19_toolbox_de:
+        source_field_option: '@product_tbx_pack_quantity_option_19'
+        localized_catalog: '@toolbox_de'
+        label: '19'
     product_tbx_pack_quantity_option_20_toolbox_fr:
         source_field_option: '@product_tbx_pack_quantity_option_20'
         localized_catalog: '@toolbox_fr'
@@ -892,6 +1048,30 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_pack_quantity_option_25'
         localized_catalog: '@toolbox_de'
         label: '25'
+    product_tbx_pack_quantity_option_30_toolbox_fr:
+        source_field_option: '@product_tbx_pack_quantity_option_30'
+        localized_catalog: '@toolbox_fr'
+        label: '30'
+    product_tbx_pack_quantity_option_30_toolbox_en:
+        source_field_option: '@product_tbx_pack_quantity_option_30'
+        localized_catalog: '@toolbox_en'
+        label: '30'
+    product_tbx_pack_quantity_option_30_toolbox_de:
+        source_field_option: '@product_tbx_pack_quantity_option_30'
+        localized_catalog: '@toolbox_de'
+        label: '30'
+    product_tbx_pack_quantity_option_32_toolbox_fr:
+        source_field_option: '@product_tbx_pack_quantity_option_32'
+        localized_catalog: '@toolbox_fr'
+        label: '32'
+    product_tbx_pack_quantity_option_32_toolbox_en:
+        source_field_option: '@product_tbx_pack_quantity_option_32'
+        localized_catalog: '@toolbox_en'
+        label: '32'
+    product_tbx_pack_quantity_option_32_toolbox_de:
+        source_field_option: '@product_tbx_pack_quantity_option_32'
+        localized_catalog: '@toolbox_de'
+        label: '32'
     product_tbx_pack_quantity_option_50_toolbox_fr:
         source_field_option: '@product_tbx_pack_quantity_option_50'
         localized_catalog: '@toolbox_fr'
@@ -904,6 +1084,18 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_pack_quantity_option_50'
         localized_catalog: '@toolbox_de'
         label: '50'
+    product_tbx_pack_quantity_option_60_toolbox_fr:
+        source_field_option: '@product_tbx_pack_quantity_option_60'
+        localized_catalog: '@toolbox_fr'
+        label: '60'
+    product_tbx_pack_quantity_option_60_toolbox_en:
+        source_field_option: '@product_tbx_pack_quantity_option_60'
+        localized_catalog: '@toolbox_en'
+        label: '60'
+    product_tbx_pack_quantity_option_60_toolbox_de:
+        source_field_option: '@product_tbx_pack_quantity_option_60'
+        localized_catalog: '@toolbox_de'
+        label: '60'
     product_tbx_pack_quantity_option_100_toolbox_fr:
         source_field_option: '@product_tbx_pack_quantity_option_100'
         localized_catalog: '@toolbox_fr'
@@ -1264,6 +1456,18 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_ip_rating_option_ip20'
         localized_catalog: '@toolbox_de'
         label: 'IP20'
+    product_tbx_ip_rating_option_ip30_toolbox_fr:
+        source_field_option: '@product_tbx_ip_rating_option_ip30'
+        localized_catalog: '@toolbox_fr'
+        label: 'IP30'
+    product_tbx_ip_rating_option_ip30_toolbox_en:
+        source_field_option: '@product_tbx_ip_rating_option_ip30'
+        localized_catalog: '@toolbox_en'
+        label: 'IP30'
+    product_tbx_ip_rating_option_ip30_toolbox_de:
+        source_field_option: '@product_tbx_ip_rating_option_ip30'
+        localized_catalog: '@toolbox_de'
+        label: 'IP30'
     product_tbx_ip_rating_option_ip44_toolbox_fr:
         source_field_option: '@product_tbx_ip_rating_option_ip44'
         localized_catalog: '@toolbox_fr'
@@ -1372,6 +1576,42 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_elec_color_option_inox_brosse'
         localized_catalog: '@toolbox_de'
         label: 'Gebürsteter Edelstahl'
+    product_tbx_elec_color_option_bleu_toolbox_fr:
+        source_field_option: '@product_tbx_elec_color_option_bleu'
+        localized_catalog: '@toolbox_fr'
+        label: 'Bleu'
+    product_tbx_elec_color_option_bleu_toolbox_en:
+        source_field_option: '@product_tbx_elec_color_option_bleu'
+        localized_catalog: '@toolbox_en'
+        label: 'Blue'
+    product_tbx_elec_color_option_bleu_toolbox_de:
+        source_field_option: '@product_tbx_elec_color_option_bleu'
+        localized_catalog: '@toolbox_de'
+        label: 'Blau'
+    product_tbx_elec_color_option_rouge_toolbox_fr:
+        source_field_option: '@product_tbx_elec_color_option_rouge'
+        localized_catalog: '@toolbox_fr'
+        label: 'Rouge'
+    product_tbx_elec_color_option_rouge_toolbox_en:
+        source_field_option: '@product_tbx_elec_color_option_rouge'
+        localized_catalog: '@toolbox_en'
+        label: 'Red'
+    product_tbx_elec_color_option_rouge_toolbox_de:
+        source_field_option: '@product_tbx_elec_color_option_rouge'
+        localized_catalog: '@toolbox_de'
+        label: 'Rot'
+    product_tbx_elec_color_option_vert_jaune_toolbox_fr:
+        source_field_option: '@product_tbx_elec_color_option_vert_jaune'
+        localized_catalog: '@toolbox_fr'
+        label: 'Vert/jaune'
+    product_tbx_elec_color_option_vert_jaune_toolbox_en:
+        source_field_option: '@product_tbx_elec_color_option_vert_jaune'
+        localized_catalog: '@toolbox_en'
+        label: 'Green/yellow'
+    product_tbx_elec_color_option_vert_jaune_toolbox_de:
+        source_field_option: '@product_tbx_elec_color_option_vert_jaune'
+        localized_catalog: '@toolbox_de'
+        label: 'Grün/Gelb'
     product_tbx_fastener_material_option_acier_zingue_toolbox_fr:
         source_field_option: '@product_tbx_fastener_material_option_acier_zingue'
         localized_catalog: '@toolbox_fr'
@@ -1432,6 +1672,18 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_fastener_material_option_nylon'
         localized_catalog: '@toolbox_de'
         label: 'Nylon'
+    product_tbx_fastener_material_option_acier_phosphate_toolbox_fr:
+        source_field_option: '@product_tbx_fastener_material_option_acier_phosphate'
+        localized_catalog: '@toolbox_fr'
+        label: 'Acier phosphaté'
+    product_tbx_fastener_material_option_acier_phosphate_toolbox_en:
+        source_field_option: '@product_tbx_fastener_material_option_acier_phosphate'
+        localized_catalog: '@toolbox_en'
+        label: 'Phosphated steel'
+    product_tbx_fastener_material_option_acier_phosphate_toolbox_de:
+        source_field_option: '@product_tbx_fastener_material_option_acier_phosphate'
+        localized_catalog: '@toolbox_de'
+        label: 'Phosphatierter Stahl'
     product_tbx_fastener_head_option_plate_toolbox_fr:
         source_field_option: '@product_tbx_fastener_head_option_plate'
         localized_catalog: '@toolbox_fr'
@@ -1720,6 +1972,138 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_tbx_protection_norm_option_en343'
         localized_catalog: '@toolbox_de'
         label: 'EN343'
+    product_tbx_protection_norm_option_en149_toolbox_fr:
+        source_field_option: '@product_tbx_protection_norm_option_en149'
+        localized_catalog: '@toolbox_fr'
+        label: 'EN149'
+    product_tbx_protection_norm_option_en149_toolbox_en:
+        source_field_option: '@product_tbx_protection_norm_option_en149'
+        localized_catalog: '@toolbox_en'
+        label: 'EN149'
+    product_tbx_protection_norm_option_en149_toolbox_de:
+        source_field_option: '@product_tbx_protection_norm_option_en149'
+        localized_catalog: '@toolbox_de'
+        label: 'EN149'
+    product_tbx_protection_norm_option_en140_toolbox_fr:
+        source_field_option: '@product_tbx_protection_norm_option_en140'
+        localized_catalog: '@toolbox_fr'
+        label: 'EN140'
+    product_tbx_protection_norm_option_en140_toolbox_en:
+        source_field_option: '@product_tbx_protection_norm_option_en140'
+        localized_catalog: '@toolbox_en'
+        label: 'EN140'
+    product_tbx_protection_norm_option_en140_toolbox_de:
+        source_field_option: '@product_tbx_protection_norm_option_en140'
+        localized_catalog: '@toolbox_de'
+        label: 'EN140'
+    product_tbx_protection_norm_option_en14387_toolbox_fr:
+        source_field_option: '@product_tbx_protection_norm_option_en14387'
+        localized_catalog: '@toolbox_fr'
+        label: 'EN14387'
+    product_tbx_protection_norm_option_en14387_toolbox_en:
+        source_field_option: '@product_tbx_protection_norm_option_en14387'
+        localized_catalog: '@toolbox_en'
+        label: 'EN14387'
+    product_tbx_protection_norm_option_en14387_toolbox_de:
+        source_field_option: '@product_tbx_protection_norm_option_en14387'
+        localized_catalog: '@toolbox_de'
+        label: 'EN14387'
+    product_tbx_protection_norm_option_en812_toolbox_fr:
+        source_field_option: '@product_tbx_protection_norm_option_en812'
+        localized_catalog: '@toolbox_fr'
+        label: 'EN812'
+    product_tbx_protection_norm_option_en812_toolbox_en:
+        source_field_option: '@product_tbx_protection_norm_option_en812'
+        localized_catalog: '@toolbox_en'
+        label: 'EN812'
+    product_tbx_protection_norm_option_en812_toolbox_de:
+        source_field_option: '@product_tbx_protection_norm_option_en812'
+        localized_catalog: '@toolbox_de'
+        label: 'EN812'
+    product_tbx_protection_norm_option_en374_toolbox_fr:
+        source_field_option: '@product_tbx_protection_norm_option_en374'
+        localized_catalog: '@toolbox_fr'
+        label: 'EN374'
+    product_tbx_protection_norm_option_en374_toolbox_en:
+        source_field_option: '@product_tbx_protection_norm_option_en374'
+        localized_catalog: '@toolbox_en'
+        label: 'EN374'
+    product_tbx_protection_norm_option_en374_toolbox_de:
+        source_field_option: '@product_tbx_protection_norm_option_en374'
+        localized_catalog: '@toolbox_de'
+        label: 'EN374'
+    product_tbx_protection_norm_option_en420_toolbox_fr:
+        source_field_option: '@product_tbx_protection_norm_option_en420'
+        localized_catalog: '@toolbox_fr'
+        label: 'EN420'
+    product_tbx_protection_norm_option_en420_toolbox_en:
+        source_field_option: '@product_tbx_protection_norm_option_en420'
+        localized_catalog: '@toolbox_en'
+        label: 'EN420'
+    product_tbx_protection_norm_option_en420_toolbox_de:
+        source_field_option: '@product_tbx_protection_norm_option_en420'
+        localized_catalog: '@toolbox_de'
+        label: 'EN420'
+    product_tbx_protection_norm_option_en60903_toolbox_fr:
+        source_field_option: '@product_tbx_protection_norm_option_en60903'
+        localized_catalog: '@toolbox_fr'
+        label: 'EN60903'
+    product_tbx_protection_norm_option_en60903_toolbox_en:
+        source_field_option: '@product_tbx_protection_norm_option_en60903'
+        localized_catalog: '@toolbox_en'
+        label: 'EN60903'
+    product_tbx_protection_norm_option_en60903_toolbox_de:
+        source_field_option: '@product_tbx_protection_norm_option_en60903'
+        localized_catalog: '@toolbox_de'
+        label: 'EN60903'
+    product_tbx_protection_norm_option_en_iso_20471_toolbox_fr:
+        source_field_option: '@product_tbx_protection_norm_option_en_iso_20471'
+        localized_catalog: '@toolbox_fr'
+        label: 'EN ISO 20471'
+    product_tbx_protection_norm_option_en_iso_20471_toolbox_en:
+        source_field_option: '@product_tbx_protection_norm_option_en_iso_20471'
+        localized_catalog: '@toolbox_en'
+        label: 'EN ISO 20471'
+    product_tbx_protection_norm_option_en_iso_20471_toolbox_de:
+        source_field_option: '@product_tbx_protection_norm_option_en_iso_20471'
+        localized_catalog: '@toolbox_de'
+        label: 'EN ISO 20471'
+    product_tbx_protection_norm_option_en13034_toolbox_fr:
+        source_field_option: '@product_tbx_protection_norm_option_en13034'
+        localized_catalog: '@toolbox_fr'
+        label: 'EN13034'
+    product_tbx_protection_norm_option_en13034_toolbox_en:
+        source_field_option: '@product_tbx_protection_norm_option_en13034'
+        localized_catalog: '@toolbox_en'
+        label: 'EN13034'
+    product_tbx_protection_norm_option_en13034_toolbox_de:
+        source_field_option: '@product_tbx_protection_norm_option_en13034'
+        localized_catalog: '@toolbox_de'
+        label: 'EN13034'
+    product_tbx_protection_norm_option_en_iso_13982_toolbox_fr:
+        source_field_option: '@product_tbx_protection_norm_option_en_iso_13982'
+        localized_catalog: '@toolbox_fr'
+        label: 'EN ISO 13982'
+    product_tbx_protection_norm_option_en_iso_13982_toolbox_en:
+        source_field_option: '@product_tbx_protection_norm_option_en_iso_13982'
+        localized_catalog: '@toolbox_en'
+        label: 'EN ISO 13982'
+    product_tbx_protection_norm_option_en_iso_13982_toolbox_de:
+        source_field_option: '@product_tbx_protection_norm_option_en_iso_13982'
+        localized_catalog: '@toolbox_de'
+        label: 'EN ISO 13982'
+    product_tbx_protection_norm_option_en_iso_11611_toolbox_fr:
+        source_field_option: '@product_tbx_protection_norm_option_en_iso_11611'
+        localized_catalog: '@toolbox_fr'
+        label: 'EN ISO 11611'
+    product_tbx_protection_norm_option_en_iso_11611_toolbox_en:
+        source_field_option: '@product_tbx_protection_norm_option_en_iso_11611'
+        localized_catalog: '@toolbox_en'
+        label: 'EN ISO 11611'
+    product_tbx_protection_norm_option_en_iso_11611_toolbox_de:
+        source_field_option: '@product_tbx_protection_norm_option_en_iso_11611'
+        localized_catalog: '@toolbox_de'
+        label: 'EN ISO 11611'
     product_tbx_size_range_option_xs_toolbox_fr:
         source_field_option: '@product_tbx_size_range_option_xs'
         localized_catalog: '@toolbox_fr'
@@ -2044,3 +2428,75 @@ Gally\Metadata\Entity\SourceFieldOptionLabel:
         source_field_option: '@product_visibility_option_4'
         localized_catalog: '@toolbox_de'
         label: 'Katalog, Suche'
+    product_tbx_project_option_salle_de_bain_toolbox_fr:
+        source_field_option: '@product_tbx_project_option_salle_de_bain'
+        localized_catalog: '@toolbox_fr'
+        label: 'Salle de bain'
+    product_tbx_project_option_salle_de_bain_toolbox_en:
+        source_field_option: '@product_tbx_project_option_salle_de_bain'
+        localized_catalog: '@toolbox_en'
+        label: 'Bathroom'
+    product_tbx_project_option_salle_de_bain_toolbox_de:
+        source_field_option: '@product_tbx_project_option_salle_de_bain'
+        localized_catalog: '@toolbox_de'
+        label: 'Badezimmer'
+    product_tbx_project_option_peinture_toolbox_fr:
+        source_field_option: '@product_tbx_project_option_peinture'
+        localized_catalog: '@toolbox_fr'
+        label: 'Repeindre une pièce'
+    product_tbx_project_option_peinture_toolbox_en:
+        source_field_option: '@product_tbx_project_option_peinture'
+        localized_catalog: '@toolbox_en'
+        label: 'Paint a room'
+    product_tbx_project_option_peinture_toolbox_de:
+        source_field_option: '@product_tbx_project_option_peinture'
+        localized_catalog: '@toolbox_de'
+        label: 'Zimmer streichen'
+    product_tbx_project_option_jardin_toolbox_fr:
+        source_field_option: '@product_tbx_project_option_jardin'
+        localized_catalog: '@toolbox_fr'
+        label: 'Jardin & terrasse'
+    product_tbx_project_option_jardin_toolbox_en:
+        source_field_option: '@product_tbx_project_option_jardin'
+        localized_catalog: '@toolbox_en'
+        label: 'Garden & patio'
+    product_tbx_project_option_jardin_toolbox_de:
+        source_field_option: '@product_tbx_project_option_jardin'
+        localized_catalog: '@toolbox_de'
+        label: 'Garten & Terrasse'
+    product_tbx_project_option_electricite_toolbox_fr:
+        source_field_option: '@product_tbx_project_option_electricite'
+        localized_catalog: '@toolbox_fr'
+        label: 'Électricité'
+    product_tbx_project_option_electricite_toolbox_en:
+        source_field_option: '@product_tbx_project_option_electricite'
+        localized_catalog: '@toolbox_en'
+        label: 'Electrics'
+    product_tbx_project_option_electricite_toolbox_de:
+        source_field_option: '@product_tbx_project_option_electricite'
+        localized_catalog: '@toolbox_de'
+        label: 'Elektrik'
+    product_tbx_project_option_premier_logement_toolbox_fr:
+        source_field_option: '@product_tbx_project_option_premier_logement'
+        localized_catalog: '@toolbox_fr'
+        label: 'Premier logement'
+    product_tbx_project_option_premier_logement_toolbox_en:
+        source_field_option: '@product_tbx_project_option_premier_logement'
+        localized_catalog: '@toolbox_en'
+        label: 'First home'
+    product_tbx_project_option_premier_logement_toolbox_de:
+        source_field_option: '@product_tbx_project_option_premier_logement'
+        localized_catalog: '@toolbox_de'
+        label: 'Erste Wohnung'
+    product_tbx_project_option_atelier_bois_toolbox_fr:
+        source_field_option: '@product_tbx_project_option_atelier_bois'
+        localized_catalog: '@toolbox_fr'
+        label: 'Atelier bois'
+    product_tbx_project_option_atelier_bois_toolbox_en:
+        source_field_option: '@product_tbx_project_option_atelier_bois'
+        localized_catalog: '@toolbox_en'
+        label: 'Woodworking'
+    product_tbx_project_option_atelier_bois_toolbox_de:
+        source_field_option: '@product_tbx_project_option_atelier_bois'
+        localized_catalog: '@toolbox_de'
+        label: 'Holzwerkstatt'

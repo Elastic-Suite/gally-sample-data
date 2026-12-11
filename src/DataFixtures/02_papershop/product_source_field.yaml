@@ -3,9 +3,9 @@
 # the unique (code, metadata_id) constraint.
 
 Gally\Metadata\Entity\SourceField:
-    product_llv_brand:
+    product_pap_brand:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_brand
+        code: pap_brand
         type: select
         defaultLabel: 'Brand'
         isSearchable: true
@@ -15,9 +15,9 @@ Gally\Metadata\Entity\SourceField:
         isSortable: false
         isUsedForRules: true
         isUsedInAutocomplete: true
-    product_llv_material:
+    product_pap_material:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_material
+        code: pap_material
         type: select
         defaultLabel: 'Material'
         isSearchable: true
@@ -26,10 +26,10 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-        isUsedInAutocomplete: true
-    product_llv_color:
+        isUsedInAutocomplete: false
+    product_pap_color:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_color
+        code: pap_color
         type: select
         defaultLabel: 'Colour'
         isSearchable: true
@@ -38,10 +38,10 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-        isUsedInAutocomplete: true
-    product_llv_origin:
+        isUsedInAutocomplete: false
+    product_pap_origin:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_origin
+        code: pap_origin
         type: select
         defaultLabel: 'Country of manufacture'
         isSearchable: false
@@ -50,9 +50,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_llv_is_eco:
+    product_pap_is_eco:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_is_eco
+        code: pap_is_eco
         type: boolean
         defaultLabel: 'Sustainable materials'
         isSearchable: false
@@ -61,9 +61,23 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_llv_paper_weight:
+    # Shop-only products, shown with their own badge in the storefront and pushed by the boost
+    # "Demo pap 2.4: exclusives first" (demo step 2.4). Set only on non-book products,
+    # like pap_is_eco.
+    product_pap_is_exclusive:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_paper_weight
+        code: pap_is_exclusive
+        type: boolean
+        defaultLabel: 'Exclusive'
+        isSearchable: false
+        weight: 1
+        isSpellchecked: false
+        isFilterable: true
+        isSortable: false
+        isUsedForRules: true
+    product_pap_paper_weight:
+        metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
+        code: pap_paper_weight
         type: int
         defaultLabel: 'Paper weight (gsm)'
         isSearchable: false
@@ -72,9 +86,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: true
         isUsedForRules: true
-    product_llv_ruling:
+    product_pap_ruling:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_ruling
+        code: pap_ruling
         type: select
         defaultLabel: 'Ruling'
         isSearchable: true
@@ -83,10 +97,10 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-        isUsedInAutocomplete: true
-    product_llv_format:
+        isUsedInAutocomplete: false
+    product_pap_format:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_format
+        code: pap_format
         type: select
         defaultLabel: 'Size'
         isSearchable: false
@@ -95,9 +109,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_llv_binding:
+    product_pap_binding:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_binding
+        code: pap_binding
         type: select
         defaultLabel: 'Binding'
         isSearchable: true
@@ -106,10 +120,10 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-        isUsedInAutocomplete: true
-    product_llv_author:
+        isUsedInAutocomplete: false
+    product_pap_author:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_author
+        code: pap_author
         type: select
         defaultLabel: 'Author'
         isSearchable: true
@@ -118,10 +132,10 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-        isUsedInAutocomplete: true
-    product_llv_language:
+        isUsedInAutocomplete: false
+    product_pap_language:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_language
+        code: pap_language
         type: select
         defaultLabel: 'Text language'
         isSearchable: false
@@ -130,9 +144,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: false
         isUsedForRules: true
-    product_llv_page_count:
+    product_pap_page_count:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_page_count
+        code: pap_page_count
         type: int
         defaultLabel: 'Page count'
         isSearchable: false
@@ -141,9 +155,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: true
         isUsedForRules: true
-    product_llv_publication_year:
+    product_pap_publication_year:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_publication_year
+        code: pap_publication_year
         type: int
         defaultLabel: 'Year of publication'
         isSearchable: false
@@ -152,9 +166,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: true
         isUsedForRules: true
-    product_llv_width_cm:
+    product_pap_width_cm:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_width_cm
+        code: pap_width_cm
         type: int
         defaultLabel: 'Width (cm)'
         isSearchable: false
@@ -163,9 +177,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: true
         isUsedForRules: true
-    product_llv_height_cm:
+    product_pap_height_cm:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_height_cm
+        code: pap_height_cm
         type: int
         defaultLabel: 'Height (cm)'
         isSearchable: false
@@ -174,9 +188,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: true
         isUsedForRules: true
-    product_llv_depth_cm:
+    product_pap_depth_cm:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_depth_cm
+        code: pap_depth_cm
         type: int
         defaultLabel: 'Depth (cm)'
         isSearchable: false
@@ -185,9 +199,9 @@ Gally\Metadata\Entity\SourceField:
         isFilterable: true
         isSortable: true
         isUsedForRules: true
-    product_llv_assembly_required:
+    product_pap_assembly_required:
         metadata: <findByCode('\Gally\Metadata\Entity\Metadata', 'entity', 'product')>
-        code: llv_assembly_required
+        code: pap_assembly_required
         type: boolean
         defaultLabel: 'Assembly required'
         isSearchable: false

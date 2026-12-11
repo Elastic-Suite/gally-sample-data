@@ -7,17 +7,17 @@ Gally\Catalog\Entity\LocalizedCatalog:
         code: 'fashion_fr'
         locale: fr_FR
         currency: EUR
-        name: 'Fiora Français'
+        name: 'Mode (fr)'
         isDefault: true
     fashion_en:
         catalog: '@fashion'
         code: 'fashion_en'
         locale: en_US
         currency: EUR
-        name: 'Fiora English'
+        name: 'Fashion (en)'
     fashion_de:
         catalog: '@fashion'
         code: 'fashion_de'
         locale: de_DE
         currency: EUR
-        name: 'Fiora Deutsch'
+        name: 'Mode (de)'

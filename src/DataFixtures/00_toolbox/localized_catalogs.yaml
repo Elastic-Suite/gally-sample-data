@@ -7,17 +7,17 @@ Gally\Catalog\Entity\LocalizedCatalog:
         code: 'toolbox_fr'
         locale: fr_FR
         currency: EUR
-        name: 'Toolbox Français'
+        name: 'Bricolage (fr)'
         isDefault: true
     toolbox_en:
         catalog: '@toolbox'
         code: 'toolbox_en'
         locale: en_US
         currency: EUR
-        name: 'Toolbox English'
+        name: 'Hardware (en)'
     toolbox_de:
         catalog: '@toolbox'
         code: 'toolbox_de'
         locale: de_DE
         currency: EUR
-        name: 'Toolbox Deutsch'
+        name: 'Heimwerken (de)'

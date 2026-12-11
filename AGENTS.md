@@ -127,7 +127,7 @@ because nothing reports them — the load succeeds and the data is simply wrong.
   `/api/categoryTree?catalogId=N` returns `[]` with every category unnamed. Nothing anywhere reports it.
 - **A CMS option value belongs to one catalog only.** `SourceFieldOption` is unique on
   (source_field, code), and `cms_page_topic`/`tags`/`author` live in `common/`, so every thematic
-  catalog prefixes its own option codes (`tbx_`, `fio_`, `llv_`) and carries the prefix into the
+  catalog prefixes its own option codes (`tbx_`, `fsh_`, `pap_`) and carries the prefix into the
   `value` of its cms_page documents. Drop the prefix on one side only and the value indexes
   happily, then renders as a raw code in the facet.
 - **`index_name` must equal the index alias** built by
