@@ -1,7 +1,24 @@
+# One row per vectorised source field; the rows apply to every catalog, since a prompt belongs to
+# the source field. Each field adds one "%s." piece to the text that is embedded, in `position`
+# order: the name, every category name, then the description. A catalog's own attributes are
+# reached through its description, which the generator writes from them; they cannot get a row
+# here, because their source field has no id until this same load has written it.
 Gally\VectorSearch\Entity\VectorConfiguration:
     vector_config1:
         id: <findSourceFieldIdByCode('product', 'name')>
         sourceField: <findSourceFieldByCode('product', 'name')>
         isVectorisable: true
         position: 1
-        prompt: "The product name is %s"
+        prompt: "%s."
+    vector_config2:
+        id: <findSourceFieldIdByCode('product', 'category')>
+        sourceField: <findSourceFieldByCode('product', 'category')>
+        isVectorisable: true
+        position: 2
+        prompt: "%s."
+    vector_config3:
+        id: <findSourceFieldIdByCode('product', 'description')>
+        sourceField: <findSourceFieldByCode('product', 'description')>
+        isVectorisable: true
+        position: 3
+        prompt: "%s."
