@@ -14,7 +14,7 @@ fait quelque chose dans le back office, on recharge la boutique, et on montre ce
   et une pile locale avec les données d'exemple chargées.
 - **Boutique utilisée :** Papeterie (`papershop_fr`), la boutique française du catalogue Stationery : papeterie, livres et mobilier, en
   français. Ses chiffres et références sont dans [`catalog-papershop.md`](catalog-papershop.md).
-- **Durée :** environ 30 minutes, ou 20 sans la partie 3 **(estimation)**.
+- **Durée :** environ 35 minutes, ou 25 sans la partie 3 **(estimation)**.
 
 Le guide a quatre parties :
 
@@ -77,7 +77,7 @@ office peut changer l'un et pas l'autre.
 
 | Étape | Où | Action | Ce que voit le public |
 |---|---|---|---|
-| [1](#partie-1---le-back-office) | back office | parcourir les menus | où se trouve chaque réglage |
+| [1](#partie-1---le-back-office) | back office | parcourir les menus, puis les deux écrans d'Analyse | où se trouve chaque réglage, ce que cherchent les acheteurs, les règles déjà actives |
 | [2.1](#21-activer-un-synonyme) | back office | activer le synonyme de la première recherche sans résultat | 0 résultat devient 5 |
 | [2.2](#22-activer-une-expansion-préparée) | back office | activer une expansion préparée | 0 résultat devient 46 |
 | [2.3](#23-répondre-aux-recherches-que-personne-na-prévues) | back office | activer la recherche vectorielle sans résultat | une phrase trouve des bureaux |
@@ -96,17 +96,20 @@ office peut changer l'un et pas l'autre.
 | [3.4](#34-le-nom-compte-plus-que-la-description) | boutique | chercher `voyage` | les titres avant les descriptions |
 | [3.5](#35-des-recherches-suggérées) | boutique | taper `rom` | des recherches suggérées venues de vrais acheteurs |
 | [3.6](#36-une-barre-de-recherche-plusieurs-types-de-contenu) | boutique | taper, puis chercher `papier` | produits et articles depuis une seule barre |
-| [4](#partie-4---dans-lautre-sens) | les deux | ouvrir Analyse | l'activité de la boutique dans le back office |
+| [4](#partie-4---dans-lautre-sens) | les deux | rouvrir Analyse | les recherches de la démo, et la partie 2 dans le classement |
 
 ---
 
 ## Partie 1 - Le back office
 
-Environ 3 minutes, back office seulement. Ne changez rien pour l'instant : nommez chaque zone, et
-dites quelle étape de la partie 2 l'utilisera.
+Environ 10 minutes, back office seulement **(estimation)**. Ne changez rien pour l'instant. Nommez
+d'abord chaque zone, et dites quelle étape de la partie 2 l'utilisera. Ouvrez ensuite les deux
+écrans d'Analyse (1.1 à 1.3) : ils montrent la boutique avant tout changement - ce que cherchent
+les acheteurs, et pourquoi les produits sont classés là.
 
 1. **Analyse** - ce que font les acheteurs dans la boutique : [**Résultats**](https://demo.gally.dev/admin/analyze/results) et [**Utilisation de la
-   recherche**](https://demo.gally.dev/admin/analyze/search_usage). On y revient en partie 4.
+   recherche**](https://demo.gally.dev/admin/analyze/search_usage). Ouverts juste après cette visite
+   (1.1 et 1.3), puis de nouveau en partie 4.
 2. **Merchandising** - ce que voit l'acheteur, et dans quel ordre :
    - [**Catégories**](https://demo.gally.dev/admin/merchandize/categories) : l'arbre des catégories, l'ordre des produits, le tri par défaut, et les
      catégories construites par une règle (étapes 2.6, 2.7, 2.10).
@@ -132,8 +135,111 @@ s'appelle **Choisir un catalogue** sur Catégories et Utilisation de la recherch
 Ici, choisissez toujours Stationery, en français ("Stationery - Papeterie (fr)"
 dans une liste de catalogues localisés).
 
+### 1.1 Le tableau de bord Utilisation de la recherche
+
+Ouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage). Choisissez **Stationery** dans **Choisir un catalogue**, puis
+le français dans **Choisir une langue**. Laissez **Période** vide : le tableau de bord compte alors
+tout l'historique.
+
+- **Choisir une langue** démarre sur **Toutes les langues**, qui mélange les recherches
+  françaises, anglaises et allemandes. Choisissez le français avant de commenter un chiffre.
+- **L'historique est livré avec les données d'exemple.** Il a été généré, pas enregistré auprès de
+  vrais acheteurs, pour que l'écran ait quelque chose à montrer sur une installation neuve. Vos
+  propres recherches pendant la démo s'y ajoutent.
+
+Ce qu'il y a à l'écran, de haut en bas :
+
+| Élément | Ce qu'il compte | Quoi dire, avec les chiffres de Stationery |
+|---|---|---|
+| 9 compteurs :<br>**Recherches**<br>**Catégories vues**<br>**Produits vus**<br>**Produits ajoutés au panier**<br>**Commandes**<br>**Visiteurs uniques**<br>**Sessions**<br>**Sessions avec recherche**<br>**Recherches par session** | les événements envoyés par la boutique, et les visites auxquelles ils appartiennent | 91 recherches, 212 produits vus, 48 ajouts au panier, 125 sessions.<br><br>**Sessions avec recherche** affiche 72,8 %.<br><br>**Catégories vues** et **Commandes** affichent 0<br><br>voir Attention plus bas |
+| **Recherches populaires** | les 10 recherches faites dans le plus de sessions, en ne comptant que celles qui ont trouvé quelque chose.<br><br>Colonnes :<br>Terme<br>Sessions<br>Visiteurs uniques<br>**Nb résultats (moy.)**<br>**Taux de conv.** | roman policier, seyès, lampe de bureau, stylo plume en tête.<br><br>Le **Taux de conv.** est la part des sessions avec cette recherche qui ont fini par une commande |
+| **Recherches sans résultat** | les recherches qui n'ont rien trouvé, par nombre de sessions | polar en tête, 7 sessions, puis cartable, calculatrice, puzzle, carte cadeau<br><br>voir la note plus bas |
+| **Sessions avec et sans recherche** | un graphique en anneau des deux parts | la même répartition que le compteur, en image |
+| **Taux de conversion** | trois barres : Global, Avec recherche, Sans recherche | les sessions avec recherche convertissent plus de deux fois plus que les sessions sans : 21,98 % contre 8,82 %.<br><br>Aucune valeur n'est écrite sur les barres |
+
+**Le tableau des recherches sans résultat est le point de départ de l'étape 2.1.** `polar` y est en
+tête, avec 7 sessions : les acheteurs emploient un mot que le catalogue n'a pas. L'étape 2.1 corrige
+exactement cette recherche, et le bouton **Créer un thésaurus** mène à Recherche > Thésaurus,
+l'écran qu'utilise l'étape 2.1. Les autres mots - cartable, calculatrice, puzzle, carte cadeau -
+sont des produits que la boutique ne vend pas : un synonyme serait la mauvaise réponse. Le tableau
+dit aussi au marchand ce que les acheteurs s'attendaient à trouver. Le mot de l'étape 2.2,
+`rentrée`, n'est pas dans l'historique.
+
+**Attention :**
+
+- **Catégories vues** et **Commandes** affichent 0 dans cette boutique. Son historique ne contient
+  aucune vue de catégorie, et ses commandes n'ont pas de numéro, ce que compte **Commandes**. Les
+  taux de conversion marchent quand même : ils comptent les sessions qui ont passé commande. Ne
+  montrez pas le compteur Commandes.
+- **Nb résultats (moy.)** vient de l'historique livré, pas du catalogue d'aujourd'hui. Ne le
+  comparez pas à une recherche en direct.
+**À souligner :** les recherches suggérées de l'étape 3.5 viennent des mêmes données. Gally les
+filtre : pas de fautes de frappe, pas de recherche sans résultat, rien de plus de 180 jours.
+
+### 1.2 Ce qui est déjà actif
+
+Les grilles Boosts et Thésaurus ne sont pas vides au début de la démo. Stationery livre un boost et
+deux thésaurus pour la boutique française, tous actifs avant que vous ne touchiez à quoi que ce
+soit. Ils façonnent déjà certains résultats que vous allez montrer. Nommez-les pendant la visite,
+sinon l'audience attribuera un classement à la mauvaise étape.
+
+| Règle (nom dans la grille) | Type | Ce qu'elle fait | Où on la voit | Étapes qui la croisent |
+|---|---|---|---|---|
+| `pap: eco products first in Sélection éco-responsable` | boost | remonte les produits éco-responsables | la catégorie Sélection éco-responsable, et la page de résultats d'une recherche qui contient "papier"<br><br>pas la popup.<br><br>Cherchez `papier` : 49 résultats, dont 35 éco, les onze premiers tous éco | 2.4 et 2.5 ajoutent leurs propres boosts, partie 4 |
+| `pap fr: calepin = carnet` | synonyme | `calepin` trouve les carnets, et l'inverse | cherchez `calepin` : les mêmes 23 produits que `carnet`, avec les mêmes cinq premiers | 2.1 active le même type de règle |
+| `pap fr: carnet + cahier, bloc` | expansion | `carnet` ramène aussi les cahiers et les blocs | cherchez `carnet` : 23 résultats, les 8 carnets de croquis en tête, plus 7 blocs de papier et 8 cahiers piqués | 2.2 active le même type de règle |
+
+Les grilles contiennent aussi des règles désactivées nommées `Demo pap 2.x ...`, en français et en
+anglais. Les étapes 2.1, 2.2, 2.4 et 2.5 activent les françaises. Laissez-les telles quelles
+pendant la visite : supprimez-en ou expliquez-en une maintenant, et son étape n'a plus rien à
+montrer.
+
 **À souligner :** tout dans cette démo se fait ici, par le marchand, et se voit dans la boutique au
 rechargement suivant. Pas de développeur, pas de réindexation.
+
+### 1.3 L'écran Résultats
+
+Ouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results). Remplissez **Catalogue localisé** (Stationery - Papeterie (fr)), **Type
+de requête** (**Search result** ou **Category listing**), puis un **Terme de recherche** ou une
+**Catégorie**, et cliquez **Explication**.
+
+Il lance la même recherche que la boutique : les mêmes boosts, le même thésaurus, les mêmes
+produits épinglés et le même tri par défaut. Il laisse de côté les filtres et le tri choisis par
+l'acheteur.
+
+Ce qu'il y a à l'écran :
+
+- **Produits correspondants - N produits (M épinglés)** : combien de produits correspondent, et
+  combien sont épinglés dans cette catégorie.
+- Un tableau dans l'ordre de la boutique : Code, Image, Nom, Score, Stock, Prix. Un produit épinglé
+  porte une épingle sur son image.
+- **x2 ( 1 boost)** sous un score veut dire qu'un boost a remonté ce produit : le multiplicateur,
+  puis le nombre de boosts. L'écran ne nomme pas le boost. Ouvrez Merchandising > Boosts pour dire
+  lequel c'était.
+- Cliquez une ligne : **Détails du score** liste les champs qui ont correspondu
+  (**Correspondances**), le **Score total**, puis le **Score après application des boosts**.
+- **Un thésaurus ne laisse aucune trace.** Les produits ramenés par un synonyme ou une expansion
+  sont dans la liste, mais aucune étiquette ne dit pourquoi. Le seul signe est le score : un
+  produit trouvé par la règle a un score bien plus bas qu'un produit qui porte le mot.
+
+Exemples dans l'état de départ. La dernière colonne dit quand revenir à la même requête :
+
+| Requête | Ce qu'elle montre maintenant | Pourquoi, et quand revenir |
+|---|---|---|
+| Search result, `calepin` | les mêmes 23 produits que `carnet`, avec les mêmes cinq premiers, aucune marque de boost.<br><br>Carnet de croquis Rémige a 7,93 au lieu de 79,25 sur `carnet` | le synonyme livré `calepin = carnet` (1.2).<br><br>Aucun produit ne porte le mot calepin, d'où un score dix fois plus bas |
+| Search result, `polar` | **Aucun produit n'a été trouvé** | pas encore de règle.<br><br>Après l'étape 2.1, les cinq romans policiers, sans marque |
+| Search result, `édition` | 69 livres, aucune marque de boost | rien ne s'applique encore.<br><br>Après l'étape 2.5, les livres en promotion portent une marque |
+| Search result, `papier` | 49 produits, la plupart des premières lignes marquées **x2 ( 1 boost)** : les produits éco | le boost éco livré (1.2) couvre aussi les recherches qui contiennent "papier" |
+| Category listing, Sélection éco-responsable | 104 produits, chaque ligne marquée **x2 ( 1 boost)** | le boost éco livré.<br><br>La catégorie ne contient que des produits éco, donc chaque ligne en profite |
+| Category listing, Papeterie (la catégorie de tête) | **(0 épinglé)** | rien d'épinglé encore.<br><br>Après l'étape 2.6, **(1 épinglé)** : Fauteuil de lecture Pigeonnier, avec une épingle sur son image |
+
+**Attention :** l'arbre **Catégorie** liste les catégories de tous les catalogues, avec des noms en
+langues mélangées : anglais, allemand et français côte à côte, comme Printer paper, Zeichenpapier
+et Sélection éco-responsable. Il ne filtre pas pendant la saisie. Dépliez l'arbre à la main avant
+la démo, pour savoir où cliquer.
+
+**À souligner :** c'est le classement expliqué avant tout changement. Chaque étape de la partie 2
+le déplace, et cet écran le prouve - la partie 4 y revient.
 
 ---
 
@@ -682,22 +788,21 @@ Chaque recherche, vue de produit et ajout au panier dans la boutique est envoyé
 
 1. Dans la boutique, cliquez le bouton **Gally Insights**, en bas à gauche. Le panneau "Ce que
    Gally sait" liste les événements envoyés par la boutique.
-2. Dans le back office, ouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage) : recherches, produits
-   vus, ajouts au panier, sessions, et le tableau **Recherches populaires** avec sa colonne
-   **Taux de conv.**
-   Montrez le graphique **Taux de conversion** : les sessions avec recherche convertissent au
-   moins deux fois plus que les sessions sans recherche.
-3. Ouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results). Choisissez le catalogue, le **Type de requête** (Search result
-   ou Category listing), puis un terme de recherche ou une catégorie. Il montre le classement ;
-   cliquez une ligne pour le détail de ce produit. Essayez `édition`, avec le boost de l'étape 2.5
-   actif.
+2. Dans le back office, rouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage), Stationery en
+   français, comme en [1.1](#11-le-tableau-de-bord-utilisation-de-la-recherche). Les recherches faites pendant la démo s'ajoutent aux
+   compteurs. `polar` est toujours en tête des **Recherches sans résultat**, alors qu'il trouve
+   maintenant les cinq romans policiers : le tableau montre des recherches passées, pas le
+   catalogue d'aujourd'hui. Seules de nouvelles recherches le feraient descendre.
+3. Rouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results) et rejouez les requêtes de [1.3](#13-lécran-résultats). `polar` trouve
+   maintenant les romans de l'étape 2.1, `édition` montre le boost promotions de l'étape 2.5, et
+   Papeterie affiche **(1 épinglé)** après l'étape 2.6.
 
 **Attention :** les événements sont traités chaque minute, mais le délai avant que le tableau de
 bord les affiche n'a pas été mesuré. Faites quelques recherches avant la démo plutôt que de compter
 dessus en direct.
 
-**À souligner :** les recherches suggérées de l'étape 3.5 viennent des mêmes données. Gally les
-filtre : pas de fautes de frappe, pas de recherche sans résultat, rien de plus de 180 jours.
+**À souligner :** le marchand vérifie ici qu'un changement a fait ce qu'il voulait, et voit la
+prochaine recherche à corriger.
 
 ---
 

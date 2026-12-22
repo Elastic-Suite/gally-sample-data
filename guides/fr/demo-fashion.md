@@ -15,7 +15,7 @@ fait quelque chose dans le back office, on recharge la boutique, et on montre ce
 - **Boutique utilisée :** Mode (`fashion_fr`), la boutique française du catalogue Fashion : vêtements femme et homme, chaussures,
   sport, accessoires et bijoux, en français. Ses chiffres et références sont dans
   [`catalog-fashion.md`](catalog-fashion.md).
-- **Durée :** environ 30 minutes, ou 20 sans la partie 3 **(estimation)**.
+- **Durée :** environ 35 minutes, ou 25 sans la partie 3 **(estimation)**.
 
 Le guide a quatre parties :
 
@@ -79,7 +79,7 @@ office peut changer l'un et pas l'autre.
 
 | Étape | Où | Action | Ce que voit le public |
 |---|---|---|---|
-| [1](#partie-1---le-back-office) | back office | faire le tour des menus | où se trouve chaque réglage |
+| [1](#partie-1---le-back-office) | back office | faire le tour des menus, puis des deux écrans d'Analyse | où se trouve chaque réglage, ce que cherchent les acheteurs, les règles déjà actives |
 | [2.1](#21-activer-un-synonyme-préparé) | back office | activer un synonyme préparé | 0 résultat devient 4 |
 | [2.2](#22-activer-une-expansion-préparée) | back office | activer une expansion préparée | 0 résultat devient 28 pièces de soirée |
 | [2.3](#23-répondre-aux-recherches-que-personne-na-prévues) | back office | activer la recherche vectorielle sans résultat | des phrases courtes trouvent lunettes, tenue de yoga, sandales |
@@ -98,17 +98,20 @@ office peut changer l'un et pas l'autre.
 | [3.4](#34-le-nom-compte-plus-que-la-description) | boutique | chercher `velours` | les noms avant les descriptions |
 | [3.5](#35-des-recherches-suggérées) | boutique | taper `rob` | des recherches suggérées venues de vrais acheteurs |
 | [3.6](#36-une-barre-de-recherche-plusieurs-types-de-contenu) | boutique | taper, puis chercher `robe` | produits et articles depuis une seule barre |
-| [4](#partie-4---dans-lautre-sens) | les deux | ouvrir Analyse | l'activité de la boutique dans le back office |
+| [4](#partie-4---dans-lautre-sens) | les deux | rouvrir Analyse | les recherches de la démo, et la partie 2 dans le classement |
 
 ---
 
 ## Partie 1 - Le back office
 
-Environ 3 minutes, back office seulement. Ne changez rien encore : nommez chaque zone, et dites
-quelle étape de la partie 2 l'utilisera.
+Environ 10 minutes, back office seulement **(estimation)**. Ne changez rien encore. Nommez d'abord
+chaque zone, et dites quelle étape de la partie 2 l'utilisera. Ouvrez ensuite les deux écrans
+d'Analyse (1.1 à 1.3) : ils montrent la boutique avant tout changement - ce que cherchent les
+acheteurs, et pourquoi les produits sont classés là.
 
 1. **Analyse** - ce que font les acheteurs dans la boutique : [**Résultats**](https://demo.gally.dev/admin/analyze/results) et [**Utilisation de la
-   recherche**](https://demo.gally.dev/admin/analyze/search_usage). On y revient en partie 4.
+   recherche**](https://demo.gally.dev/admin/analyze/search_usage). Ouverts juste après cette visite
+   (1.1 et 1.3), puis de nouveau en partie 4.
 2. **Merchandising** - ce que voit l'acheteur, et dans quel ordre :
    - [**Catégories**](https://demo.gally.dev/admin/merchandize/categories) : l'arbre des catégories, l'ordre des produits, le tri par défaut, et les
      catégories construites par une règle (étapes 2.6, 2.7, 2.10).
@@ -133,6 +136,105 @@ s'appelle **Choisir un catalogue** sur Catégories et Utilisation de la recherch
 **La configuration s'applique à:** sur Configurations, et **Catalogue localisé** sur Résultats.
 Ici, choisissez toujours Fashion, en français ("Fashion - Mode (fr)"
 dans une liste de catalogues localisés).
+
+### 1.1 Le tableau de bord Utilisation de la recherche
+
+Ouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage). Choisissez **Fashion** dans **Choisir un catalogue**, puis
+le français dans **Choisir une langue**. Laissez **Période** vide : le tableau de bord compte alors
+tout l'historique.
+
+- **Choisir une langue** démarre sur **Toutes les langues**, qui mélange les recherches
+  françaises, anglaises et allemandes. Choisissez le français avant de commenter un chiffre.
+- **L'historique est livré avec les données d'exemple.** Il a été généré, pas enregistré auprès de
+  vrais acheteurs, pour que l'écran ait quelque chose à montrer sur une installation neuve. Vos
+  propres recherches pendant la démo s'y ajoutent.
+
+Ce qu'il y a à l'écran, de haut en bas :
+
+| Élément | Ce qu'il compte | Quoi dire, avec les chiffres de la boutique française |
+|---|---|---|
+| 9 compteurs :<br>**Recherches**<br>**Catégories vues**<br>**Produits vus**<br>**Produits ajoutés au panier**<br>**Commandes**<br>**Visiteurs uniques**<br>**Sessions**<br>**Sessions avec recherche**<br>**Recherches par session** | les événements envoyés par la boutique, et les visites auxquelles ils appartiennent | **Sessions avec recherche** affiche 74,76 % : la plupart des visiteurs utilisent la recherche, elle vaut la peine d'être réglée |
+| **Recherches populaires** | les 10 recherches faites dans le plus de sessions, en ne comptant que celles qui ont trouvé quelque chose.<br><br>Colonnes :<br>Terme<br>Sessions<br>Visiteurs uniques<br>**Nb résultats (moy.)**<br>**Taux de conv.** | robe en tête, puis robe noire et robe noire courte.<br><br>Le **Taux de conv.** est la part des sessions avec cette recherche qui ont fini par une commande |
+| **Recherches sans résultat** | les recherches qui n'ont rien trouvé, par nombre de sessions | stiletto, bikini, réveillon<br><br>voir la note plus bas |
+| **Sessions avec et sans recherche** | un graphique en anneau des deux parts | la même répartition que le compteur, en image |
+| **Taux de conversion** | trois barres : Global, Avec recherche, Sans recherche | les sessions avec recherche convertissent au moins deux fois plus que les sessions sans.<br><br>Aucune valeur n'est écrite sur les barres |
+
+**Le tableau des recherches sans résultat est le point de départ de la partie 2.** `stiletto` et
+`réveillon` sont les deux mots que les étapes 2.1 et 2.2 vont corriger : aujourd'hui, les deux
+renvoient 0 dans la boutique. Son bouton **Créer un thésaurus** ouvre Recherche > Thésaurus,
+l'écran de ces deux étapes. `bikini` reste sans résultat jusqu'à l'étape 2.3. Dites-le ainsi :
+c'est ici que le marchand repère quoi corriger ensuite.
+
+**Attention :** **Nb résultats (moy.)** vient de l'historique livré, pas du catalogue
+d'aujourd'hui : `robe` y affiche 35, contre 44 produits dans une recherche en direct. Ne comparez
+pas les deux.
+
+**À souligner :** les recherches suggérées de l'étape 3.5 viennent des mêmes données. Gally les
+filtre : pas de fautes de frappe, pas de recherche sans résultat, rien de plus de 180 jours.
+
+### 1.2 Ce qui est déjà actif
+
+Les grilles Boosts et Thésaurus ne sont pas vides au début de la démo. La boutique française a un
+boost, un synonyme et une expansion actifs avant que vous ne touchiez à quoi que ce soit. Ils
+façonnent déjà certains résultats que vous allez montrer. Nommez-les pendant la visite, sinon
+l'audience attribuera un classement à la mauvaise étape.
+
+| Règle (nom dans la grille) | Type | Ce qu'elle fait | Où on la voit | Étapes qui la croisent |
+|---|---|---|---|---|
+| `fsh: sale items first in Dresses & Jumpsuits` | boost | remonte les produits en promotion | la catégorie Robes & Combinaisons, et la page de résultats d'une recherche qui contient "robe" ou "dress"<br><br>pas la popup | 2.5 ajoute une deuxième règle par-dessus, partie 4 |
+| `fsh fr: chandail = pull` | synonyme | les deux mots se trouvent l'un l'autre, dans les deux sens | cherchez `chandail` ou `pull` : les mêmes 19 produits | 2.1 construit le même type de règle |
+| `fsh fr: veste + manteau, trench` | expansion | `veste` ramène aussi les manteaux et les trenchs | cherchez `veste` : 38 résultats, les vestes d'abord, puis manteaux et trenchs à partir de la 20e place | 2.2 construit le même type de règle |
+
+Les grilles contiennent aussi les règles des boutiques anglaise et allemande (`fsh en: ...`,
+`fsh de: ...`), sans effet ici, et des règles nommées `Demo fsh 2.x ...`, désactivées. Les étapes
+2.1, 2.2, 2.4 et 2.5 les activent : ne les supprimez pas, et ne les expliquez pas avant leur étape.
+
+**À souligner :** les règles actives sont l'historique du marchand, pas un trucage de démo. La
+partie 2 s'y ajoute ; la remise à zéro ne désactive que ce que la démo a activé.
+
+### 1.3 L'écran Résultats
+
+Ouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results). Remplissez **Catalogue localisé** (Fashion - Mode (fr)), **Type de
+requête** (**Search result** ou **Category listing**), puis un **Terme de recherche** ou une
+**Catégorie**, et cliquez **Explication**.
+
+Il lance la même recherche que la boutique : les mêmes boosts, le même thésaurus, les mêmes
+produits épinglés et le même tri par défaut. Il laisse de côté les filtres et le tri choisis par
+l'acheteur.
+
+Ce qu'il y a à l'écran :
+
+- **Produits correspondants - N produits (M épinglés)** : combien de produits correspondent, et
+  combien sont épinglés dans cette catégorie.
+- Un tableau dans l'ordre de la boutique : Code, Image, Nom, Score, Stock, Prix. Un produit épinglé
+  porte une épingle sur son image.
+- **x2 ( 1 boost)** sous un score veut dire qu'un boost a remonté ce produit : le multiplicateur,
+  puis le nombre de boosts. L'écran ne nomme pas le boost. Ouvrez Merchandising > Boosts pour dire
+  lequel c'était.
+- Cliquez une ligne : **Détails du score** liste les champs qui ont correspondu
+  (**Correspondances**), le **Score total**, puis le **Score après application des boosts**.
+- **Un thésaurus ne laisse aucune trace.** Les produits ramenés par un synonyme ou une expansion
+  sont dans la liste, mais aucune étiquette ne dit pourquoi. Le seul signe est le score : un
+  produit trouvé par la règle a un score bien plus bas qu'un produit qui porte le mot.
+
+Exemples dans l'état de départ. La dernière colonne dit quand revenir à la même requête :
+
+| Requête | Ce qu'elle montre maintenant | Pourquoi, et quand revenir |
+|---|---|---|
+| Search result, `robe` | 44 produits.<br><br>Les cinq premiers sont tous marqués **x2 ( 1 boost)**.<br><br>Cliquez Robe portefeuille imprimée Dolce : 66,45, puis 132,89 après le boost | le boost promotions livré (1.2).<br><br>Après l'étape 2.5, les nouveautés portent aussi un boost |
+| Search result, `veste` | 38 produits, Veste sans manches matelassée Down Vest en tête.<br><br>Les manteaux et les trenchs à partir de la 20e place, sans marque de boost | l'expansion livrée `veste` -> manteau, trench : les manteaux ne portent pas le mot, leur score est plus bas.<br><br>Après l'étape 2.5, Veste Shacket passe 1re, avec une marque de boost |
+| Search result, `stiletto` | **Aucun produit n'a été trouvé** | pas encore de règle.<br><br>Après l'étape 2.1, les 4 produits du synonyme, sans marque |
+| Search result, `pochette` | 12 produits, Pochette perlée brodée Maharani en tête, aucune marque de boost | le boost promotions ne se déclenche que sur "robe".<br><br>Après l'étape 2.4, les pochettes en cuir passent en tête, chacune avec une marque de boost.<br><br>Cherchez alors aussi `cuir` |
+| Category listing, Robes & Combinaisons | 40 produits, les cinq premiers marqués **x2 ( 1 boost)** | le boost promotions livré couvre aussi la catégorie |
+| Category listing, Mode | **(0 épinglé)** | rien d'épinglé encore.<br><br>Après l'étape 2.6, **(1 épinglé)** : Basket minimaliste en cuir blanc Essential, avec une épingle sur son image |
+
+**Attention :** l'arbre **Catégorie** liste les catégories de tous les catalogues, avec des noms en
+langues mélangées, et il ne filtre pas pendant la saisie. La catégorie de tête de la boutique
+s'affiche **Mode**, avec Robes & Combinaisons dessous. Dépliez l'arbre à la main avant la démo,
+pour savoir où cliquer.
+
+**À souligner :** c'est le classement expliqué avant tout changement. Chaque étape de la partie 2
+le déplace, et cet écran le prouve - la partie 4 y revient.
 
 ---
 
@@ -688,22 +790,22 @@ Chaque recherche, vue de produit et ajout au panier dans la boutique est envoyé
 
 1. Dans la boutique, cliquez le bouton **Gally Insights**, en bas à gauche. Le panneau "Ce que
    Gally sait" liste les événements envoyés par la boutique.
-2. Dans le back office, ouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage) : recherches, produits
-   vus, ajouts au panier, sessions, et le tableau **Recherches populaires** avec sa colonne
-   **Taux de conv.**
-   Montrez le graphique **Taux de conversion** : les sessions avec recherche convertissent au
-   moins deux fois plus que les sessions sans recherche.
-3. Ouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results). Choisissez le catalogue, le **Type de requête** (Search result
-   ou Category listing), puis un terme de recherche ou une catégorie. Il montre le classement ;
-   cliquez une ligne pour le détail de ce produit. Essayez `cuir`, avec le boost de l'étape 2.4
-   actif.
+2. Dans le back office, rouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage), Fashion en
+   français, comme en [1.1](#11-le-tableau-de-bord-utilisation-de-la-recherche). Les recherches faites pendant la démo s'ajoutent aux
+   compteurs. `stiletto` et `réveillon` trouvent des produits depuis les étapes 2.1 et 2.2, et
+   pourtant **Recherches sans résultat** les liste encore : le tableau enregistre les recherches
+   passées, pas les résultats d'aujourd'hui.
+3. Rouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results) et rejouez les requêtes de [1.3](#13-lécran-résultats). `stiletto` trouve
+   les 4 produits de l'étape 2.1, `pochette` met les pochettes en cuir en tête avec une marque de
+   boost (étape 2.4), `veste` met Veste Shacket en tête et `robe` remonte aussi les nouveautés
+   (étape 2.5), et Mode affiche **(1 épinglé)** (étape 2.6).
 
 **Attention :** les événements sont traités chaque minute, mais le délai avant que le tableau de
 bord les affiche n'a pas été mesuré. Faites quelques recherches avant la démo plutôt que de compter
 dessus en direct.
 
-**À souligner :** les recherches suggérées de l'étape 3.5 viennent des mêmes données. Gally les
-filtre : pas de fautes de frappe, pas de recherche sans résultat, rien de plus de 180 jours.
+**À souligner :** le marchand vérifie ici qu'un changement a fait ce qu'il voulait, et voit la
+prochaine recherche à corriger.
 
 ---
 

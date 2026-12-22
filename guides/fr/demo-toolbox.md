@@ -15,7 +15,7 @@ fait quelque chose dans le back office, on recharge la boutique, et on montre ce
 - **Boutique utilisée :** Bricolage (`toolbox_fr`), la boutique française du catalogue Hardware : électroportatif, outillage à main,
   peinture, jardin et équipements de protection, en français. Ses chiffres et références sont dans
   [`catalog-toolbox.md`](catalog-toolbox.md).
-- **Durée :** environ 30 minutes, ou 20 sans la partie 3 **(estimation)**.
+- **Durée :** environ 35 minutes, ou 25 sans la partie 3 **(estimation)**.
 
 Le guide a quatre parties :
 
@@ -80,7 +80,7 @@ office peut changer l'un et pas l'autre.
 
 | Étape | Où | Action | Ce que voit le public |
 |---|---|---|---|
-| [1](#partie-1---le-back-office) | back office | faire le tour des menus | où se trouve chaque réglage |
+| [1](#partie-1---le-back-office) | back office | faire le tour des menus, puis des deux écrans d'Analyse | où se trouve chaque réglage, ce que cherchent les acheteurs, les règles déjà actives |
 | [2.1](#21-activer-un-synonyme-préparé) | back office | activer un synonyme préparé | 2 mauvais résultats deviennent 3 clés à molette |
 | [2.2](#22-activer-une-expansion-préparée) | back office | activer une expansion préparée | 0 résultat devient 15 produits de jardin |
 | [2.3](#23-répondre-aux-recherches-que-personne-na-prévues) | back office | activer la recherche vectorielle sans résultat | des phrases courtes trouvent gants et lunettes |
@@ -99,17 +99,20 @@ office peut changer l'un et pas l'autre.
 | [3.4](#34-le-nom-compte-plus-que-la-description) | boutique | chercher `carrelage` | les noms avant les descriptions |
 | [3.5](#35-les-recherches-suggérées) | boutique | taper `sci` | des recherches suggérées par de vrais acheteurs |
 | [3.6](#36-une-barre-de-recherche-plusieurs-types-de-contenu) | boutique | taper, puis chercher `peinture` | produits et articles depuis une seule barre |
-| [4](#partie-4---dans-lautre-sens) | les deux | ouvrir Analyse | l'activité de la boutique dans le back office |
+| [4](#partie-4---dans-lautre-sens) | les deux | rouvrir Analyse | les recherches de la démo, et la partie 2 dans le classement |
 
 ---
 
 ## Partie 1 - Le back office
 
-Environ 3 minutes, back office seulement. Ne changez rien encore : nommez chaque zone, et dites
-quelle étape de la partie 2 s'en servira.
+Environ 10 minutes, back office seulement **(estimation)**. Ne changez rien encore. Nommez d'abord
+chaque zone, et dites quelle étape de la partie 2 s'en servira. Ouvrez ensuite les deux écrans
+d'Analyse (1.1 à 1.3) : ils montrent la boutique avant tout changement - ce que cherchent les
+acheteurs, et pourquoi les produits sont classés là.
 
 1. **Analyse** - ce que font les acheteurs dans la boutique : [**Résultats**](https://demo.gally.dev/admin/analyze/results) et [**Utilisation de la
-   recherche**](https://demo.gally.dev/admin/analyze/search_usage). On y revient en partie 4.
+   recherche**](https://demo.gally.dev/admin/analyze/search_usage). Ouverts juste après cette visite
+   (1.1 et 1.3), puis de nouveau en partie 4.
 2. **Merchandising** - ce que voit l'acheteur, et dans quel ordre :
    - [**Catégories**](https://demo.gally.dev/admin/merchandize/categories) : l'arbre des catégories, l'ordre des produits, le tri par défaut, et les
      catégories construites par une règle (étapes 2.6, 2.7, 2.10).
@@ -135,6 +138,108 @@ s'appelle **Choisir un catalogue** sur Catégories et Utilisation de la recherch
 **La configuration s'applique à:** sur Configurations, et **Catalogue localisé** sur Résultats.
 Ici, choisissez toujours Hardware, en français ("Hardware - Bricolage (fr)"
 dans une liste de catalogues localisés).
+
+### 1.1 Le tableau de bord Utilisation de la recherche
+
+Ouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage). Choisissez **Hardware** dans **Choisir un catalogue**, puis
+le français dans **Choisir une langue**. Laissez **Période** vide : le tableau de bord compte alors
+tout l'historique.
+
+- **Choisir une langue** démarre sur **Toutes les langues**, qui mélange les recherches
+  françaises, anglaises et allemandes : la première recherche est alors "Bohrer". Choisissez le
+  français avant de commenter un chiffre.
+- **L'historique est livré avec les données d'exemple.** Il a été généré, pas enregistré auprès de
+  vrais acheteurs, pour que l'écran ait quelque chose à montrer sur une installation neuve. Vos
+  propres recherches pendant la démo s'y ajoutent.
+
+Ce qu'il y a à l'écran, de haut en bas :
+
+| Élément | Ce qu'il compte | Quoi dire, avec les chiffres de la boutique française |
+|---|---|---|
+| 9 compteurs :<br>**Recherches**<br>**Catégories vues**<br>**Produits vus**<br>**Produits ajoutés au panier**<br>**Commandes**<br>**Visiteurs uniques**<br>**Sessions**<br>**Sessions avec recherche**<br>**Recherches par session** | les événements envoyés par la boutique, et les visites auxquelles ils appartiennent | 62 recherches, 25 commandes.<br><br>**Sessions avec recherche** affiche 67,39 % : la plupart des visiteurs utilisent la recherche, elle vaut la peine d'être réglée |
+| **Recherches populaires** | les 10 recherches faites dans le plus de sessions, en ne comptant que celles qui ont trouvé quelque chose.<br><br>Colonnes :<br>Terme<br>Sessions<br>Visiteurs uniques<br>**Nb résultats (moy.)**<br>**Taux de conv.** | perceuse en tête, puis perceuse filaire et perceuse visseuse ForceMax.<br><br>Le **Taux de conv.** est la part des sessions avec cette recherche qui ont fini par une commande |
+| **Recherches sans résultat** | les recherches qui n'ont rien trouvé, par nombre de sessions | machine à café, climatiseur, imprimante 3D<br><br>voir la note plus bas |
+| **Sessions avec et sans recherche** | un graphique en anneau des deux parts | 67,39 % contre 32,61 %, la même répartition que le compteur |
+| **Taux de conversion** | trois barres : Global, Avec recherche, Sans recherche | les sessions avec recherche convertissent au moins deux fois plus que les sessions sans.<br><br>Aucune valeur n'est écrite sur les barres |
+
+**Le tableau des recherches sans résultat est le point de départ d'un thésaurus.** Son bouton
+**Créer un thésaurus** ouvre Recherche > Thésaurus, l'écran des étapes 2.1 et 2.2. Dans cette
+boutique pourtant, les mots qu'il contient sont des produits qu'elle ne vend pas : un synonyme
+serait la mauvaise réponse. Dites-le dans l'autre sens : le tableau dit aussi au marchand ce que
+les acheteurs s'attendaient à trouver. Les mots de la démo, `clé anglaise` et `printemps`, ne sont
+pas dans l'historique.
+
+**Attention :** **Nb résultats (moy.)** vient de l'historique livré, pas du catalogue
+d'aujourd'hui : ne le comparez pas à une recherche en direct. `machine à café` en est l'exemple :
+sans résultat dans l'historique, elle trouve aujourd'hui deux rouleaux de papier abrasif. Ne la
+cherchez pas en direct.
+
+**À souligner :** les recherches suggérées de l'étape 3.5 viennent des mêmes données. Gally les
+filtre : pas de fautes de frappe, pas de recherche sans résultat, rien de plus de 180 jours.
+
+### 1.2 Ce qui est déjà actif
+
+Les grilles Boosts et Thésaurus ne sont pas vides au début de la démo. Bricolage livre un boost et,
+pour la boutique française, deux thésaurus, tous actifs avant que vous ne touchiez à quoi que ce
+soit. Ils façonnent déjà certains résultats que vous allez montrer. Nommez-les pendant la visite,
+sinon l'audience attribuera un classement à la mauvaise étape.
+
+| Règle (nom dans la grille) | Type | Ce qu'elle fait | Où on la voit | Étapes qui la croisent |
+|---|---|---|---|---|
+| `tbx: cordless first in Power tools` | boost | remonte chaque produit sans fil | la catégorie Power Tools, et la page de résultats d'une recherche qui contient "perceuse"<br><br>pas la popup | 2.4 et 2.5 ajoutent des boosts par-dessus, partie 4 |
+| `tbx fr: disqueuse = meuleuse` | synonyme | le mot courant et le mot du catalogue se trouvent l'un l'autre | cherchez `disqueuse` : 12 produits, Meuleuse d'angle filaire 230 mm 2200W en premier | 2.1 active une règle du même type |
+| `tbx fr: visseuse + perceuse, tournevis` | expansion | `visseuse` ramène aussi les perceuses et les tournevis | cherchez `visseuse` : 34 produits, les perceuses-visseuses en tête, sans boost<br><br>la règle sans fil lit les mots tapés, pas ceux que le thésaurus ajoute | 2.2 construit le même type de règle |
+| `tbx en: spanner = wrench`, `tbx de: Flex = Winkelschleifer` | synonymes | boutiques anglaise et allemande seulement | rien ici | - |
+
+Les grilles contiennent aussi des règles désactivées nommées `Demo tbx 2.x ...`. Les étapes 2.1,
+2.2, 2.4 et 2.5 les activent. Ne les supprimez pas, et ne les expliquez pas encore.
+
+**À souligner :** ces règles sont l'historique du marchand, pas un trucage de démo. La partie 2
+s'y ajoute ; la remise à zéro ne désactive que ce que la démo a activé.
+
+### 1.3 L'écran Résultats
+
+Ouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results). Remplissez **Catalogue localisé** (Hardware, français), **Type de
+requête** (**Search result** ou **Category listing**), puis un **Terme de recherche** ou une
+**Catégorie**, et cliquez **Explication**.
+
+Il lance la même recherche que la boutique : les mêmes boosts, le même thésaurus, les mêmes
+produits épinglés et le même tri par défaut. Il laisse de côté les filtres et le tri choisis par
+l'acheteur.
+
+Ce qu'il y a à l'écran :
+
+- **Produits correspondants - N produits (M épinglés)** : combien de produits correspondent, et
+  combien sont épinglés dans cette catégorie.
+- Un tableau dans l'ordre de la boutique : Code, Image, Nom, Score, Stock, Prix. Un produit épinglé
+  porte une épingle sur son image.
+- **x2 ( 1 boost)** sous un score veut dire qu'un boost a remonté ce produit : le multiplicateur,
+  puis le nombre de boosts. L'écran ne nomme pas le boost. Ouvrez Merchandising > Boosts pour dire
+  lequel c'était.
+- Cliquez une ligne : **Détails du score** liste les champs qui ont correspondu
+  (**Correspondances**), le **Score total**, puis le **Score après application des boosts**.
+- **Un thésaurus ne laisse aucune trace.** Les produits ramenés par un synonyme ou une expansion
+  sont dans la liste, mais aucune étiquette ne dit pourquoi. Le seul signe est le score : un
+  produit trouvé par la règle a un score bien plus bas qu'un produit qui porte le mot.
+
+Exemples dans l'état de départ. La dernière colonne dit quand revenir à la même requête :
+
+| Requête | Ce qu'elle montre maintenant | Pourquoi, et quand revenir |
+|---|---|---|
+| Search result, `perceuse` | 17 produits, les perceuses-visseuses sans fil en tête, chacune marquée **x2 ( 1 boost)**.<br><br>Cliquez Perceuse-visseuse sans fil TurboTec 18V 55 Nm : 88,44, puis 176,88 après le boost | la règle sans fil livrée (1.2) : elle se déclenche sur toute recherche qui contient "perceuse".<br><br>Après les étapes 2.4 et 2.5, les produits brushless et en promotion peuvent gagner un second boost |
+| Search result, `sans fil` | 44 produits, aucune marque de boost | la règle livrée exige "perceuse" dans la recherche.<br><br>Après les étapes 2.4 et 2.5, les outils brushless et les promotions portent une marque, et la perceuse brushless en promotion compte les deux : ces boosts couvrent toutes les recherches |
+| Search result, `disqueuse` | 12 produits, les meuleuses d'angle en tête, aucune marque de boost, avec des scores autour de 11<br><br>contre plus de 150 pour les perceuses boostées | le synonyme livré `disqueuse` = `meuleuse` : ses produits ne portent pas le mot, donc leur score est bas |
+| Search result, `clé anglaise` | 2 produits, et tous deux sont faux : Jeu de 9 clés Torx T10-T50 et Jeu de 9 clés Allen hex 1.5-10 mm | pas encore de règle.<br><br>Après l'étape 2.1, les 3 clés à molette du synonyme, sans marque |
+| Category listing, Power Tools | 61 produits, les outils sans fil en tête, chacun marqué **x2 ( 1 boost)** | la règle sans fil livrée couvre aussi cette catégorie |
+| Category listing, catégorie de tête | **(0 épinglé)** | rien d'épinglé encore.<br><br>Après l'étape 2.6, **(1 épinglé)** : Perceuse-visseuse Brushless Kit 2x5Ah, avec une épingle sur son image |
+
+**Attention :** l'arbre **Catégorie** liste les catégories de tous les catalogues, avec des noms en
+langues mélangées, et il ne filtre pas pendant la saisie. La catégorie de tête de Bricolage
+s'affiche **Heimwerken**, son nom allemand, avec Power Tools en dessous. Dépliez l'arbre à la main
+avant la démo, pour savoir où cliquer.
+
+**À souligner :** c'est le classement expliqué avant tout changement. Chaque étape de la partie 2
+le déplace, et cet écran le prouve - la partie 4 y revient.
 
 ---
 
@@ -689,22 +794,24 @@ Chaque recherche, vue de produit et ajout au panier dans la boutique est envoyé
 
 1. Dans la boutique, cliquez le bouton **Gally Insights**, en bas à gauche. Le panneau "Ce que
    Gally sait" liste les événements envoyés par la boutique.
-2. Dans le back office, ouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage) : recherches, produits
-   vus, ajouts au panier, sessions, et le tableau **Recherches populaires** avec sa colonne
-   **Taux de conv.**
-   Montrez le graphique **Taux de conversion** : les sessions avec recherche convertissent au
-   moins deux fois plus que les sessions sans recherche.
-3. Ouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results). Choisissez le catalogue, le **Type de requête** (Search result
-   ou Category listing), puis un terme de recherche ou une catégorie. Il montre le classement ;
-   cliquez une ligne pour le détail de ce produit. Essayez `sans fil`, avec le boost de l'étape 2.4
-   actif.
+2. Dans le back office, rouvrez [**Analyse > Utilisation de la recherche**](https://demo.gally.dev/admin/analyze/search_usage), Bricolage en
+   français, comme en [1.1](#11-le-tableau-de-bord-utilisation-de-la-recherche). Les recherches faites pendant la démo s'ajoutent aux
+   compteurs. `clé anglaise` et `printemps`, cherchés aux étapes 2.1 et 2.2 avant que leur règle
+   n'existe, peuvent maintenant apparaître dans les tableaux : `printemps` dans **Recherches sans
+   résultat**, puisqu'elle ne trouvait rien alors. Le tableau enregistre les recherches passées,
+   même une fois qu'une règle les a corrigées.
+3. Rouvrez [**Analyse > Résultats**](https://demo.gally.dev/admin/analyze/results) et rejouez les requêtes de [1.3](#13-lécran-résultats). `sans fil` montre
+   maintenant les boosts des étapes 2.4 et 2.5, `clé anglaise` trouve les clés à molette de
+   l'étape 2.1, et la catégorie de tête affiche **(1 épinglé)** après l'étape 2.6. `perceuse`,
+   `disqueuse` et Power Tools ne changent que là où un produit brushless ou en promotion gagne un
+   boost.
 
 **Attention :** les événements sont traités chaque minute, mais le délai avant que le tableau de
 bord les affiche n'a pas été mesuré. Faites quelques recherches avant la démo plutôt que de compter
 dessus en direct.
 
-**À souligner :** les recherches suggérées de l'étape 3.5 viennent des mêmes données. Gally les
-filtre : pas de fautes de frappe, pas de recherche sans résultat, rien de plus de 180 jours.
+**À souligner :** le marchand vérifie ici qu'un changement a fait ce qu'il voulait, et voit la
+prochaine recherche à corriger.
 
 ---
 
