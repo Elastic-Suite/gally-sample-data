@@ -14,7 +14,7 @@ something in the back office, reload the shop, and show what appeared.
 - **Shop used:** Venia (`com_en`): womenswear and jewellery, 85 products, **in English** - the
   product texts are English in both languages, and the French shop has no search history. Its
   facts and references are in [`catalog-default.md`](catalog-default.md).
-- **Length:** about 30 minutes, or 20 without part 3 **(estimated)**.
+- **Length:** about 35 minutes, or 25 without part 3 **(estimated)**.
 
 The guide has four parts:
 
@@ -69,7 +69,7 @@ can change one and not the other.
 
 | Step | Where | Action | What the audience sees |
 |---|---|---|---|
-| [1](#part-1---the-back-office) | back office | tour the menus | where each setting lives |
+| [1](#part-1---the-back-office) | back office | tour the menus, then the two Analyze screens | where each setting lives, what shoppers search, the rules already on |
 | [2.1](#21-create-a-synonym) | back office | create a synonym | 0 results become 8 |
 | [2.2](#22-create-an-expansion) | back office | create an expansion | 0 results become 19 office pieces |
 | [2.3](#23-answer-searches-nobody-planned-for) | back office | turn on vector search on no result | described needs find belts, earrings, trousers |
@@ -88,17 +88,18 @@ can change one and not the other.
 | [3.4](#34-the-name-counts-more-than-the-description) | shop | search `lace` | names ranked above descriptions |
 | [3.5](#35-suggested-searches) | shop | type `dre` | suggested searches from real shoppers |
 | [3.6](#36-one-search-box-several-kinds-of-content) | shop | type, then search `dress` | products and articles from one search box |
-| [4](#part-4---the-other-direction) | both | open Analyze | the shop's activity in the back office |
+| [4](#part-4---the-other-direction) | both | reopen Analyze | the demo's own searches, and part 2 in the ranking |
 
 ---
 
 ## Part 1 - The back office
 
-About 3 minutes, back office only. Change nothing yet: name each area, and say which step of
-part 2 will use it.
+About 10 minutes, back office only **(estimated)**. Change nothing yet. First name each area, and
+say which step of part 2 will use it. Then open the two Analyze screens (1.1 to 1.3): they show the
+shop before any change - what shoppers search, and why products rank where they do.
 
-1. **Analyze** - what shoppers do in the shop: [**Results**](https://demo.gally.dev/admin/analyze/results) and [**Search usage**](https://demo.gally.dev/admin/analyze/search_usage). It comes back in
-   part 4.
+1. **Analyze** - what shoppers do in the shop: [**Results**](https://demo.gally.dev/admin/analyze/results) and [**Search usage**](https://demo.gally.dev/admin/analyze/search_usage). Opened right after
+   this tour (1.1 and 1.3), and again in part 4.
 2. **Merchandize** - what the shopper sees, and in which order:
    - [**Categories**](https://demo.gally.dev/admin/merchandize/categories): the category tree, the product order, the default sort, and categories built
      from a rule (steps 2.6, 2.7, 2.10).
@@ -120,6 +121,96 @@ There is no catalog selector for the whole back office: each screen has its own.
 **Choose a catalog** on Categories and Search usage, **Configuration applies to:** on
 Configurations, and **Localized catalog** on Results. Here, always pick Venia (COM Catalog), in
 English.
+
+### 1.1 The Search usage dashboard
+
+Open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage). Pick **COM Catalog** in **Choose a catalog**, then **English** in
+**Choose a locale**. Leave **Period** empty: the dashboard then counts the whole history.
+
+- **Choose a locale** starts on **All locales**, which mixes French and English searches. Pick
+  English before you comment on a number.
+- **The history ships with the sample data.** It was generated, not recorded from real shoppers,
+  so the screen has something to show on a fresh stack. Your own searches during the demo add to
+  it.
+
+What is on screen, top to bottom:
+
+| Widget | What it counts | What to say, with Venia's numbers |
+|---|---|---|
+| 9 counters:<br>**Searches**<br>**Category views**<br>**Product views**<br>**Products added to cart**<br>**Sales**<br>**Unique visitors**<br>**Sessions**<br>**Sessions with search**<br>**Searches per session** | the events the shop sent, and the visits they belong to | **Sessions with search** reads 78.13 %: most visitors use the search box, so it is worth tuning |
+| **Popular search terms** | the 10 searches made in the most sessions, counting only searches that found something.<br><br>Columns:<br>Term<br>Sessions<br>Unique visitors<br>**Nb results (avg.)**<br>**Conv. rate** | dress first, then jacket and pants.<br><br>**Conv. rate** is the share of the sessions with that search that ended in an order |
+| **0 result search terms** | the searches that found nothing, by number of sessions | walkman, chromecast, hoverboard, smartwatch<br><br>see the note below |
+| **Sessions with and without search** | a donut chart of the two shares | the same split as the counter, as a picture |
+| **Conversion rate** | three bars: Global, With search, Without search | sessions with a search convert at least twice as often as sessions without one.<br><br>No value is printed on the bars |
+
+**The 0 result table is where a thesaurus starts.** Its **Create thesaurus** button opens Search >
+Thesaurus, the screen of steps 2.1 and 2.2. In Venia, though, the words in it are products the shop
+does not sell, so a synonym would be the wrong answer. Say it the other way round: the table also
+tells the merchant what shoppers expected to find. The demo words `jumper` and `office` are not in
+the history.
+
+**Careful:** **Nb results (avg.)** comes from the shipped history, not from today's catalogue:
+`dress` shows 427 there, against 18 products in a live search. Do not compare the two.
+
+**Point out:** the suggested searches of step 3.5 come from the same data. Gally filters them: no
+typos, no search that found nothing, nothing older than 180 days.
+
+### 1.2 What is already switched on
+
+The Boosts and Thesaurus grids are not empty when the demo starts. Venia ships one boost and three
+thesauri, all switched on before you touch anything. They already shape some of the results you
+will show. Name them during the tour, or the audience will credit a ranking to the wrong step.
+
+| Rule (as named in the grid) | Kind | What it does | Where you see it | Steps that meet it |
+|---|---|---|---|---|
+| `Legacy - Tank products first, in Dresses and searches with dress` | boost | lifts every product whose name contains Tank | the Dresses category, and the results page of a search containing "dress"<br><br>not the popup | 2.4 adds to it, 2.5 extends it to the popup, part 4 |
+| `Legacy (en) - trousers also finds pants, shorts` | expansion | `trousers` also brings pants and shorts | search `trousers`: 29 results, Portia Shorts first, Selena Pants 5th | 2.2 builds the same kind of rule |
+| `Legacy (fr, en) - robe = dress` | synonym | the French word finds the English one | search `robe`: the same 18 dresses as `dress`, Candace Dress first<br><br>the Tank rule does not fire, the search has no "dress" | 2.1 says not to do this: a thesaurus is not for translating |
+| `Legacy (locale fr_FR, fr_CA) - blazer also finds jackets, tanks` | expansion | French locales only | nothing here: `blazer` returns 0 in English | - |
+
+**Point out:** these rules are the merchant's history, not a demo trick. Part 2 adds to them; the
+reset removes only what the demo created.
+
+### 1.3 The Results screen
+
+Open [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results). Fill in **Localized catalog** (COM Catalog, English), **Request type**
+(**Search result** or **Category listing**), then a **Search term** or a **Category**, and click
+**Explain**.
+
+It runs the same search as the shop: the same boosts, the same thesaurus, the same pinned products
+and default sort. What it leaves out is the shopper's own filters and sort choice.
+
+What is on screen:
+
+- **Matching products - N products (M pinned)**: how many products match, and how many are pinned
+  in this category.
+- A table in the shop's order: Code, Image, Name, Score, Stock, Price. A pinned product has a pin
+  on its image.
+- **x2 ( 1 boost)** under a score means a boost lifted that product: the multiplier, then how many
+  boosts. The screen does not name the boost. Open Merchandize > Boosts to say which one it was.
+- Click a row: **Details score** lists the fields that matched (**Matches**), the **Total score**,
+  then the **Score after application of the boosts**.
+- **A thesaurus leaves no mark.** The products a synonym or an expansion brought are in the list,
+  but no label says why. The only sign is the score: a product found through the rule scores far
+  lower than one that carries the word.
+
+Examples in the starting state. The last column says when to come back to the same request:
+
+| Request | What it shows now | Why, and when to come back |
+|---|---|---|
+| Search result, `dress` | 18 products.<br><br>The first five are all Tank dresses, each marked **x2 ( 1 boost)**.<br><br>Click Angelina Tank Dress: 44.93, then 89.85 after the boost | the shipped Tank rule (1.2).<br><br>After step 2.4, the dresses on sale carry a boost too |
+| Search result, `tank` | 14 products, no boost mark | the Tank rule needs "dress" in the search.<br><br>After step 2.4, the tanks on sale carry a mark: that boost covers every search |
+| Search result, `trousers` | 29 products, Portia Shorts first, no boost mark.<br><br>Scores around 7, against around 45 for `dress` | the shipped expansion `trousers` -> pants, shorts: its products do not carry the word, so they score low |
+| Search result, `jumper` | **No products were found** | no rule yet.<br><br>After step 2.1, the 8 products of the synonym, with no mark |
+| Category listing, Dresses | 12 products, the Tank dresses first, each marked **x2 ( 1 boost)** | the shipped Tank rule also covers the category |
+| Category listing, Default Category | **(0 pinned)** | nothing pinned yet.<br><br>After step 2.6, **(1 pinned)**: Karena Halter Dress, with a pin on its image |
+
+**Careful:** the **Category** tree lists every catalog's categories, with names in mixed
+languages, and it does not filter as you type. Venia's Dresses category shows as **Robes**, under
+Default Category. Expand the tree by hand before the demo, so you know where to click.
+
+**Point out:** this is the ranking explained before any change. Each step of part 2 moves it, and
+this screen proves it - part 4 comes back to it.
 
 ---
 
@@ -658,19 +749,19 @@ Every search, product view and add-to-cart in the shop is sent to Gally.
 
 1. In the shop, click the **Gally Insights** button, bottom left. The panel lists the events
    the shop sent.
-2. In the back office, open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage): searches, products viewed, add-to-carts,
-   sessions, and the popular searches table with its conversion rate column.
-   Show the **Conversion rate** chart: sessions with a search convert at least twice as often as
-   sessions without one.
-3. Open [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results). Choose the catalog, the **Request type** (Search result or Category
-   listing), then a search term or a category. It shows the ranking; click a row for that
-   product's details. Try `tank`, with the boost of step 2.4 on.
+2. In the back office, reopen [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage), COM Catalog in English, as in
+   [1.1](#11-the-search-usage-dashboard). The searches made during the demo add to the counters. `jumper` and `office`, searched in
+   steps 2.1 and 2.2 before their rule existed, can now show under **0 result search terms**: the
+   table records past searches, even once a rule has fixed them.
+3. Reopen [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results) and replay the requests of [1.3](#13-the-results-screen). `dress` and `tank` now
+   show the sale boost of step 2.4, `jumper` finds the 8 products of step 2.1, and Default Category
+   shows **(1 pinned)**.
 
 **Careful:** events are processed every minute, but the delay before the dashboard shows them was
 not measured. Run a few searches before the demo rather than counting on it live.
 
-**Point out:** the suggested searches of step 3.5 come from the same data. Gally filters them: no
-typos, no search that found nothing, nothing older than 180 days.
+**Point out:** the merchant checks here that a change did what they meant, and sees the next
+search to fix.
 
 ---
 

@@ -15,7 +15,7 @@ something in the back office, reload the shop, and show what appeared.
   clothing, shoes, sportswear, accessories and jewellery, in English. Its facts and references are
   in [`catalog-fashion.md`](catalog-fashion.md). The French guide runs on the French shop, with
   French search words.
-- **Length:** about 30 minutes, or 20 without part 3 **(estimated)**.
+- **Length:** about 35 minutes, or 25 without part 3 **(estimated)**.
 
 The guide has four parts:
 
@@ -77,7 +77,7 @@ can change one and not the other.
 
 | Step | Where | Action | What the audience sees |
 |---|---|---|---|
-| [1](#part-1---the-back-office) | back office | tour the menus | where each setting lives |
+| [1](#part-1---the-back-office) | back office | tour the menus, then the two Analyze screens | where each setting lives, what shoppers search, the rules already on |
 | [2.1](#21-enable-a-prepared-synonym) | back office | enable a prepared synonym | 0 results become the tights |
 | [2.2](#22-enable-a-prepared-expansion) | back office | enable a prepared expansion | 0 results become 27 evening pieces |
 | [2.3](#23-answer-searches-nobody-planned-for) | back office | turn on vector search on no result | short phrases find sunglasses, running wear, rainwear |
@@ -96,17 +96,18 @@ can change one and not the other.
 | [3.4](#34-the-name-counts-more-than-the-description) | shop | search `cashmere` | names ranked above descriptions |
 | [3.5](#35-suggested-searches) | shop | type `dre` | suggested searches from real shoppers |
 | [3.6](#36-one-search-box-several-kinds-of-content) | shop | type, then search `dress` | products and articles from one search box |
-| [4](#part-4---the-other-direction) | both | open Analyze | the shop's activity in the back office |
+| [4](#part-4---the-other-direction) | both | reopen Analyze | the demo's own searches, and part 2 in the ranking |
 
 ---
 
 ## Part 1 - The back office
 
-About 3 minutes, back office only. Change nothing yet: name each area, and say which step of
-part 2 will use it.
+About 10 minutes, back office only **(estimated)**. Change nothing yet. First name each area, and
+say which step of part 2 will use it. Then open the two Analyze screens (1.1 to 1.3): they show the
+shop before any change - what shoppers search, and why products rank where they do.
 
-1. **Analyze** - what shoppers do in the shop: [**Results**](https://demo.gally.dev/admin/analyze/results) and [**Search usage**](https://demo.gally.dev/admin/analyze/search_usage). It comes back in
-   part 4.
+1. **Analyze** - what shoppers do in the shop: [**Results**](https://demo.gally.dev/admin/analyze/results) and [**Search usage**](https://demo.gally.dev/admin/analyze/search_usage). Opened right after
+   this tour (1.1 and 1.3), and again in part 4.
 2. **Merchandize** - what the shopper sees, and in which order:
    - [**Categories**](https://demo.gally.dev/admin/merchandize/categories): the category tree, the product order, the default sort, and categories built
      from a rule (steps 2.6, 2.7, 2.10).
@@ -128,6 +129,98 @@ There is no catalog selector for the whole back office: each screen has its own.
 **Choose a catalog** on Categories and Search usage, **Configuration applies to:** on
 Configurations, and **Localized catalog** on Results. Here, always pick Fashion, in
 English ("Fashion - Fashion (en)" in a list of localized catalogs).
+
+### 1.1 The Search usage dashboard
+
+Open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage). Pick **Fashion** in **Choose a catalog**, then **English (United States)** in
+**Choose a locale**. Leave **Period** empty: the dashboard then counts the whole history.
+
+- **Choose a locale** starts on **All locales**, which mixes French, English and German searches.
+  Pick English before you comment on a number.
+- **The history ships with the sample data.** It was generated, not recorded from real shoppers,
+  so the screen has something to show on a fresh stack. Your own searches during the demo add to
+  it.
+
+What is on screen, top to bottom:
+
+| Widget | What it counts | What to say, with the English shop's numbers |
+|---|---|---|
+| 9 counters:<br>**Searches**<br>**Category views**<br>**Product views**<br>**Products added to cart**<br>**Sales**<br>**Unique visitors**<br>**Sessions**<br>**Sessions with search**<br>**Searches per session** | the events the shop sent, and the visits they belong to | **Sessions with search** reads 64.65 %: most visitors use the search box, so it is worth tuning |
+| **Popular search terms** | the 10 searches made in the most sessions, counting only searches that found something.<br><br>Columns:<br>Term<br>Sessions<br>Unique visitors<br>**Nb results (avg.)**<br>**Conv. rate** | dress first, then black dress and sandals.<br><br>**Conv. rate** is the share of the sessions with that search that ended in an order |
+| **0 result search terms** | the searches that found nothing, by number of sessions | pantyhose, bikini, nye, onesie<br><br>see the note below |
+| **Sessions with and without search** | a donut chart of the two shares | the same split as the counter, as a picture |
+| **Conversion rate** | three bars: Global, With search, Without search | sessions with a search convert at least twice as often as sessions without one.<br><br>No value is printed on the bars |
+
+**The 0 result table is where part 2 starts.** `pantyhose` and `nye` are the two words steps 2.1
+and 2.2 are about to fix: today both return 0 in the shop. Its **Create thesaurus** button opens
+Search > Thesaurus, the screen of those two steps. `bikini` and `onesie` stay without a result
+until step 2.3. Say it that way: this is where the merchant spots what to fix next.
+
+**Careful:** **Nb results (avg.)** comes from the shipped history, not from today's catalogue:
+`dress` shows 18 there, against 45 products in a live search. Do not compare the two.
+
+**Point out:** the suggested searches of step 3.5 come from the same data. Gally filters them: no
+typos, no search that found nothing, nothing older than 180 days.
+
+### 1.2 What is already switched on
+
+The Boosts and Thesaurus grids are not empty when the demo starts. The English shop has one boost
+and one synonym switched on before you touch anything. They already shape some of the results you
+will show. Name them during the tour, or the audience will credit a ranking to the wrong step.
+
+| Rule (as named in the grid) | Kind | What it does | Where you see it | Steps that meet it |
+|---|---|---|---|---|
+| `fsh: sale items first in Dresses & Jumpsuits` | boost | lifts the products on sale | the Dresses & Jumpsuits category, and the results page of a search containing "dress" or "robe"<br><br>not the popup | 2.5 adds a second rule on top, part 4 |
+| `fsh en: sweater = jumper` | synonym | the two words find each other, in both directions | search `sweater` or `jumper`: the same 17 products | 2.1 builds the same kind of rule |
+| `fsh fr: ...` and `fsh de: ...` | synonym, expansion | the French and German shops' own rules | nothing here: each applies to one localized catalog | - |
+
+The grids also hold rules named `Demo fsh 2.x ...`, switched off. Steps 2.1, 2.2, 2.4 and 2.5 turn
+them on: do not delete them, and do not explain them before their step.
+
+**Point out:** the switched-on rules are the merchant's history, not a demo trick. Part 2 adds to
+them; the reset switches off only what the demo turned on.
+
+### 1.3 The Results screen
+
+Open [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results). Fill in **Localized catalog** (Fashion - Fashion (en)), **Request type**
+(**Search result** or **Category listing**), then a **Search term** or a **Category**, and click
+**Explain**.
+
+It runs the same search as the shop: the same boosts, the same thesaurus, the same pinned products
+and default sort. What it leaves out is the shopper's own filters and sort choice.
+
+What is on screen:
+
+- **Matching products - N products (M pinned)**: how many products match, and how many are pinned
+  in this category.
+- A table in the shop's order: Code, Image, Name, Score, Stock, Price. A pinned product has a pin
+  on its image.
+- **x2 ( 1 boost)** under a score means a boost lifted that product: the multiplier, then how many
+  boosts. The screen does not name the boost. Open Merchandize > Boosts to say which one it was.
+- Click a row: **Details score** lists the fields that matched (**Matches**), the **Total score**,
+  then the **Score after application of the boosts**.
+- **A thesaurus leaves no mark.** The products a synonym or an expansion brought are in the list,
+  but no label says why. The only sign is the score: a product found through the rule scores far
+  lower than one that carries the word.
+
+Examples in the starting state. The last column says when to come back to the same request:
+
+| Request | What it shows now | Why, and when to come back |
+|---|---|---|
+| Search result, `dress` | 45 products.<br><br>The first five are all marked **x2 ( 1 boost)**.<br><br>Click Striped shirt dress Rivage: 66.37, then 132.73 after the boost | the shipped sale boost (1.2).<br><br>After step 2.5, new products carry a boost too |
+| Search result, `sweater` | Oversized knit sweater dress Hygge first at 134.7, then the jumpers at 8.8, no boost mark | the shipped synonym `sweater = jumper`: the jumpers do not carry the word, so they score far lower |
+| Search result, `pantyhose` | **No products were found** | no rule yet.<br><br>After step 2.1, the 4 products of the synonym, with no mark |
+| Search result, `clutch` | 6 products, Festival fringed suede clutch first, no boost mark | the sale boost only fires on "dress".<br><br>After step 2.4, the leather clutches come first, each with a boost mark.<br><br>Search `leather` then too |
+| Category listing, Dresses & Jumpsuits | 40 products, the first five marked **x2 ( 1 boost)** | the shipped sale boost also covers the category |
+| Category listing, Fashion | **(0 pinned)** | nothing pinned yet.<br><br>After step 2.6, **(1 pinned)**: Essential minimalist white leather trainer, with a pin on its image |
+
+**Careful:** the **Category** tree lists every catalog's categories, with names in mixed
+languages, and it does not filter as you type. The shop's top category shows as **Mode**, and
+Dresses & Jumpsuits as **Robes & Combinaisons**. Expand the tree by hand before the demo, so you
+know where to click.
+
+**Point out:** this is the ranking explained before any change. Each step of part 2 moves it, and
+this screen proves it - part 4 comes back to it.
 
 ---
 
@@ -677,21 +770,19 @@ Every search, product view and add-to-cart in the shop is sent to Gally.
 
 1. In the shop, click the **Gally Insights** button, bottom left. The panel "What Gally knows"
    lists the events the shop sent.
-2. In the back office, open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage), localized catalog Fashion - Fashion (en): searches,
-   products viewed, add-to-carts, sessions, and the popular searches table with its conversion
-   rate column. The searches with no result include `pantyhose` and `nye`: the two words that
-   steps 2.1 and 2.2 fixed.
-   Show the **Conversion rate** chart: sessions with a search convert at least twice as often as
-   sessions without one.
-3. Open [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results). Choose the catalog, the **Request type** (Search result or Category
-   listing), then a search term or a category. It shows the ranking; click a row for that
-   product's details. Try `leather`, with the boost of step 2.4 on.
+2. In the back office, reopen [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage), Fashion in English, as in
+   [1.1](#11-the-search-usage-dashboard). The searches made during the demo add to the counters. `pantyhose` and `nye` find
+   products since steps 2.1 and 2.2, yet **0 result search terms** still lists them: the table
+   records past searches, not today's results.
+3. Reopen [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results) and replay the requests of [1.3](#13-the-results-screen). `pantyhose` finds the
+   4 products of step 2.1, `clutch` puts the leather clutches first with a boost mark (step 2.4),
+   `dress` shows new products boosted too (step 2.5), and Fashion shows **(1 pinned)** (step 2.6).
 
 **Careful:** events are processed every minute, but the delay before the dashboard shows them was
 not measured. Run a few searches before the demo rather than counting on it live.
 
-**Point out:** the suggested searches of step 3.5 come from the same data. Gally filters them: no
-typos, no search that found nothing, nothing older than 180 days.
+**Point out:** the merchant checks here that a change did what they meant, and sees the next
+search to fix.
 
 ---
 

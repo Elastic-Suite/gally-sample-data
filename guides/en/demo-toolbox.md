@@ -15,7 +15,7 @@ something in the back office, reload the shop, and show what appeared.
   hand tools, paint, garden and safety gear, in English. Its facts and references are in
   [`catalog-toolbox.md`](catalog-toolbox.md). The French demo runs on the French shop, with its
   own words.
-- **Length:** about 30 minutes, or 20 without part 3 **(estimated)**.
+- **Length:** about 35 minutes, or 25 without part 3 **(estimated)**.
 
 The guide has four parts:
 
@@ -77,7 +77,7 @@ can change one and not the other.
 
 | Step | Where | Action | What the audience sees |
 |---|---|---|---|
-| [1](#part-1---the-back-office) | back office | tour the menus | where each setting lives |
+| [1](#part-1---the-back-office) | back office | tour the menus, then the two Analyze screens | where each setting lives, what shoppers search, the rules already on |
 | [2.1](#21-enable-a-prepared-synonym) | back office | enable a prepared synonym | 27 wrong results become the taps |
 | [2.2](#22-enable-a-prepared-expansion) | back office | enable a prepared expansion | 0 results become 8 garden products |
 | [2.3](#23-answer-searches-nobody-planned-for) | back office | turn on vector search on no result | short phrases find glasses, gloves and boots |
@@ -96,17 +96,18 @@ can change one and not the other.
 | [3.4](#34-the-name-counts-more-than-the-description) | shop | search `tile` | names ranked above descriptions |
 | [3.5](#35-suggested-searches) | shop | type `dri` | suggested searches from real shoppers |
 | [3.6](#36-one-search-box-several-kinds-of-content) | shop | type, then search `paint` | products and articles from one search box |
-| [4](#part-4---the-other-direction) | both | open Analyze | the shop's activity in the back office |
+| [4](#part-4---the-other-direction) | both | reopen Analyze | the demo's own searches, and part 2 in the ranking |
 
 ---
 
 ## Part 1 - The back office
 
-About 3 minutes, back office only. Change nothing yet: name each area, and say which step of
-part 2 will use it.
+About 10 minutes, back office only **(estimated)**. Change nothing yet. First name each area, and
+say which step of part 2 will use it. Then open the two Analyze screens (1.1 to 1.3): they show the
+shop before any change - what shoppers search, and why products rank where they do.
 
-1. **Analyze** - what shoppers do in the shop: [**Results**](https://demo.gally.dev/admin/analyze/results) and [**Search usage**](https://demo.gally.dev/admin/analyze/search_usage). It comes back in
-   part 4.
+1. **Analyze** - what shoppers do in the shop: [**Results**](https://demo.gally.dev/admin/analyze/results) and [**Search usage**](https://demo.gally.dev/admin/analyze/search_usage). Opened right after
+   this tour (1.1 and 1.3), and again in part 4.
 2. **Merchandize** - what the shopper sees, and in which order:
    - [**Categories**](https://demo.gally.dev/admin/merchandize/categories): the category tree, the product order, the default sort, and categories built
      from a rule (steps 2.6, 2.7, 2.10).
@@ -128,6 +129,101 @@ There is no catalog selector for the whole back office: each screen has its own.
 **Choose a catalog** on Categories and Search usage, **Configuration applies to:** on
 Configurations, and **Localized catalog** on Results. Here, always pick Hardware, in
 English ("Hardware - Hardware (en)" in a list of localized catalogs).
+
+### 1.1 The Search usage dashboard
+
+Open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage). Pick **Hardware** in **Choose a catalog**, then **English** in
+**Choose a locale**. Leave **Period** empty: the dashboard then counts the whole history.
+
+- **Choose a locale** starts on **All locales**, which mixes French, English and German searches:
+  the top search is then "Bohrer". Pick English before you comment on a number.
+- **The history ships with the sample data.** It was generated, not recorded from real shoppers,
+  so the screen has something to show on a fresh stack. Your own searches during the demo add to
+  it.
+
+What is on screen, top to bottom:
+
+| Widget | What it counts | What to say, with the English shop's numbers |
+|---|---|---|
+| 9 counters:<br>**Searches**<br>**Category views**<br>**Product views**<br>**Products added to cart**<br>**Sales**<br>**Unique visitors**<br>**Sessions**<br>**Sessions with search**<br>**Searches per session** | the events the shop sent, and the visits they belong to | 61 searches, 23 sales.<br><br>**Sessions with search** reads 70.93 %: most visitors use the search box, so it is worth tuning |
+| **Popular search terms** | the 10 searches made in the most sessions, counting only searches that found something.<br><br>Columns:<br>Term<br>Sessions<br>Unique visitors<br>**Nb results (avg.)**<br>**Conv. rate** | hammer drill first, then cordless drill and cordless drill 18V.<br><br>**Conv. rate** is the share of the sessions with that search that ended in an order |
+| **0 result search terms** | the searches that found nothing, by number of sessions | coffee machine, laser cutter, robot mower<br><br>see the note below |
+| **Sessions with and without search** | a donut chart of the two shares | 70.93 % against 29.07 %, the same split as the counter |
+| **Conversion rate** | three bars: Global, With search, Without search | sessions with a search convert at least twice as often as sessions without one.<br><br>No value is printed on the bars |
+
+**The 0 result table is where a thesaurus starts.** Its **Create thesaurus** button opens Search >
+Thesaurus, the screen of steps 2.1 and 2.2. In this shop, though, the words in it are products the
+shop does not sell, so a synonym would be the wrong answer. Say it the other way round: the table
+also tells the merchant what shoppers expected to find. The demo words `faucet` and `lawn care`
+are not in the history.
+
+**Careful:** **Nb results (avg.)** comes from the shipped history, not from today's catalogue. Do
+not compare it with a live search.
+
+**Point out:** the suggested searches of step 3.5 come from the same data. Gally filters them: no
+typos, no search that found nothing, nothing older than 180 days.
+
+### 1.2 What is already switched on
+
+The Boosts and Thesaurus grids are not empty when the demo starts. Hardware ships one boost and,
+for the English shop, one synonym, both switched on before you touch anything. They already shape
+some of the results you will show. Name them during the tour, or the audience will credit a
+ranking to the wrong step.
+
+| Rule (as named in the grid) | Kind | What it does | Where you see it | Steps that meet it |
+|---|---|---|---|---|
+| `tbx: cordless first in Power tools` | boost | lifts every cordless product | the Power Tools category, and the results page of a search containing "drill"<br><br>not the popup | 2.4 and 2.5 add boosts on top of it, part 4 |
+| `tbx en: spanner = wrench` | synonym | the British word and the American one find each other | search `spanner`: the 9 wrenches, Adjustable wrench 250 mm chrome FluxPro first | 2.1 turns on a rule of the same kind |
+| `tbx fr: disqueuse = meuleuse`, `tbx fr: visseuse + perceuse, tournevis` | synonym, expansion | French shop only | nothing here | - |
+| `tbx de: Flex = Winkelschleifer` | synonym | German shop only | nothing here | - |
+
+The grids also hold switched-off rules named `Demo tbx 2.x ...`. Steps 2.1, 2.2, 2.4 and 2.5 turn
+them on. Do not delete them, and do not explain them yet.
+
+**Point out:** these rules are the merchant's history, not a demo trick. Part 2 adds to them; the
+reset switches off only what the demo turned on.
+
+### 1.3 The Results screen
+
+Open [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results). Fill in **Localized catalog** (Hardware, English), **Request type**
+(**Search result** or **Category listing**), then a **Search term** or a **Category**, and click
+**Explain**.
+
+It runs the same search as the shop: the same boosts, the same thesaurus, the same pinned products
+and default sort. What it leaves out is the shopper's own filters and sort choice.
+
+What is on screen:
+
+- **Matching products - N products (M pinned)**: how many products match, and how many are pinned
+  in this category.
+- A table in the shop's order: Code, Image, Name, Score, Stock, Price. A pinned product has a pin
+  on its image.
+- **x2 ( 1 boost)** under a score means a boost lifted that product: the multiplier, then how many
+  boosts. The screen does not name the boost. Open Merchandize > Boosts to say which one it was.
+- Click a row: **Details score** lists the fields that matched (**Matches**), the **Total score**,
+  then the **Score after application of the boosts**.
+- **A thesaurus leaves no mark.** The products a synonym or an expansion brought are in the list,
+  but no label says why. The only sign is the score: a product found through the rule scores far
+  lower than one that carries the word.
+
+Examples in the starting state. The last column says when to come back to the same request:
+
+| Request | What it shows now | Why, and when to come back |
+|---|---|---|
+| Search result, `drill` | 46 products, the cordless drill/drivers first, each marked **x2 ( 1 boost)**.<br><br>Click Cordless drill/driver 18V 55 Nm TurboTec: 69.78, then 139.57 after the boost | the shipped cordless rule (1.2): it fires on any search containing "drill".<br><br>After steps 2.4 and 2.5, brushless and promoted products can gain a second boost |
+| Search result, `cordless` | 41 products, no boost mark | the shipped rule needs "drill" in the search.<br><br>After steps 2.4 and 2.5, the brushless tools and the promotions carry a mark, and the brushless drill kit on promotion counts both: those boosts cover every search |
+| Search result, `spanner` | the 9 wrenches, no boost mark, with scores between about 10 and 25<br><br>against about 140 for the boosted drills | the shipped synonym `spanner` = `wrench`: its products do not carry the word, so they score low |
+| Search result, `faucet` | 27 products and none of them is a tap: the BricoSafe face visor and respirators come first | no rule yet.<br><br>After step 2.1, the 7 products of the synonym, the three mixer taps first, with no mark |
+| Category listing, Power Tools | 61 products, the cordless tools first, each marked **x2 ( 1 boost)** | the shipped cordless rule also covers this category |
+| Category listing, top category | **(0 pinned)** | nothing pinned yet.<br><br>After step 2.6, **(1 pinned)**: Cordless drill/driver 18V brushless 82 Nm kit 2×5Ah ForceMax, with a pin on its image |
+
+**Careful:** the **Category** tree lists every catalog's categories, with names in mixed
+languages, and it does not filter as you type. Hardware's top category shows as **Heimwerken**,
+its German name, with Power Tools under it. Expand the tree by hand before the demo, so you know
+where to click.
+
+**Point out:** this is the ranking explained before any change. Each step of part 2 moves it, and
+this screen proves it - part 4 comes back to it.
 
 ---
 
@@ -677,21 +773,21 @@ Every search, product view and add-to-cart in the shop is sent to Gally.
 
 1. In the shop, click the **Gally Insights** button, bottom left. The panel "What Gally knows"
    lists the events the shop sent.
-2. In the back office, open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage), with Hardware in English: searches, products viewed, add-to-carts,
-   sessions, and the popular searches table with its conversion rate column. It starts with
-   hammer drill, cordless drill and drill. The searches with no result include coffee machine,
-   laser cutter and robot mower.
-   Show the **Conversion rate** chart: sessions with a search convert at least twice as often as
-   sessions without one.
-3. Open [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results). Choose the catalog, the **Request type** (Search result or Category
-   listing), then a search term or a category. It shows the ranking; click a row for that
-   product's details. Try `cordless`, with the boost of step 2.4 on.
+2. In the back office, reopen [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage), Hardware in English, as in
+   [1.1](#11-the-search-usage-dashboard). The searches made during the demo add to the counters. `faucet` and `lawn care`, searched
+   in steps 2.1 and 2.2 before their rule existed, can now show in the tables: `lawn care` under
+   **0 result search terms**, since it found nothing then. The table records past searches, even
+   once a rule has fixed them.
+3. Reopen [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results) and replay the requests of [1.3](#13-the-results-screen). `cordless` now shows the
+   boosts of steps 2.4 and 2.5, `faucet` finds the taps of step 2.1, and the top category shows
+   **(1 pinned)** after step 2.6. `drill`, `spanner` and Power Tools change only where a brushless
+   or promoted product gains a boost.
 
 **Careful:** events are processed every minute, but the delay before the dashboard shows them was
 not measured. Run a few searches before the demo rather than counting on it live.
 
-**Point out:** the suggested searches of step 3.5 come from the same data. Gally filters them: no
-typos, no search that found nothing, nothing older than 180 days.
+**Point out:** the merchant checks here that a change did what they meant, and sees the next
+search to fix.
 
 ---
 

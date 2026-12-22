@@ -13,7 +13,7 @@ something in the back office, reload the shop, and show what appeared.
   with the sample data loaded.
 - **Shop used:** Stationery (`papershop_en`), the English shop of the Stationery catalog: stationery, books and furniture, in English.
   Its facts and references are in [`catalog-papershop.md`](catalog-papershop.md).
-- **Length:** about 30 minutes, or 20 without part 3 **(estimated)**.
+- **Length:** about 35 minutes, or 25 without part 3 **(estimated)**.
 
 The guide has four parts:
 
@@ -75,7 +75,7 @@ can change one and not the other.
 
 | Step | Where | Action | What the audience sees |
 |---|---|---|---|
-| [1](#part-1---the-back-office) | back office | tour the menus | where each setting lives |
+| [1](#part-1---the-back-office) | back office | tour the menus, then the two Analyze screens | where each setting lives, what shoppers search, the rules already on |
 | [2.1](#21-turn-on-a-synonym) | back office | turn on the synonym for the top zero-result search | 0 results become 5 |
 | [2.2](#22-enable-a-prepared-expansion) | back office | enable a prepared expansion | 0 results become 46 |
 | [2.3](#23-answer-searches-nobody-planned-for) | back office | turn on vector search on no result | a phrase finds desks |
@@ -94,17 +94,18 @@ can change one and not the other.
 | [3.4](#34-the-name-counts-more-than-the-description) | shop | search `stories` | titles ranked above descriptions |
 | [3.5](#35-suggested-searches) | shop | type `fou` | suggested searches from real shoppers |
 | [3.6](#36-one-search-box-several-kinds-of-content) | shop | type, then search `paper` | products and articles from one search box |
-| [4](#part-4---the-other-direction) | both | open Analyze | the shop's activity in the back office |
+| [4](#part-4---the-other-direction) | both | reopen Analyze | the demo's own searches, and part 2 in the ranking |
 
 ---
 
 ## Part 1 - The back office
 
-About 3 minutes, back office only. Change nothing yet: name each area, and say which step of
-part 2 will use it.
+About 10 minutes, back office only **(estimated)**. Change nothing yet. First name each area, and
+say which step of part 2 will use it. Then open the two Analyze screens (1.1 to 1.3): they show the
+shop before any change - what shoppers search, and why products rank where they do.
 
-1. **Analyze** - what shoppers do in the shop: [**Results**](https://demo.gally.dev/admin/analyze/results) and [**Search usage**](https://demo.gally.dev/admin/analyze/search_usage). It comes back in
-   part 4.
+1. **Analyze** - what shoppers do in the shop: [**Results**](https://demo.gally.dev/admin/analyze/results) and [**Search usage**](https://demo.gally.dev/admin/analyze/search_usage). Opened right after
+   this tour (1.1 and 1.3), and again in part 4.
 2. **Merchandize** - what the shopper sees, and in which order:
    - [**Categories**](https://demo.gally.dev/admin/merchandize/categories): the category tree, the product order, the default sort, and categories built
      from a rule (steps 2.6, 2.7, 2.10).
@@ -128,8 +129,106 @@ Configurations, and **Localized catalog** on Results. Here, always pick Statione
 English ("Stationery - Stationery (en)" in a list of localized catalogs). Where a screen asks for a
 locale, pick English: the default sort and the virtual category are saved per language.
 
+### 1.1 The Search usage dashboard
+
+Open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage). Pick **Stationery** in **Choose a catalog**, then **English** in
+**Choose a locale**. Leave **Period** empty: the dashboard then counts the whole history.
+
+- **Choose a locale** starts on **All locales**, which mixes French, English and German searches.
+  Pick English before you comment on a number.
+- **The history ships with the sample data.** It was generated, not recorded from real shoppers,
+  so the screen has something to show on a fresh stack. Your own searches during the demo add to
+  it.
+
+What is on screen, top to bottom:
+
+| Widget | What it counts | What to say, with Stationery's numbers |
+|---|---|---|
+| 9 counters:<br>**Searches**<br>**Category views**<br>**Product views**<br>**Products added to cart**<br>**Sales**<br>**Unique visitors**<br>**Sessions**<br>**Sessions with search**<br>**Searches per session** | the events the shop sent, and the visits they belong to | 66 searches, 206 product views, 46 add-to-carts, 118 sessions.<br><br>**Sessions with search** reads 55.93 %.<br><br>**Category views** and **Sales** read 0<br><br>see Careful below |
+| **Popular search terms** | the 10 searches made in the most sessions, counting only searches that found something.<br><br>Columns:<br>Term<br>Sessions<br>Unique visitors<br>**Nb results (avg.)**<br>**Conv. rate** | desk lamp, science & nature, austen, fountain pen first.<br><br>**Conv. rate** is the share of the sessions with that search that ended in an order |
+| **0 result search terms** | the searches that found nothing, by number of sessions | crime novel first, 7 sessions, then jigsaw puzzle, school bag, gift card<br><br>see the note below |
+| **Sessions with and without search** | a donut chart of the two shares | the same split as the counter, as a picture |
+| **Conversion rate** | three bars: Global, With search, Without search | sessions with a search convert about twice as often as sessions without one: 22.73 % against 11.54 %.<br><br>No value is printed on the bars |
+
+**The 0 result table is where step 2.1 starts.** `crime novel` tops it, with 7 sessions: shoppers
+use a word the catalog does not. Step 2.1 fixes exactly this search, and its **Create thesaurus**
+button leads to Search > Thesaurus, the screen step 2.1 uses. The other words in it - jigsaw puzzle,
+school bag, gift card - are things the shop does not sell, so a synonym would be the wrong answer:
+the table also tells the merchant what shoppers expected to find. The step 2.2 word, `school`, is
+not in the history.
+
+**Careful:**
+
+- **Category views** and **Sales** read 0 in this shop. Its history holds no category views, and
+  its orders carry no order number, which is what **Sales** counts. The conversion figures still
+  work: they count the sessions that placed an order. Do not point at the Sales counter.
+- **Nb results (avg.)** comes from the shipped history, not from today's catalogue. Do not compare
+  it with a live search.
+
+**Point out:** the suggested searches of step 3.5 come from the same data. Gally filters them: no
+typos, no search that found nothing, nothing older than 180 days.
+
+### 1.2 What is already switched on
+
+The Boosts and Thesaurus grids are not empty when the demo starts. Stationery ships one boost and
+one thesaurus for the English shop, both switched on before you touch anything. They already shape some of the
+results you will show. Name them during the tour, or the audience will credit a ranking to the
+wrong step.
+
+| Rule (as named in the grid) | Kind | What it does | Where you see it | Steps that meet it |
+|---|---|---|---|---|
+| `pap: eco products first in Sélection éco-responsable` | boost | lifts the eco-friendly products | the category Sélection éco-responsable, and the results page of a search containing "paper"<br><br>not the popup.<br><br>Search `paper`: 42 results, 35 of them eco, the first eleven all eco | 2.4 and 2.5 add boosts of their own, part 4 |
+| `pap en: planner = diary` | synonym | `planner` finds the diaries, and the other way round | search `planner`: 8 results, all Diary products | 2.1 turns on the same kind of rule |
+| `pap fr: calepin = carnet`, `pap fr: carnet + cahier, bloc` | synonym, expansion | French shop only | nothing here: each language has its own thesaurus | - |
+
+The grids also hold switched-off rules named `Demo pap 2.x ...`, in French and English. Steps 2.1,
+2.2, 2.4 and 2.5 turn the English ones on. Leave them as they are during the tour: delete or
+explain one now, and its step has nothing left to show.
+
 **Point out:** everything in this demo is done here, by the merchant, and shows in the shop on the
 next reload. No developer and no reindex.
+
+### 1.3 The Results screen
+
+Open [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results). Fill in **Localized catalog** (Stationery, English), **Request type**
+(**Search result** or **Category listing**), then a **Search term** or a **Category**, and click
+**Explain**.
+
+It runs the same search as the shop: the same boosts, the same thesaurus, the same pinned products
+and default sort. What it leaves out is the shopper's own filters and sort choice.
+
+What is on screen:
+
+- **Matching products - N products (M pinned)**: how many products match, and how many are pinned
+  in this category.
+- A table in the shop's order: Code, Image, Name, Score, Stock, Price. A pinned product has a pin
+  on its image.
+- **x2 ( 1 boost)** under a score means a boost lifted that product: the multiplier, then how many
+  boosts. The screen does not name the boost. Open Merchandize > Boosts to say which one it was.
+- Click a row: **Details score** lists the fields that matched (**Matches**), the **Total score**,
+  then the **Score after application of the boosts**.
+- **A thesaurus leaves no mark.** The products a synonym or an expansion brought are in the list,
+  but no label says why. The only sign is the score: a product found through the rule scores far
+  lower than one that carries the word.
+
+Examples in the starting state. The last column says when to come back to the same request:
+
+| Request | What it shows now | Why, and when to come back |
+|---|---|---|
+| Search result, `planner` | 8 Diary products, no boost mark, scores around 8.8 | the shipped synonym `planner = diary` (1.2).<br><br>No product carries the word planner, so the scores stay low |
+| Search result, `crime novel` | **No products were found** | no rule yet.<br><br>After step 2.1, the five Sherlock Holmes books, with no mark |
+| Search result, `edition` | 69 books, no boost mark | nothing applies yet.<br><br>After step 2.5, the books on promotion carry a mark |
+| Search result, `paper` | 42 products, most of the first rows marked **x2 ( 1 boost)**: the eco products | the shipped eco boost (1.2) also covers searches containing "paper" |
+| Category listing, Sélection éco-responsable | 104 products, every row marked **x2 ( 1 boost)** | the shipped eco boost.<br><br>The category holds only eco products, so every row gets it |
+| Category listing, Stationery (the top category) | **(0 pinned)** | nothing pinned yet.<br><br>After step 2.6, **(1 pinned)**: Reading armchair Pigeonnier, with a pin on its image |
+
+**Careful:** the **Category** tree lists every catalog's categories, with names in mixed
+languages: English, German and French side by side, such as Printer paper, Zeichenpapier and
+Sélection éco-responsable. It does not filter as you type. Expand the tree by hand before the demo, so
+you know where to click.
+
+**Point out:** this is the ranking explained before any change. Each step of part 2 moves it, and
+this screen proves it - part 4 comes back to it.
 
 ---
 
@@ -675,20 +774,19 @@ Every search, product view and add-to-cart in the shop is sent to Gally.
 
 1. In the shop, click the **Gally Insights** button, bottom left. The panel "What Gally knows"
    lists the events the shop sent.
-2. In the back office, open [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage), Stationery in English: searches, products viewed, add-to-carts,
-   sessions, and the popular searches table with its conversion rate column (desk lamp,
-   science & nature, austen, fountain pen first).
-   Show the **Conversion rate** chart: sessions with a search convert about twice as often as
-   sessions without one (22.73 % against 11.54 %).
-3. Open [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results). Choose the catalog, the **Request type** (Search result or Category
-   listing), then a search term or a category. It shows the ranking; click a row for that
-   product's details. Try `edition`, with the boost of step 2.5 on.
+2. In the back office, reopen [**Analyze > Search usage**](https://demo.gally.dev/admin/analyze/search_usage), Stationery in English, as in
+   [1.1](#11-the-search-usage-dashboard). The searches made during the demo add to the counters. `crime novel` still tops
+   **0 result search terms**, although it now finds the five Sherlock Holmes books: the table shows
+   past searches, not today's catalogue. Only new searches would move it down.
+3. Reopen [**Analyze > Results**](https://demo.gally.dev/admin/analyze/results) and replay the requests of [1.3](#13-the-results-screen). `crime novel` now finds
+   the books of step 2.1, `edition` shows the promotions boost of step 2.5, and Stationery shows
+   **(1 pinned)** after step 2.6.
 
 **Careful:** events are processed every minute, but the delay before the dashboard shows them was
 not measured. Run a few searches before the demo rather than counting on it live.
 
-**Point out:** the suggested searches of step 3.5 come from the same data. Gally filters them: no
-typos, no search that found nothing, nothing older than 180 days.
+**Point out:** the merchant checks here that a change did what they meant, and sees the next
+search to fix.
 
 ---
 
